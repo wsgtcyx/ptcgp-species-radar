@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-11-29-095708-daily",
+  "window": {
+    "start": "2026-11-26T09:57:08+08:00",
+    "end": "2026-11-29T09:57:08+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "platform": "x",
+  "coverage": {
+    "state": "attempted",
+    "attempted": true,
+    "reviewed_unique_urls": 0,
+    "directly_opened": 0,
+    "first_party_timed": 0,
+    "in_window": 0,
+    "discovered": 0,
+    "substantive_original_in_window": 0,
+    "eligible": 0,
+    "independent_authors": 0,
+    "parent_threads": 0,
+    "reason": "公开日语搜索未返回可核第一方原帖。"
+  },
+  "records": [],
+  "excluded_records": []
+}

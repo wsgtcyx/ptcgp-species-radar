@@ -1,36 +1,27 @@
-# 2026-11-28 PTCGP 新物种 Deck SEO 选题雷达
+# 2026-11-29 PTCGP 新物种 Deck SEO 雷达
 
-合格信源 0/100｜实际打开 10｜独立讨论 0｜合格候选 0/5。
+**合格信源 0/100｜实际打开 15｜独立讨论 0｜合格候选 0/5**
 
-窗口：2026-11-25T10:01:28+08:00 — 2026-11-28T10:01:28+08:00。百源缺口100，候选缺口5。quality_gate=failed；coverage_met=false；source_diversity_insufficient=true。不得自动建页。
+- run_id: 2026-11-29-095708-daily
+- 窗口: 2026-11-26T09:57:08+08:00 — 2026-11-29T09:57:08+08:00
+- 百源缺口100；候选缺口5。quality_gate=failed；coverage_met=false；source_diversity_insufficient=true。
 
-## 渠道审计
+## 采集
+- note: attempted，尝试 4 / 直读 3 / 合格 0。两个最新标签不可读；普通标签/作者页可读；RSS XML 不支持；外部搜索后逐条原文审核；直连 DNS 失败。
+- bluesky: failed，尝试 0 / 直读 0 / 合格 0。英日话题、公开 Feed 目录、种子作者主页与 getAuthorFeed 均不可读；直连 DNS 失败，未绕过。
+- youtube: failed，尝试 4 / 直读 0 / 合格 0。目录缓存 11/29 09:18 JST 可读；4 个第一方 watch 限流；未取得官方 channel ID，RSS 未核；不将标题计入。
+- pocketmads: attempted，尝试 1 / 直读 1 / 合格 0。公开 feed 可读，最新仍为 11/27；复查其原文，作者归属不明，旧链接不当新增。
+- reddit: attempted，尝试 11 / 直读 11 / 合格 0。三个 new 列表缓存分别约3周、1周、3天；外部搜索找到一个较新父帖，独立评论页与父帖相对时间不同，缺精确缓存锚点；另两个父帖超窗。
+- x: attempted，尝试 0 / 直读 0 / 合格 0。公开日语搜索未返回可核第一方原帖。
+- threads: not_run，尝试 未查 / 直读 未查 / 合格 未查。本轮未运行。
+- bilibili: not_run，尝试 未查 / 直读 未查 / 合格 未查。本轮未运行。
 
-- note：尝试原文 4，打开 4，合格0。新着两个URL不可读；普通标签缓存5天；作者RSS XML不支持；三日期检索及作者页发现后打开4篇，均非构筑。
-- bluesky：尝试原文 0，打开 0，合格0。英日话题索引、官方公开Feed目录、作者页及getAuthorFeed不可访问；直连DNS失败。
-- youtube：尝试原文 3，打开 0，合格0。目录可读（标题/目录不计）；三位创作者watch限流，频道RSS未取得canonical channel ID，未运行；英语检索未找到可验新视频。
-- pocketmads：尝试原文 3，打开 3，合格0。公开feed与三条独立牌表可读；精确首发时区缺失；两条旧链接时间区间跨起点，新条目作者归属不明且日期区间跨截止。
-- reddit：尝试原文 3，打开 3，合格0。三个new列表分别缓存3周、1周、3天；周搜索disabled；原文3条，时间或意图不合格；评论未独立直读。
-- x：尝试原文 0，打开 0，合格0。公开检索只见第三方聚合；第一方作者页403，不绕过。
-- threads：尝试原文 0，打开 0，合格0。公开搜索无可核原帖。
-- bilibili：尝试原文 0，打开 0，合格0。公开搜索无可核原帖。
+本轮 Reddit 独立打开8条评论，集中同一父帖，相对时间冲突或无法锚定，不能纳入百源。已存在 Baxcalibur、Chien-Pao、Charizard hub；不作为新物种。水箭龟（Blastoise / カメックス）C档待核，玩家限定战搭配 Mega Greninja 的评论可读但时间不明；另一个视频仅目录可见。没有正式建页建议。多边兽Z的原文显示13天前，最新视频原文未读，不计。PocketMads 的 Rayquaza 牌表归属未证实，且 Rayquaza 强制排除。三个切片均0；无增长率。
 
-合计原文13，打开10。3条窗口内Pocket原创非构筑文章；精确首发时间0；三切片合格均0。四路合并程序实际运行，0合格；直接网络DNS不可用。目录与搜索摘要不计。
-
-## 观察（C档）
-
-巨沼怪：https://app.pocketmads.com/feed/39083235-3b31-4c69-897a-10dbba1ae77d 与 https://app.pocketmads.com/feed/d5905afa-c03b-4aba-ab4e-29972f28e1fe 是同作者策略迭代，11月25日显示日期的保守时间区间跨窗口起点，本轮两条均排除。已有归档 https://www.pokemontcgpocket.app/en/deck/mega-swampert-ex-swampert-b2，卡面 https://www.pokemontcgpocket.app/en/card/B2-036，hub未核实，不能建页。
-
-新发现Skyfire Ascension： https://app.pocketmads.com/feed/35117e40-fd5a-4635-b338-245cef1736dc ，11月27日，作者归属与时间未核，Rayquaza强制排除。
-
-## 站内核查
-
-Popular/Name各2页，40+8=48，目录页均可读，sitemap与独立hub未核实；网页缓存不等于当前线上状态。
+## 站内
+两种排序均完整两页，40+10=50个入口；sitemap 和部分独立 hub 未核，不认定缺页。
 
 ## 资产
-
-- [完整证据](evidence/2026-11-28-100128-daily.json)
-- [历史快照](history/2026-11-28-100128-daily.json)
-- [latest.json](latest.json)
-
-发布待部署及公网独立核验。
+- [历史](history/2026-11-29-095708-daily.json)
+- [证据](evidence/2026-11-29-095708-daily.json)
+- Pages 发布待核。

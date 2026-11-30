@@ -1,0 +1,64 @@
+{
+  "run_id": "2026-11-30-100023-daily",
+  "window": {
+    "start": "2026-11-27T10:00:23+08:00",
+    "end": "2026-11-30T10:00:23+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "platform": "pocketmads",
+  "coverage": {
+    "state": "attempted",
+    "attempted": true,
+    "reviewed_unique_urls": 1,
+    "directly_opened": 1,
+    "first_party_timed": 0,
+    "in_window": 0,
+    "discovered": 0,
+    "substantive_original_in_window": 0,
+    "eligible": 0,
+    "independent_authors": 0,
+    "parent_threads": 0,
+    "reason": "公开Feed最新仍为11月27日；独立打开1条旧链接，作者归属与原发时间区间未通过；没有调用/api/。"
+  },
+  "records": [
+    {
+      "platform": "pocketmads",
+      "source_id": "35117e40-fd5a-4635-b338-245cef1736dc",
+      "kind": "post",
+      "parent_thread_id": "35117e40-fd5a-4635-b338-245cef1736dc",
+      "canonical_url": "https://app.pocketmads.com/feed/35117e40-fd5a-4635-b338-245cef1736dc",
+      "permalink": "https://app.pocketmads.com/feed/35117e40-fd5a-4635-b338-245cef1736dc",
+      "community": "pocketmads",
+      "author": "marbeta18",
+      "created_utc": null,
+      "published_at_bjt": null,
+      "time_interval": {
+        "start": "2026-11-26T18:00:00+08:00",
+        "end": "2026-11-28T19:59:59+08:00",
+        "method": "date only; UTC+14 to UTC-12"
+      },
+      "evidence": "20卡牌表，凤王与喷火龙火能量引擎及烈焰补丁支援Mega Rayquaza ex；发布者正文将版本归为PKMN_Sensei，未证明本人原创。",
+      "deck_intent": "decklist",
+      "species": [
+        "Rayquaza",
+        "Charizard",
+        "Ho-Oh",
+        "Entei"
+      ],
+      "form": "Mega Rayquaza ex / Ho-Oh ex / Entei ex / Charizard",
+      "is_pocket": true,
+      "verification_method": "first-party public page via web reader",
+      "verified_at": "2026-11-30T10:02:58+08:00",
+      "directly_opened": true,
+      "duplicate_of": null,
+      "exclusion_reason": "unverified_original_author_and_interval_crosses_window_start",
+      "review_state": "excluded",
+      "in_window": false,
+      "discovered": false,
+      "strict_eligible": false,
+      "displayed_time": "Published Nov 27, 2026",
+      "rechecked_old_link": true
+    }
+  ]
+}

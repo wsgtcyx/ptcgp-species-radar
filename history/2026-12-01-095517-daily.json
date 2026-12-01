@@ -1,0 +1,313 @@
+{
+  "schema_version": "2.0",
+  "report_date": "2026-12-01",
+  "run_id": "2026-12-01-095517-daily",
+  "generated_at": "2026-12-01T09:57:46+08:00",
+  "window": {
+    "start": "2026-11-28T09:55:17+08:00",
+    "end": "2026-12-01T09:55:17+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "strict_eligible_count": 1,
+    "source_goal": 100,
+    "shortfall": 99,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "reviewed_unique_urls": 13,
+    "actually_opened_unique_originals": 7,
+    "verified_parent_thread_count": 1,
+    "verified_unique_authors": 1,
+    "per_platform_eligible": {
+      "note": 1,
+      "bluesky": 0,
+      "youtube": 0,
+      "pocketmads": 0,
+      "reddit": 0,
+      "x": 0,
+      "threads": null,
+      "bilibili": null
+    },
+    "slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 1
+    },
+    "qualified_count": 0,
+    "watchlist_count": 0,
+    "target_count": 5,
+    "shortfall_count": 5,
+    "growth_rate": null,
+    "coverage_goal": 100,
+    "source_diversity_goal": 10,
+    "source_diversity_insufficient": true,
+    "verified_source_ids": [
+      "note:n41c41f050dd5"
+    ],
+    "eligible_sources": 1,
+    "history_path": "history/2026-12-01-095517-daily.json",
+    "evidence_path": "evidence/2026-12-01-095517-daily.json",
+    "newly_discovered_eligible_count": 0,
+    "newly_discovered_eligible_authors": 0
+  },
+  "audit": {
+    "strict_eligible_count": 1,
+    "source_goal": 100,
+    "shortfall": 99,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "reviewed_unique_urls": 13,
+    "actually_opened_unique_originals": 7,
+    "verified_parent_thread_count": 1,
+    "verified_unique_authors": 1,
+    "per_platform_eligible": {
+      "note": 1,
+      "bluesky": 0,
+      "youtube": 0,
+      "pocketmads": 0,
+      "reddit": 0,
+      "x": 0,
+      "threads": null,
+      "bilibili": null
+    },
+    "slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 1
+    },
+    "qualified_count": 0,
+    "watchlist_count": 0,
+    "target_count": 5,
+    "shortfall_count": 5,
+    "growth_rate": null,
+    "coverage_goal": 100,
+    "source_diversity_goal": 10,
+    "source_diversity_insufficient": true,
+    "verified_source_ids": [
+      "note:n41c41f050dd5"
+    ],
+    "eligible_sources": 1,
+    "history_path": "history/2026-12-01-095517-daily.json",
+    "evidence_path": "evidence/2026-12-01-095517-daily.json",
+    "newly_discovered_eligible_count": 0,
+    "newly_discovered_eligible_authors": 0
+  },
+  "summary": {
+    "strict_eligible_count": 1,
+    "qualified_count": 0,
+    "watchlist_count": 0,
+    "source_shortfall": 99,
+    "candidate_shortfall": 5,
+    "message": "百源失败，不自动建页。唯一有效来源为已有物种的原创实战反馈。"
+  },
+  "site_audit": {
+    "url": "https://www.pokemontcgpocket.app/en/deck/pokemon",
+    "pagination_complete": true,
+    "all_name_pages": 2,
+    "all_popular_pages": 2,
+    "page_counts": [
+      40,
+      12
+    ],
+    "directory_count": 52,
+    "failed_pages": 0,
+    "source_freshness": "Four pages read, both last pages Page 2 of 2. Cached versions display different tournament windows (10/30–11/27 and 10/31–11/28); not live HTTP/canonical proof.",
+    "pages": [
+      "https://www.pokemontcgpocket.app/en/deck/pokemon",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?page=2",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?sort=name",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+    ],
+    "sitemap": "unreadable",
+    "hub_missing_confirmed": false,
+    "forced_exclusion": [
+      "Rayquaza"
+    ],
+    "existing_hubs": [
+      "entei",
+      "charizard"
+    ],
+    "hub_unverified": [
+      "ditto",
+      "eelektross"
+    ],
+    "notes": "Entei/Charizard 已有对应 C1-018 / A4a-010 构筑，真实玩家原文未明确卡号。Ditto、Eelektross未列目录但独立hub不可读，不证明缺页。Ditto B1a-055卡面关联Pidgeot Umbreon和Rampardos Ditto，尚未证实本轮视频印刷版本。"
+  },
+  "source_coverage": {
+    "note": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 3,
+      "directly_opened": 3,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 3,
+      "in_window": 3,
+      "discovered": 1,
+      "substantive_original_in_window": 1,
+      "eligible": 1,
+      "independent_authors": 1,
+      "parent_threads": 1,
+      "reason": "两个最新标签不可读；普通标签、作者主页、按日搜索可读；RSS XML不受支持，直接DNS失败；三篇原文审核，一篇合格且为复核旧链接。"
+    },
+    "bluesky": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "官方公开Feed目录、英日话题、种子作者Feed均不可读；无可核原帖。"
+    },
+    "youtube": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 1,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "日语100条目录可读，发现多种方向；百变怪watch限流，确认创作者频道ID后官方RSS仍DisabledError。目录和第三方描述不计。"
+    },
+    "pocketmads": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 1,
+      "directly_opened": 1,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "公开Feed最新显示11月27日；一条原帖直读，时间跨窗且作者归属不明。没有调用/api/。"
+    },
+    "reddit": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 8,
+      "directly_opened": 3,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "三个new入口缓存3周、1周、5天；另用按日搜索及Redlisten公开预览（后者实际更新时间11月18日），父帖及两评论独立可读，但相对时间无可靠锚点，五个原文URL未成功。"
+    },
+    "x": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "公开搜索无可核原帖，第一方搜索DisabledError。"
+    },
+    "threads": {
+      "state": "not_run",
+      "attempted": false,
+      "reviewed_unique_urls": null,
+      "directly_opened": null,
+      "first_party_timed": null,
+      "first_party_bounded_in_window": null,
+      "in_window": null,
+      "discovered": null,
+      "substantive_original_in_window": null,
+      "eligible": null,
+      "independent_authors": null,
+      "parent_threads": null,
+      "reason": "未查"
+    },
+    "bilibili": {
+      "state": "not_run",
+      "attempted": false,
+      "reviewed_unique_urls": null,
+      "directly_opened": null,
+      "first_party_timed": null,
+      "first_party_bounded_in_window": null,
+      "in_window": null,
+      "discovered": null,
+      "substantive_original_in_window": null,
+      "eligible": null,
+      "independent_authors": null,
+      "parent_threads": null,
+      "reason": "未查"
+    }
+  },
+  "collection_funnel": {
+    "discovered": 1,
+    "reviewed_unique_urls": 13,
+    "directly_opened": 7,
+    "exact_timestamp_verified": 0,
+    "bounded_in_window": 3,
+    "pocket_related_directly_opened": 5,
+    "pocket_original_in_window": 1,
+    "substantive_original_in_window": 1,
+    "cross_platform_duplicates": 0,
+    "strict_eligible_count": 1,
+    "source_slices_exhaustive": false,
+    "pipeline_execution": "README and both scripts read; direct HTTP DNS failure; exact-time merge cannot represent conservative intervals; independent JS interval validation and de-dup used. Not claimed Python script execution.",
+    "stop_reason": "No stable first-party fresh feed or exact timestamp pathway from this environment; limited current-window material after multiple discovery/verification batches."
+  },
+  "candidates": [],
+  "watchlist": [],
+  "discovery_only": [
+    {
+      "species": "Eelektross",
+      "author": "マキムラch",
+      "native_time": "2026-11-30 21:00 JST",
+      "discovery_url": "https://etc64.com/pokepoke/pokepoke-movielist/",
+      "note": "天空支配者麻麻鳗鱼王控制；仅标题，未取得原帖ID或正文。",
+      "eligible": false
+    },
+    {
+      "species": "Ditto",
+      "author": "つるおかかものはし",
+      "native_time": "2026-11-30 18:00 JST",
+      "url": "https://www.youtube.com/watch?v=N5ush3lfYto",
+      "discovery_url": "https://yutura.net/channel/22441/video/N5ush3lfYto/",
+      "note": "百变怪睡眠招式；第一方watch及RSS失败。",
+      "eligible": false
+    },
+    {
+      "species": "Pidgeot",
+      "author": "アスタリスク@Asutarisuku",
+      "native_time": "2026-11-30 17:00 JST",
+      "discovery_url": "https://etc64.com/pokepoke/pokepoke-movielist/",
+      "note": "比雕甲贺忍蛙控制；已收录；仅标题。",
+      "eligible": false
+    }
+  ],
+  "publication": {
+    "status": "pending_deploy_verification",
+    "repository": "wsgtcyx/ptcgp-species-radar",
+    "branch": "main",
+    "homepage": "https://wsgtcyx.github.io/ptcgp-species-radar/",
+    "json_url": "https://wsgtcyx.github.io/ptcgp-species-radar/latest.json",
+    "raw_fallback": "https://raw.githubusercontent.com/wsgtcyx/ptcgp-species-radar/main/latest.json"
+  }
+}

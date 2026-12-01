@@ -1,0 +1,55 @@
+{
+  "run_id": "2026-12-01-095517-daily",
+  "window": {
+    "start": "2026-11-28T09:55:17+08:00",
+    "end": "2026-12-01T09:55:17+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "platform": "youtube",
+  "coverage": {
+    "state": "failed",
+    "attempted": true,
+    "reviewed_unique_urls": 1,
+    "directly_opened": 0,
+    "first_party_timed": 0,
+    "first_party_bounded_in_window": 0,
+    "in_window": 0,
+    "discovered": 0,
+    "substantive_original_in_window": 0,
+    "eligible": 0,
+    "independent_authors": 0,
+    "parent_threads": 0,
+    "reason": "日语100条目录可读，发现多种方向；百变怪watch限流，确认创作者频道ID后官方RSS仍DisabledError。目录和第三方描述不计。"
+  },
+  "records": [
+    {
+      "platform": "youtube",
+      "source_id": "N5ush3lfYto",
+      "kind": "video",
+      "parent_thread_id": "N5ush3lfYto",
+      "canonical_url": "https://www.youtube.com/watch?v=N5ush3lfYto",
+      "permalink": "https://www.youtube.com/watch?v=N5ush3lfYto",
+      "community": "youtube",
+      "author": "UCqeAYB1DMzfM-hG-Up52yNQ",
+      "created_utc": null,
+      "published_at_bjt": null,
+      "time_interval": null,
+      "evidence": "第三方目录标题涉及百变怪睡眠招式，非第一方构筑证据。",
+      "deck_intent": null,
+      "species": [
+        "Ditto"
+      ],
+      "form": null,
+      "is_pocket": null,
+      "verification_method": "watch throttled; official channel RSS disabled; third-party directory used only for discovery",
+      "verified_at": "2026-12-01T09:57:46+08:00",
+      "directly_opened": false,
+      "duplicate_of": null,
+      "exclusion_reason": "first_party_content_and_time_unverified",
+      "eligible": false,
+      "author_display": "つるおかかものはし",
+      "source_ref": "turn606472view2"
+    }
+  ]
+}

@@ -1,49 +1,30 @@
-# 2026-12-01 PTCG Pocket 新物种雷达
+# 2026-12-02 PTCGP 新物种 Deck SEO 雷达
 
-**合格信源 1/100｜实际打开 7｜独立讨论 1｜合格候选 0/5**
+合格信源 0/100｜实际打开 8｜独立讨论 0｜合格候选 0/5
 
-run_id: 2026-12-01-095517-daily
+run_id: 2026-12-02-100346-daily
 
-时间窗：2026-11-28T09:55:17+08:00 — 2026-12-01T09:55:17+08:00。百源缺口 99，候选缺口5。质量失败，不自动建页。新增合格作者0（旧链接复核）。
+窗口：2026-11-29T10:03:46+08:00 至 2026-12-02T10:03:46+08:00。百源缺口100；候选缺口5。门槛失败，不自动建页。
 
-## 原创有效证据
+## 待核观察
+坚盾剑怪（Aegislash / ギルガルド）C档。三个不同账号、同一旧缓存 Reddit 父帖：求搭档、Togedemaru、Dialga。原发时间均未核实，严格计数0。卡面 Cursed Metal 版本存在，但具体原帖卡号未知；Hub 不可读非404。原文：https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/amy_good_builds_that_combo_with_this_card/ 、 https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swgf541jupx/ 、 https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swkbrhemtz4/。卡面：https://www.pokemontcgpocket.app/en/card/B1-172。
 
-[ゆーまっくす](https://note.com/bambee_san/n/n41c41f050dd5) 原页发布 2026-11-29 01:14，时区未明确；保守UTC区间 11-28 11:14 至 11-29 13:15，完整在窗内但跨24小时切片。作者实测炎帝＋特性喷火龙、Blue's Provocation及能量配合；两物种已有Hub，不是新页机会。具体卡号未由原作者确认。站内已存在 C1-018 和 A4a-010 对应构筑。
+PocketMads 12月1日新发现 Hoopa ex Greninja 20张牌表，日期无时区的区间跨截止时刻，原创性未充分确认，排除。已有对应攻略 https://www.pokemontcgpocket.app/en/deck/hoopa-ex-b4-greninja-a1 。
 
-## 采集审计
+## 渠道审计
+- note：4 直读、0 合格。两个最新标签不可读；普通标签与作者主页、四篇原文可读，RSS XML 不支持，直接请求 DNS 失败。
+- bluesky：0 直读、0 合格。英日话题聚合、官方 Feed 目录、作者主页与 getAuthorFeed 均未读到原帖。
+- youtube：0 直读、0 合格。目录首读只返回导航段，后续超时；复核旧视频 watch DisabledError；未取得可验证 RSS 或视频内容。
+- pocketmads：1 直读、0 合格。Feed 新增12月1日条目并打开完整牌表；日期仅到日、时区未知，区间跨截止时点；直接HTTP DNS失败；未访问/api/。
+- reddit：3 直读、0 合格。三个 new 入口缓存约一至三周；普通主页与周搜索试查，周搜索 DisabledError；一父帖两永久评论页可读，相对时间无可靠锚点。
+- x：0 直读、0 合格。公开检索未取得原帖，第一方搜索 DisabledError。
+- threads：未查 直读、未知 合格。未查
+- bilibili：未查 直读、未知 合格。未查
 
-|平台|尝试原文|直读|合格|
-|---|---:|---:|---:|
-|note|3|3|1|
-|bluesky|0|0|0|
-|youtube|1|0|0|
-|pocketmads|1|1|0|
-|reddit|8|3|0|
-|x|0|0|0|
-|threads|未查|—|—|
-|bilibili|未查|—|—|
+站内 Name 与 Popular 各2页；末页分别13与12项，缓存版本有重复，不宣称当前精确总量。Sitemap不可读。Rayquaza排除。
 
-- note: 两个最新标签不可读；普通标签、作者主页、按日搜索可读；RSS XML不受支持，直接DNS失败；三篇原文审核，一篇合格且为复核旧链接。
-- bluesky: 官方公开Feed目录、英日话题、种子作者Feed均不可读；无可核原帖。
-- youtube: 日语100条目录可读，发现多种方向；百变怪watch限流，确认创作者频道ID后官方RSS仍DisabledError。目录和第三方描述不计。
-- pocketmads: 公开Feed最新显示11月27日；一条原帖直读，时间跨窗且作者归属不明。没有调用/api/。
-- reddit: 三个new入口缓存3周、1周、5天；另用按日搜索及Redlisten公开预览（后者实际更新时间11月18日），父帖及两评论独立可读，但相对时间无可靠锚点，五个原文URL未成功。
-- x: 公开搜索无可核原帖，第一方搜索DisabledError。
+三切片合格均0；覆盖不完整，增长率null。Python直接HTTP DNS失败，未运行仓库采集或合并脚本；本轮结构化汇总。
 
-未完成三切片全面覆盖。直接HTTP DNS失败；仓库Python脚本已读未运行，合并通过本轮独立区间检查与结构化去重。
+[证据](evidence/2026-12-02-100346-daily.json) · [历史](history/2026-12-02-100346-daily.json)
 
-## 发现线索（不计百源）
-
-11月30日日语目录显示麻麻鳗鱼王控制、百变怪睡眠和比雕甲贺忍蛙；第一方内容未确认，前两个Hub未读取成功，不作候选或正式观察。比雕已收录。目录非原文。
-
-## 站内核查
-
-Popular与Name各完整2页（40+12），共52个入口。赛事窗口缓存版本有差异，sitemap及两个尝试的独立Hub不可读。炎帝与喷火龙已有Hub。Rayquaza强制排除。
-
-## 资产
-
-- [完整证据](./evidence/2026-12-01-095517-daily.json)
-- [历史快照](./history/2026-12-01-095517-daily.json)
-- [最新JSON](./latest.json)
-
-发布状态：pending，待部署和公网独立核验。
+发布状态：pending，待提交后核验。

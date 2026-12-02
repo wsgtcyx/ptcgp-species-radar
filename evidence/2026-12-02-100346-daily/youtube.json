@@ -1,0 +1,53 @@
+{
+  "run_id": "2026-12-02-100346-daily",
+  "window": {
+    "start": "2026-11-29T10:03:46+08:00",
+    "end": "2026-12-02T10:03:46+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "coverage": {
+    "state": "failed",
+    "attempted": true,
+    "reviewed_unique_urls": 1,
+    "directly_opened": 0,
+    "first_party_timed": 0,
+    "first_party_bounded_in_window": 0,
+    "in_window": 0,
+    "discovered": 0,
+    "substantive_original_in_window": 0,
+    "eligible": 0,
+    "independent_authors": 0,
+    "parent_threads": 0,
+    "reason": "目录首读只返回导航段，后续超时；复核旧视频 watch DisabledError；未取得可验证 RSS 或视频内容。"
+  },
+  "records": [
+    {
+      "platform": "youtube",
+      "source_id": "N5ush3lfYto",
+      "kind": "video",
+      "parent_thread_id": "N5ush3lfYto",
+      "canonical_url": "https://www.youtube.com/watch?v=N5ush3lfYto",
+      "permalink": "https://www.youtube.com/watch?v=N5ush3lfYto",
+      "community": "youtube",
+      "author": null,
+      "created_utc": null,
+      "published_at_bjt": null,
+      "time_interval": null,
+      "evidence": "复核旧线索，watch DisabledError；未读取正文、字幕或画面。",
+      "deck_intent": null,
+      "species": [],
+      "form": null,
+      "is_pocket": null,
+      "verification_method": "failed first-party watch",
+      "verified_at": "2026-12-02T10:06:07+08:00",
+      "directly_opened": false,
+      "duplicate_of": null,
+      "exclusion_reason": "first_party_unreadable",
+      "eligible": false,
+      "review_state": "excluded",
+      "time_in_window": false,
+      "rechecked_prior_url": true
+    }
+  ]
+}

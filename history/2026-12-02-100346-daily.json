@@ -1,0 +1,319 @@
+{
+  "schema_version": "2.0",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T10:06:07+08:00",
+  "run_id": "2026-12-02-100346-daily",
+  "window": {
+    "start": "2026-11-29T10:03:46+08:00",
+    "end": "2026-12-02T10:03:46+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "strict_eligible_count": 0,
+    "source_goal": 100,
+    "shortfall": 100,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "reviewed_unique_urls": 9,
+    "actually_opened_unique_originals": 8,
+    "verified_parent_thread_count": 0,
+    "verified_unique_authors": 0,
+    "per_platform_eligible": {
+      "note": 0,
+      "bluesky": 0,
+      "youtube": 0,
+      "pocketmads": 0,
+      "reddit": 0,
+      "x": 0,
+      "threads": null,
+      "bilibili": null
+    },
+    "slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "qualified_count": 0,
+    "watchlist_count": 1,
+    "target_count": 5,
+    "shortfall_count": 5,
+    "growth_rate": null,
+    "coverage_goal": 100,
+    "source_diversity_goal": 10,
+    "source_diversity_insufficient": true,
+    "verified_source_ids": [],
+    "eligible_sources": 0,
+    "history_path": "history/2026-12-02-100346-daily.json",
+    "evidence_path": "evidence/2026-12-02-100346-daily.json",
+    "newly_discovered_eligible_count": 0,
+    "newly_discovered_eligible_authors": 0
+  },
+  "audit": {
+    "strict_eligible_count": 0,
+    "source_goal": 100,
+    "shortfall": 100,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "reviewed_unique_urls": 9,
+    "actually_opened_unique_originals": 8,
+    "verified_parent_thread_count": 0,
+    "verified_unique_authors": 0,
+    "per_platform_eligible": {
+      "note": 0,
+      "bluesky": 0,
+      "youtube": 0,
+      "pocketmads": 0,
+      "reddit": 0,
+      "x": 0,
+      "threads": null,
+      "bilibili": null
+    },
+    "slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "qualified_count": 0,
+    "watchlist_count": 1,
+    "target_count": 5,
+    "shortfall_count": 5,
+    "growth_rate": null,
+    "coverage_goal": 100,
+    "source_diversity_goal": 10,
+    "source_diversity_insufficient": true,
+    "verified_source_ids": [],
+    "eligible_sources": 0,
+    "history_path": "history/2026-12-02-100346-daily.json",
+    "evidence_path": "evidence/2026-12-02-100346-daily.json",
+    "newly_discovered_eligible_count": 0,
+    "newly_discovered_eligible_authors": 0
+  },
+  "collection_funnel": {
+    "discovered": 0,
+    "reviewed_unique_urls": 9,
+    "directly_opened": 8,
+    "exact_timestamp_verified": 0,
+    "bounded_in_window": 2,
+    "pocket_related_directly_opened": 6,
+    "pocket_original_in_window": 0,
+    "substantive_original_in_window": 0,
+    "cross_platform_duplicates": 0,
+    "strict_eligible_count": 0,
+    "source_slices_exhaustive": false,
+    "pipeline_execution": "README read; Python HTTP preflight DNS failure on note RSS, PocketMads and Pages. No repository discovery or merge script execution claimed; independent JS manifest aggregation.",
+    "stop_reason": "Stale Reddit caches, unavailable first-party Bluesky and YouTube, no exact timestamp path; limited review, three slices not exhaustively scanned."
+  },
+  "source_coverage": {
+    "note": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 4,
+      "directly_opened": 4,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 2,
+      "in_window": 2,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "两个最新标签不可读；普通标签与作者主页、四篇原文可读，RSS XML 不支持，直接请求 DNS 失败。"
+    },
+    "bluesky": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "英日话题聚合、官方 Feed 目录、作者主页与 getAuthorFeed 均未读到原帖。"
+    },
+    "youtube": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 1,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "目录首读只返回导航段，后续超时；复核旧视频 watch DisabledError；未取得可验证 RSS 或视频内容。"
+    },
+    "pocketmads": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 1,
+      "directly_opened": 1,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "Feed 新增12月1日条目并打开完整牌表；日期仅到日、时区未知，区间跨截止时点；直接HTTP DNS失败；未访问/api/。"
+    },
+    "reddit": {
+      "state": "attempted",
+      "attempted": true,
+      "reviewed_unique_urls": 3,
+      "directly_opened": 3,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "三个 new 入口缓存约一至三周；普通主页与周搜索试查，周搜索 DisabledError；一父帖两永久评论页可读，相对时间无可靠锚点。"
+    },
+    "x": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "公开检索未取得原帖，第一方搜索 DisabledError。"
+    },
+    "threads": {
+      "state": "not_run",
+      "attempted": false,
+      "reviewed_unique_urls": null,
+      "directly_opened": null,
+      "first_party_timed": null,
+      "first_party_bounded_in_window": null,
+      "in_window": null,
+      "discovered": null,
+      "substantive_original_in_window": null,
+      "eligible": null,
+      "independent_authors": null,
+      "parent_threads": null,
+      "reason": "未查"
+    },
+    "bilibili": {
+      "state": "not_run",
+      "attempted": false,
+      "reviewed_unique_urls": null,
+      "directly_opened": null,
+      "first_party_timed": null,
+      "first_party_bounded_in_window": null,
+      "in_window": null,
+      "discovered": null,
+      "substantive_original_in_window": null,
+      "eligible": null,
+      "independent_authors": null,
+      "parent_threads": null,
+      "reason": "未查"
+    }
+  },
+  "site_audit": {
+    "url": "https://www.pokemontcgpocket.app/en/deck/pokemon",
+    "pagination_complete": true,
+    "all_name_pages": 2,
+    "all_popular_pages": 2,
+    "page_counts": null,
+    "sort_page_counts": {
+      "name": [
+        40,
+        13
+      ],
+      "popular": [
+        40,
+        12
+      ]
+    },
+    "directory_count": null,
+    "failed_pages": 0,
+    "source_freshness": "Name 末页13项（11/2–11/30 版本），Popular末页12项（10/31–11/28 版本），Popular首屏存在3个跨页重复项（Blaziken、Carbink、Sharpedo）；不同快照不能合并为精确总数。",
+    "pages": [
+      "https://www.pokemontcgpocket.app/en/deck/pokemon",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?page=2",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?sort=name",
+      "https://www.pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+    ],
+    "sitemap": "unreadable",
+    "hub_missing_confirmed": false,
+    "forced_exclusion": [
+      "Rayquaza"
+    ],
+    "existing_hubs": [
+      "hoopa",
+      "greninja",
+      "absol"
+    ],
+    "hub_unverified": [
+      "aegislash"
+    ],
+    "notes": "Hoopa/Greninja/Absol 已有 Hub，且已读 Hoopa ex Greninja 对应策略页。Aegislash hub 不可读非404，卡面可读，归档当页未检出该词但不是完整归档。"
+  },
+  "summary": {
+    "strict_eligible_count": 0,
+    "qualified_count": 0,
+    "watchlist_count": 1,
+    "source_shortfall": 100,
+    "candidate_shortfall": 5,
+    "message": "百源失败；仅坚盾剑怪旧缓存构筑观察；不自动建页。"
+  },
+  "candidates": [],
+  "watchlist": [
+    {
+      "species": "Aegislash",
+      "name_zh": "坚盾剑怪",
+      "name_ja": "ギルガルド",
+      "grade": "C",
+      "verified_unique_authors": 0,
+      "verified_parent_thread_count": 0,
+      "verified_comments": 0,
+      "unverified_read_authors": 3,
+      "unverified_read_parent_threads": 1,
+      "source_urls": [
+        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/amy_good_builds_that_combo_with_this_card/",
+        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swgf541jupx/",
+        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swkbrhemtz4/"
+      ],
+      "form": "Cursed Metal 增伤版本可能对应 B1-172/B1a-102/B4b-164/B4b-341，原图未读，印刷版本未确认",
+      "hub_status": "unverified",
+      "hub_url": "https://www.pokemontcgpocket.app/en/deck/pokemon/aegislash",
+      "card_url": "https://www.pokemontcgpocket.app/en/card/B1-172",
+      "archive_url": "https://www.pokemontcgpocket.app/en/deck/archive",
+      "keywords": [
+        "aegislash deck",
+        "aegislash togedemaru deck",
+        "aegislash dialga deck",
+        "ギルガルド デッキ"
+      ],
+      "next_step": "补同窗内不同父帖的真实原发时间、原图与完整牌表；独立 hub HTTP 状态和完整归档排重未核。"
+    }
+  ],
+  "discovery_only": [],
+  "publication": {
+    "status": "pending_deploy_verification",
+    "repository": "wsgtcyx/ptcgp-species-radar",
+    "branch": "main",
+    "homepage": "https://wsgtcyx.github.io/ptcgp-species-radar/",
+    "json_url": "https://wsgtcyx.github.io/ptcgp-species-radar/latest.json",
+    "raw_fallback": "https://raw.githubusercontent.com/wsgtcyx/ptcgp-species-radar/main/latest.json"
+  }
+}

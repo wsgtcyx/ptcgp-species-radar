@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "report_date": "2026-12-02",
-  "generated_at": "2026-12-02T10:06:07+08:00",
-  "run_id": "2026-12-02-100346-daily",
+  "report_date": "2026-12-03",
+  "generated_at": "2026-12-03T10:03:10+08:00",
+  "run_id": "2026-12-03-100157-daily",
   "window": {
-    "start": "2026-11-29T10:03:46+08:00",
-    "end": "2026-12-02T10:03:46+08:00",
+    "start": "2026-11-30T10:01:57+08:00",
+    "end": "2026-12-03T10:01:57+08:00",
     "hours": 72,
     "timezone": "Asia/Shanghai"
   },
@@ -15,8 +15,8 @@
     "shortfall": 100,
     "coverage_met": false,
     "quality_gate": "failed",
-    "reviewed_unique_urls": 9,
-    "actually_opened_unique_originals": 8,
+    "reviewed_unique_urls": 11,
+    "actually_opened_unique_originals": 7,
     "verified_parent_thread_count": 0,
     "verified_unique_authors": 0,
     "per_platform_eligible": {
@@ -36,7 +36,7 @@
       "unresolved": 0
     },
     "qualified_count": 0,
-    "watchlist_count": 1,
+    "watchlist_count": 0,
     "target_count": 5,
     "shortfall_count": 5,
     "growth_rate": null,
@@ -45,8 +45,8 @@
     "source_diversity_insufficient": true,
     "verified_source_ids": [],
     "eligible_sources": 0,
-    "history_path": "history/2026-12-02-100346-daily.json",
-    "evidence_path": "evidence/2026-12-02-100346-daily.json",
+    "history_path": "history/2026-12-03-100157-daily.json",
+    "evidence_path": "evidence/2026-12-03-100157-daily.json",
     "newly_discovered_eligible_count": 0,
     "newly_discovered_eligible_authors": 0
   },
@@ -56,8 +56,8 @@
     "shortfall": 100,
     "coverage_met": false,
     "quality_gate": "failed",
-    "reviewed_unique_urls": 9,
-    "actually_opened_unique_originals": 8,
+    "reviewed_unique_urls": 11,
+    "actually_opened_unique_originals": 7,
     "verified_parent_thread_count": 0,
     "verified_unique_authors": 0,
     "per_platform_eligible": {
@@ -77,7 +77,7 @@
       "unresolved": 0
     },
     "qualified_count": 0,
-    "watchlist_count": 1,
+    "watchlist_count": 0,
     "target_count": 5,
     "shortfall_count": 5,
     "growth_rate": null,
@@ -86,41 +86,41 @@
     "source_diversity_insufficient": true,
     "verified_source_ids": [],
     "eligible_sources": 0,
-    "history_path": "history/2026-12-02-100346-daily.json",
-    "evidence_path": "evidence/2026-12-02-100346-daily.json",
+    "history_path": "history/2026-12-03-100157-daily.json",
+    "evidence_path": "evidence/2026-12-03-100157-daily.json",
     "newly_discovered_eligible_count": 0,
     "newly_discovered_eligible_authors": 0
   },
   "collection_funnel": {
-    "discovered": 0,
-    "reviewed_unique_urls": 9,
-    "directly_opened": 8,
+    "discovered": 2,
+    "reviewed_unique_urls": 11,
+    "directly_opened": 7,
     "exact_timestamp_verified": 0,
     "bounded_in_window": 2,
-    "pocket_related_directly_opened": 6,
-    "pocket_original_in_window": 0,
+    "pocket_related_directly_opened": 5,
+    "pocket_original_in_window": 2,
     "substantive_original_in_window": 0,
     "cross_platform_duplicates": 0,
     "strict_eligible_count": 0,
     "source_slices_exhaustive": false,
-    "pipeline_execution": "README read; Python HTTP preflight DNS failure on note RSS, PocketMads and Pages. No repository discovery or merge script execution claimed; independent JS manifest aggregation.",
-    "stop_reason": "Stale Reddit caches, unavailable first-party Bluesky and YouTube, no exact timestamp path; limited review, three slices not exhaustively scanned."
+    "pipeline_execution": "README read; Python HTTP preflight DNS failure; neither repository script executed; independent JS manifest aggregation.",
+    "stop_reason": "Stale Reddit, first-party video/Bluesky and PocketMads detail unavailable; limited review stopped before exhaustive three-slice coverage; no eligible source."
   },
   "source_coverage": {
     "note": {
       "state": "attempted",
       "attempted": true,
-      "reviewed_unique_urls": 4,
-      "directly_opened": 4,
+      "reviewed_unique_urls": 6,
+      "directly_opened": 5,
       "first_party_timed": 0,
       "first_party_bounded_in_window": 2,
       "in_window": 2,
-      "discovered": 0,
+      "discovered": 2,
       "substantive_original_in_window": 0,
       "eligible": 0,
       "independent_authors": 0,
       "parent_threads": 0,
-      "reason": "两个最新标签不可读；普通标签与作者主页、四篇原文可读，RSS XML 不支持，直接请求 DNS 失败。"
+      "reason": "两个最新标签不可读；普通标签和作者主页可读但未取得最新日记的永久链接；英日外搜原文6条，2篇窗口内开包日记，1篇旧构筑，2篇非Pocket，1篇打开失败。"
     },
     "bluesky": {
       "state": "failed",
@@ -135,9 +135,24 @@
       "eligible": 0,
       "independent_authors": 0,
       "parent_threads": 0,
-      "reason": "英日话题聚合、官方 Feed 目录、作者主页与 getAuthorFeed 均未读到原帖。"
+      "reason": "公开Feed目录、话题搜索和外部搜索未取得可核原帖；作者路线没有发现可用作者，未核验getAuthorFeed。"
     },
     "youtube": {
+      "state": "failed",
+      "attempted": true,
+      "reviewed_unique_urls": 2,
+      "directly_opened": 0,
+      "first_party_timed": 0,
+      "first_party_bounded_in_window": 0,
+      "in_window": 0,
+      "discovered": 0,
+      "substantive_original_in_window": 0,
+      "eligible": 0,
+      "independent_authors": 0,
+      "parent_threads": 0,
+      "reason": "日语100条目录可读，尝试两个不同作者第一方watch失败，未取得RSS或视频实际内容。"
+    },
+    "pocketmads": {
       "state": "failed",
       "attempted": true,
       "reviewed_unique_urls": 1,
@@ -150,28 +165,13 @@
       "eligible": 0,
       "independent_authors": 0,
       "parent_threads": 0,
-      "reason": "目录首读只返回导航段，后续超时；复核旧视频 watch DisabledError；未取得可验证 RSS 或视频内容。"
-    },
-    "pocketmads": {
-      "state": "attempted",
-      "attempted": true,
-      "reviewed_unique_urls": 1,
-      "directly_opened": 1,
-      "first_party_timed": 0,
-      "first_party_bounded_in_window": 0,
-      "in_window": 0,
-      "discovered": 0,
-      "substantive_original_in_window": 0,
-      "eligible": 0,
-      "independent_authors": 0,
-      "parent_threads": 0,
-      "reason": "Feed 新增12月1日条目并打开完整牌表；日期仅到日、时区未知，区间跨截止时点；直接HTTP DNS失败；未访问/api/。"
+      "reason": "公开Feed可读，复核12月1日帖子详情首次只有元数据，后续读取失败，未确认完整正文。"
     },
     "reddit": {
       "state": "attempted",
       "attempted": true,
-      "reviewed_unique_urls": 3,
-      "directly_opened": 3,
+      "reviewed_unique_urls": 2,
+      "directly_opened": 2,
       "first_party_timed": 0,
       "first_party_bounded_in_window": 0,
       "in_window": 0,
@@ -180,7 +180,7 @@
       "eligible": 0,
       "independent_authors": 0,
       "parent_threads": 0,
-      "reason": "三个 new 入口缓存约一至三周；普通主页与周搜索试查，周搜索 DisabledError；一父帖两永久评论页可读，相对时间无可靠锚点。"
+      "reason": "三个new列表缓存约一至三周，周搜索不可读；实际读取两帖，时间锚点不可靠或无实质内容；未独立核验评论。"
     },
     "x": {
       "state": "failed",
@@ -195,7 +195,7 @@
       "eligible": 0,
       "independent_authors": 0,
       "parent_threads": 0,
-      "reason": "公开检索未取得原帖，第一方搜索 DisabledError。"
+      "reason": "公开外部查询和第一方搜索未取得原帖。"
     },
     "threads": {
       "state": "not_run",
@@ -233,20 +233,19 @@
     "pagination_complete": true,
     "all_name_pages": 2,
     "all_popular_pages": 2,
-    "page_counts": null,
     "sort_page_counts": {
       "name": [
         40,
-        13
+        15
       ],
       "popular": [
         40,
-        12
+        15
       ]
     },
-    "directory_count": null,
+    "directory_count": 55,
     "failed_pages": 0,
-    "source_freshness": "Name 末页13项（11/2–11/30 版本），Popular末页12项（10/31–11/28 版本），Popular首屏存在3个跨页重复项（Blaziken、Carbink、Sharpedo）；不同快照不能合并为精确总数。",
+    "source_freshness": "Both final readable pages show Nov 2–Nov 30 tournament window, 15 items each; earlier cached page variant showed 13, exact live total unverified.",
     "pages": [
       "https://www.pokemontcgpocket.app/en/deck/pokemon",
       "https://www.pokemontcgpocket.app/en/deck/pokemon?page=2",
@@ -259,55 +258,42 @@
       "Rayquaza"
     ],
     "existing_hubs": [
-      "hoopa",
-      "greninja",
-      "absol"
+      "Oricorio",
+      "Hoopa",
+      "Greninja",
+      "Absol",
+      "Raboot",
+      "Pikachu"
     ],
     "hub_unverified": [
-      "aegislash"
+      "Zoroark"
     ],
-    "notes": "Hoopa/Greninja/Absol 已有 Hub，且已读 Hoopa ex Greninja 对应策略页。Aegislash hub 不可读非404，卡面可读，归档当页未检出该词但不是完整归档。"
+    "notes": "Oricorio hub opened with 4 archived builds. Zoroark hub unavailable, not proven 404. No candidates."
   },
   "summary": {
     "strict_eligible_count": 0,
     "qualified_count": 0,
-    "watchlist_count": 1,
+    "watchlist_count": 0,
     "source_shortfall": 100,
     "candidate_shortfall": 5,
-    "message": "百源失败；仅坚盾剑怪旧缓存构筑观察；不自动建页。"
+    "message": "百源失败；索罗亚克仅标题线索；不自动建页。"
   },
   "candidates": [],
-  "watchlist": [
+  "watchlist": [],
+  "discovery_only": [
     {
-      "species": "Aegislash",
-      "name_zh": "坚盾剑怪",
-      "name_ja": "ギルガルド",
-      "grade": "C",
-      "verified_unique_authors": 0,
-      "verified_parent_thread_count": 0,
-      "verified_comments": 0,
-      "unverified_read_authors": 3,
-      "unverified_read_parent_threads": 1,
-      "source_urls": [
-        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/amy_good_builds_that_combo_with_this_card/",
-        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swgf541jupx/",
-        "https://www.reddit.com/r/PokemonPocket/comments/1y0sfrt/comment/19swkbrhemtz4/"
-      ],
-      "form": "Cursed Metal 增伤版本可能对应 B1-172/B1a-102/B4b-164/B4b-341，原图未读，印刷版本未确认",
-      "hub_status": "unverified",
-      "hub_url": "https://www.pokemontcgpocket.app/en/deck/pokemon/aegislash",
-      "card_url": "https://www.pokemontcgpocket.app/en/card/B1-172",
-      "archive_url": "https://www.pokemontcgpocket.app/en/deck/archive",
-      "keywords": [
-        "aegislash deck",
-        "aegislash togedemaru deck",
-        "aegislash dialga deck",
-        "ギルガルド デッキ"
-      ],
-      "next_step": "补同窗内不同父帖的真实原发时间、原图与完整牌表；独立 hub HTTP 状态和完整归档排重未核。"
+      "species": "Zoroark",
+      "name_zh": "索罗亚克",
+      "name_ja": "ゾロアーク",
+      "source_url": "https://www.youtube.com/watch?v=JFT_1oUbKSA",
+      "reason": "标题级线索，未核第一方内容或hub缺失"
+    },
+    {
+      "species": "Oricorio",
+      "source_url": "https://www.youtube.com/watch?v=yzQFZbbmhpY",
+      "reason": "标题级线索，已有Hub"
     }
   ],
-  "discovery_only": [],
   "publication": {
     "status": "pending_deploy_verification",
     "repository": "wsgtcyx/ptcgp-species-radar",

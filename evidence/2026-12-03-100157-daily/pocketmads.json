@@ -1,0 +1,56 @@
+{
+  "run_id": "2026-12-03-100157-daily",
+  "window": {
+    "start": "2026-11-30T10:01:57+08:00",
+    "end": "2026-12-03T10:01:57+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "coverage": {
+    "state": "failed",
+    "attempted": true,
+    "reviewed_unique_urls": 1,
+    "directly_opened": 0,
+    "first_party_timed": 0,
+    "first_party_bounded_in_window": 0,
+    "in_window": 0,
+    "discovered": 0,
+    "substantive_original_in_window": 0,
+    "eligible": 0,
+    "independent_authors": 0,
+    "parent_threads": 0,
+    "reason": "公开Feed可读，复核12月1日帖子详情首次只有元数据，后续读取失败，未确认完整正文。"
+  },
+  "records": [
+    {
+      "platform": "pocketmads",
+      "source_id": "d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+      "kind": "post",
+      "parent_thread_id": "d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+      "canonical_url": "https://app.pocketmads.com/feed/d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+      "permalink": "https://app.pocketmads.com/feed/d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+      "community": "pocketmads",
+      "author": "hmanconnor",
+      "created_utc": null,
+      "published_at_bjt": null,
+      "time_interval": null,
+      "evidence": "Feed显示Hoopa ex Greninja搭配Mega Absol ex，详情初次仅返回元数据，后续正文不可读。",
+      "deck_intent": null,
+      "species": [
+        "Hoopa",
+        "Greninja",
+        "Absol"
+      ],
+      "form": null,
+      "is_pocket": true,
+      "verification_method": "discovery only or inaccessible first-party page",
+      "verified_at": null,
+      "directly_opened": false,
+      "duplicate_of": null,
+      "exclusion_reason": "first_party_detail_content_unavailable",
+      "review_state": "excluded",
+      "displayed_time": "Dec 1, 2026 (feed only)",
+      "rechecked_old_link": true
+    }
+  ]
+}

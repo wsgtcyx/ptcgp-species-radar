@@ -1,0 +1,183 @@
+{
+ "run_id": "2026-12-05-101406-manual",
+ "platform": "pocketmads",
+ "window": {
+  "start": "2026-12-02T10:14:06+08:00",
+  "end": "2026-12-05T10:14:06+08:00",
+  "hours": 72,
+  "timezone": "Asia/Shanghai"
+ },
+ "coverage": {
+  "state": "attempted",
+  "reviewed_unique_urls": 4,
+  "directly_opened": 4,
+  "eligible": 2,
+  "verified_author_accounts_or_board_ids": 2,
+  "verified_parent_thread_count": 2,
+  "window_slices": {
+   "0-24h": 1,
+   "48-72h": 1
+  },
+  "latest_eligible_exact_published_utc": "2026-12-04T22:23:44.567540+00:00"
+ },
+ "routes": [
+  {
+   "platform": "pocketmads",
+   "status": "attempted",
+   "batches": 2,
+   "root_urls": [
+    "https://app.pocketmads.com/feed"
+   ],
+   "detail": "Fresh feed; four separate first-party originals and raw HTML datePublished/times; remainder of visible feed until Nov.7 predates cutoff."
+  }
+ ],
+ "next_run_cursors": [
+  {
+   "source_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "author_or_channel": "SwordTCG",
+   "parent": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "canonical_url": "https://app.pocketmads.com/feed/11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "last_verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "first_recorded_at": "2026-12-05T02:19:52.595620+00:00",
+   "created_utc": "2026-12-04T22:23:44.56754+00:00"
+  },
+  {
+   "source_id": "f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "author_or_channel": "Kycse",
+   "parent": "f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "canonical_url": "https://app.pocketmads.com/feed/f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "last_verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "first_recorded_at": "2026-12-04T02:00:05.704+00:00",
+   "created_utc": "2026-12-02T18:21:28.026825+00:00"
+  }
+ ],
+ "records": [
+  {
+   "kind": "post",
+   "platform": "pocketmads",
+   "source_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "canonical_url": "https://app.pocketmads.com/feed/11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "author": "SwordTCG",
+   "parent_thread_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+   "directly_opened": true,
+   "eligible": true,
+   "created_utc": "2026-12-04T22:23:44.56754+00:00",
+   "species": [
+    "Tyrantrum",
+    "Furfrou"
+   ],
+   "evidence": "本人署名的20张发布牌表：2怪颚龙、2多丽米亚、1宝宝暴龙、2颚之化石、2神奇糖果等。作者的附文主要呼吁回归排位，无胜率、实战说明或求优化。",
+   "reason": null,
+   "verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "original_language": "en",
+   "is_pocket": true,
+   "verification_method": "HTTP 200 original immutable snapshot, <time datetime>, username, original caption, actual 20 cards. Reopened direct HTML.",
+   "deck_intent": "submitted_player_decklist",
+   "previously_in_latest_evidence": false,
+   "exclusion_reason": null,
+   "review_state": "first_party_original_substantive",
+   "duplicate_of": null,
+   "previously_seen_in_7day_records": false,
+   "first_seen_at": "2026-12-05T02:19:52.595620+00:00",
+   "first_seen_precision": "取有记录的首次发现或逐条复核时刻，可能晚于实际发现",
+   "previously_qualified_in_7day_records": false,
+   "window_slice": "0-24h",
+   "published_at_bjt": "2026-12-05T06:23:44.567540+08:00"
+  },
+  {
+   "kind": "post",
+   "platform": "pocketmads",
+   "source_id": "f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "canonical_url": "https://app.pocketmads.com/feed/f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "author": "Kycse",
+   "parent_thread_id": "f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "directly_opened": true,
+   "eligible": true,
+   "created_utc": "2026-12-02T18:21:28.026825+00:00",
+   "species": [
+    "Scizor",
+    "Revavroom",
+    "Mantyke"
+   ],
+   "evidence": "20张实战牌表，超级巨钳螳螂ex主攻、普隆隆姆补位，小球飞鱼加速换位；报告15胜2负为作者自述。",
+   "reason": null,
+   "verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "original_language": "en",
+   "is_pocket": true,
+   "verification_method": "HTTP 200 original immutable snapshot, <time datetime>, username, original caption, actual 20 cards. Reopened direct HTML.",
+   "deck_intent": "ranked_decklist",
+   "previously_in_latest_evidence": true,
+   "exclusion_reason": null,
+   "review_state": "first_party_original_substantive",
+   "duplicate_of": null,
+   "previously_seen_in_7day_records": true,
+   "first_seen_at": "2026-12-04T02:00:05.704+00:00",
+   "first_seen_precision": "取有记录的首次发现或逐条复核时刻，可能晚于实际发现",
+   "previously_qualified_in_7day_records": true,
+   "window_slice": "48-72h",
+   "published_at_bjt": "2026-12-03T02:21:28.026825+08:00"
+  },
+  {
+   "kind": "post",
+   "platform": "pocketmads",
+   "source_id": "b699e0fe-c56f-46a0-bcf3-05c826afa53e",
+   "canonical_url": "https://app.pocketmads.com/feed/b699e0fe-c56f-46a0-bcf3-05c826afa53e",
+   "author": "Kycse",
+   "parent_thread_id": "b699e0fe-c56f-46a0-bcf3-05c826afa53e",
+   "directly_opened": true,
+   "eligible": false,
+   "created_utc": "2026-12-02T18:19:35.675934+00:00",
+   "species": [
+    "Scizor",
+    "Revavroom",
+    "Mantyke"
+   ],
+   "evidence": "相同作者与20张同名同数量牌表、基本相同说明，差别主要是卡面及第二版加实绩。",
+   "reason": "duplicate of f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "original_language": "en",
+   "is_pocket": true,
+   "verification_method": "HTTP 200 original immutable snapshot, <time datetime>, username, original caption, actual 20 cards. Reopened direct HTML.",
+   "deck_intent": "ranked_decklist",
+   "previously_in_latest_evidence": true,
+   "exclusion_reason": "duplicate of f9b3a6e2-df7f-4807-a074-bd9267cd39cb",
+   "review_state": "excluded_or_unverified",
+   "duplicate_of": null,
+   "previously_seen_in_7day_records": true,
+   "first_seen_at": "2026-12-04T02:00:05.704+00:00",
+   "first_seen_precision": "取有记录的首次发现或逐条复核时刻，可能晚于实际发现",
+   "previously_qualified_in_7day_records": false
+  },
+  {
+   "kind": "post",
+   "platform": "pocketmads",
+   "source_id": "d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+   "canonical_url": "https://app.pocketmads.com/feed/d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+   "author": "hmanconnor",
+   "parent_thread_id": "d624ecad-652c-46e1-a87c-a507a9d7f4fd",
+   "directly_opened": true,
+   "eligible": false,
+   "created_utc": "2026-12-01T19:03:05.725875+00:00",
+   "species": [
+    "Hoopa",
+    "Greninja",
+    "Absol"
+   ],
+   "evidence": "亲自直读后排打击主轴的20张牌表；确切原发时间在窗外。",
+   "reason": "outside window",
+   "verified_at": "2026-12-05T02:19:52.595620+00:00",
+   "original_language": "en",
+   "is_pocket": true,
+   "verification_method": "HTTP 200 original immutable snapshot, <time datetime>, username, original caption, actual 20 cards. Reopened direct HTML.",
+   "deck_intent": "ranked_decklist",
+   "previously_in_latest_evidence": false,
+   "exclusion_reason": "outside window",
+   "review_state": "excluded_or_unverified",
+   "duplicate_of": null,
+   "previously_seen_in_7day_records": true,
+   "first_seen_at": "2026-12-02T10:06:07+08:00",
+   "first_seen_precision": "取有记录的首次发现或逐条复核时刻，可能晚于实际发现",
+   "previously_qualified_in_7day_records": false
+  }
+ ]
+}

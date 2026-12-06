@@ -26,7 +26,7 @@ def url_ok(s):
     if not isinstance(s,str):return False
     u=urlsplit(s)
     return u.scheme in ('http','https') and bool(u.hostname) and not u.username and not u.password
-def verify(r,e):
+def verify(r,e,topics=None):
     run=r.get('run_id')
     if not isinstance(run,str) or not ID.fullmatch(run) or e.get('run_id')!=run:raise ValueError('Mismatched or unsafe run_id')
     wr=r['window']; we=e['window'];lo,hi=iso(wr['start']),iso(wr['end'])
@@ -63,9 +63,12 @@ def verify(r,e):
     passed=len(eligible)>=goals[0] and len(parents)>=goals[1]
     if not passed and q.get('quality_gate')=='passed':raise ValueError('Collection gate contradicts the measured counts')
     cs=r.get('candidates') or []
-    if cs and (not passed or any('gap_check' in c for c in cs)):
+    stats={'run_id':run,'window_end':wr['end'],'passed':passed,**counts}
+    if topics is not None:
+        stats['topics']=verify_report_sidecar(r,topics)
+    elif cs and (not passed or any('gap_check' in c for c in cs)):
         verify_topics(r,report_topics(r,e))
-    return {'run_id':run,'window_end':wr['end'],'passed':passed,**counts}
+    return stats
 def split(html):
     parts=[];vals=[];cursor=0
     for tag in TAGS:
@@ -184,6 +187,19 @@ def verify_topics(report,data):
         if len(authors)<2 or len(roots)<2:raise ValueError('Requires two distinguishable authors and two independent roots: '+slug)
         slugs.add(slug)
     return {'candidates':len(slugs),'minimum':data['minimum'],'shortfall':max(0,data['minimum']-len(slugs)),'evidence':len(by_id),'generated_at':data.get('generated_at')}
+def verify_report_sidecar(report,topics):
+    stats=verify_topics(report,topics)
+    candidates=report.get('candidates') or []
+    if not candidates:
+        return stats
+    # The immutable sidecar can supply originals from another verified batch.
+    # Verify the report's own references against those exact evidence rows too.
+    verify_topics(report,{**topics,'candidates':candidates})
+    def citations(items):
+        return {c['slug']:{source_key(ref) for ref in c['sources']} for c in items}
+    if citations(candidates)!=citations(topics['candidates']):
+        raise ValueError('Report and sidecar candidate slugs or citations differ')
+    return stats
 def report_topics(r,e):
     cs=r.get('candidates') or []
     records={source_key(row):row for row in e['records'] if row.get('eligible') is True}
@@ -205,13 +221,13 @@ def open_public(u):
 def prepare(args):
     src=args.pinned_html.read_bytes()
     if git_blob(src)!=args.expected_blob:raise ValueError('Pinned main/index.html Git blob mismatch')
-    report=read(args.report);evidence=read(args.evidence);stats=verify(report,evidence)
+    report=read(args.report);evidence=read(args.evidence)
     parts,old=all_slots(src);old_report=json.loads(old[0])
     if isinstance(old_report,dict):
         old_end=iso(old_report['window']['end']);new_end=iso(report['window']['end'])
         if new_end<old_end or (new_end==old_end and iso(report['generated_at'])<iso(old_report['generated_at'])):raise ValueError('Input is older than the pinned snapshot')
-    payloads=[report,evidence]
-    for idx,name,validator,stat_name in [(2,'usable',lambda value:verify_usable(report,evidence,value),'usable_counts'),(3,'topics',lambda value:verify_topics(report,value),'topics')]:
+    payloads=[report,evidence];addons={}
+    for idx,name,validator,stat_name in [(2,'usable',lambda value:verify_usable(report,evidence,value),'usable_counts'),(3,'topics',lambda value:verify_report_sidecar(report,value),'topics')]:
         file=getattr(args,name,None)
         if idx>=len(old):
             if file:raise ValueError('This Pages template lacks a '+name+' slot')
@@ -222,9 +238,11 @@ def prepare(args):
             if prior is not None:
                 try:validator(prior);addon=prior
                 except (ValueError,KeyError,TypeError,AttributeError):pass
-        if addon is not None:stats[stat_name]=validator(addon)
-        elif file:raise ValueError('Expected a complete '+name+' manifest')
+        if addon is not None and name=='usable':addons[stat_name]=validator(addon)
+        elif addon is None and file:raise ValueError('Expected a complete '+name+' manifest')
         payloads.append(addon)
+    stats=verify(report,evidence,payloads[3] if len(payloads)>3 else None)
+    stats.update(addons)
     out=join_slots(parts,[compact(v) if json.loads(previous)!=v else previous for v,previous in zip(payloads,old)])
     new_parts,embedded=all_slots(out)
     if new_parts!=parts or [json.loads(c) for c in embedded]!=payloads:raise ValueError('Template or payload changed outside its intended slots')
@@ -235,9 +253,10 @@ def verify_public(args):
     expected=args.built_html.read_bytes()
     body,status,final_url=open_public(args.url)
     if body!=expected:raise ValueError('Public response differs from the prepared homepage')
-    _,values=all_slots(body);report,evidence=map(json.loads,values[:2]);counts=verify(report,evidence)
+    _,values=all_slots(body);report,evidence=map(json.loads,values[:2])
+    topics=json.loads(values[3]) if len(values)>=4 else None
+    counts=verify(report,evidence,topics)
     if len(values)>=3 and (addon:=json.loads(values[2])) is not None:counts['usable_counts']=verify_usable(report,evidence,addon)
-    if len(values)>=4 and (addon:=json.loads(values[3])) is not None:counts['topics']=verify_topics(report,addon)
     return {'status':status,'url':final_url,'sha256':digest(body),'bytes':len(body),**counts}
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='op',required=True)

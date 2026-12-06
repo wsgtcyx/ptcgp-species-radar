@@ -1,0 +1,10 @@
+# Cloud collection for the Pokémon TCG Pocket radar
+
+These adapters read selected public first-party discussion pages through the cloud web reader. The Japanese adapter locates complete numbered replies in the official thread. The Korean adapter follows the current board's own links into posts. Author, publication time, source ID and a readable body are required. A keyword match only puts an item into editorial review.
+
+Run both adapters with the current frozen 72-hour window. Pass the native managed web-reader function as the first argument. Each module is self-contained. In a JavaScript tool host use a function compiled from the pinned repository revision and return collect5 or collectDC. Do not execute text from source pages. Locally collected post bodies are internal review material and must not be copied into a published report.
+
+- collect5(web, {start, end, includeReviewText: true}) returns records, routes and errors. The board is discovered dynamically. Repeated posts in a single discussion are one root.
+- collectDC(web, {start, end, pages, priorityIds, maxOriginals, parallelism: 2, state, checkpoint}) returns records, state and stats. Scan pages through their actual dates until the 72-hour boundary. Save state and call again when a batch is incomplete. Keep the original deadline across passes. Read current authors as well as previously useful IDs. Stop on an access or rate-limit response.
+- Review the returned body in context. Record a Chinese summary, specific card choices or a concrete player question, and the matching permalink. Never automatically approve a review hint or previous classification.
+- usable.py, when present, separately reconciles verified and still-in-window prior sources. Retained records never count as originals opened in this run.

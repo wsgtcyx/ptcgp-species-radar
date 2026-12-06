@@ -1,0 +1,3061 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-06-124354-cloud",
+  "window": {
+    "start": "2026-12-03T04:43:54Z",
+    "end": "2026-12-06T04:43:54Z"
+  },
+  "target": 150,
+  "counts": {
+    "usable": 191,
+    "checked_this_run": 181,
+    "retained": 10,
+    "roots": 145
+  },
+  "records": [
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918826",
+      "author": "나랑드사이다",
+      "evidence": "镜像局玩家起手摸到海边场地却没有先下，对手先放相同场地后自己无法再放，求教在镜像局里的铺场时机。",
+      "platform": "dcinside",
+      "source_id": "918826",
+      "parent_thread_id": "918826",
+      "verified_at": "2026-12-06T04:45:44.687621Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T04:32:10Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918822",
+      "author": "웨하쓰",
+      "evidence": "玩家具体征求古剑豹／戟脊龙的卡表，希望得到采用远足路线的版本。",
+      "platform": "dcinside",
+      "source_id": "918822",
+      "parent_thread_id": "918822",
+      "verified_at": "2026-12-06T04:45:45.467803Z",
+      "species": [
+        "Chien-Pao",
+        "Baxcalibur"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T04:27:36Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3xwewuo6s26",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "作者回顾曾用40HP化石配合治疗场地拖回合，主动弃掉化石以免送分；这次才从卡面关联看到盾甲龙进化线。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3xwewuo6s26",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3xwewuo6s26",
+      "verified_at": "2026-12-06T04:48:00.091073Z",
+      "species": [
+        "Shieldon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T03:55:51.118000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918810",
+      "author": "ㅇㅇ",
+      "evidence": "用蜂女王到达其自称13层的玩家解释改带喷雾、莎莉娜等调整，并说明如何通过拉出后排耗掉炎帝／喷火龙的能量。",
+      "platform": "dcinside",
+      "source_id": "918810",
+      "parent_thread_id": "918810",
+      "verified_at": "2026-12-06T04:45:50.849644Z",
+      "species": [
+        "Vespiquen",
+        "Entei",
+        "Charizard",
+        "Hoopa",
+        "Suicune",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T03:53:51Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3xvj6rwrk26",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "作者尝试在编辑器构思铁蚁快攻削牌，因两能量启动且找不到补能方案而搁置；考虑超级暴鲤龙又担心依赖小霞。属于明确放弃的构筑，未自称实战。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3xvj6rwrk26",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3xvj6rwrk26",
+      "verified_at": "2026-12-06T04:48:10.890366Z",
+      "species": [
+        "Durant",
+        "Gyarados"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T03:40:19.893000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918793",
+      "author": "먹2",
+      "evidence": "玩家使用炎帝／喷火龙达到大师球，自述胜率满意，原文没有给出百分比。",
+      "platform": "dcinside",
+      "source_id": "918793",
+      "parent_thread_id": "918793",
+      "verified_at": "2026-12-06T03:55:14.893000Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-114908-cloud-web-intake",
+      "mode": "retained",
+      "created_utc": "2026-12-06T03:01:56Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918792",
+      "author": "Lana",
+      "evidence": "800分排位玩家遇见三合一磁怪／皮卡丘、双弹瓦斯／超级阿勃梭鲁及双莉莉艾喷火龙，称自己的超级阿勃梭鲁弃牌帮助避免被拖输。",
+      "platform": "dcinside",
+      "source_id": "918792",
+      "parent_thread_id": "918792",
+      "verified_at": "2026-12-06T04:45:48.888175Z",
+      "species": [
+        "Magneton",
+        "Pikachu",
+        "Weezing",
+        "Absol",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T02:57:12Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918788",
+      "author": "나랑드사이다",
+      "evidence": "回归玩家原水君戟脊龙卡在第10层，问斗篷是否换成进化奇石",
+      "platform": "dcinside",
+      "source_id": "918788",
+      "parent_thread_id": "918788",
+      "verified_at": "2026-12-06T04:10:05Z",
+      "species": [
+        "Suicune",
+        "Baxcalibur"
+      ],
+      "origin_run_id": "2026-12-06-120414-cloud",
+      "mode": "retained",
+      "created_utc": "2026-12-06T02:33:21Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=weqOrU2BlAc",
+      "author": "CJStar Gaming",
+      "evidence": "作者分享凤王ex为洛奇亚ex充能至180伤害的构筑；在这一版以进化奇石减伤20并用火焰补丁、彩虹洞窟帮助补能。",
+      "platform": "youtube",
+      "source_id": "weqOrU2BlAc",
+      "parent_thread_id": "weqOrU2BlAc",
+      "verified_at": "2026-12-06T04:46:05.543422Z",
+      "species": [
+        "Ho-Oh",
+        "Lugia"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T02:10:17Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918766",
+      "author": "조로아_식스테일",
+      "evidence": "单套牌玩家报告用小号登上大师球，把赤红列作自己的关键位。正文不足以辨明简称对应的宝可梦。",
+      "platform": "dcinside",
+      "source_id": "918766",
+      "parent_thread_id": "918766",
+      "verified_at": "2026-12-06T04:45:39.959658Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-06T01:13:20Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918763",
+      "author": "ini",
+      "evidence": "讨论驱虫喷雾卡位可改娜姿、乔伊或移除道具",
+      "platform": "dcinside",
+      "source_id": "918763",
+      "parent_thread_id": "918763",
+      "verified_at": "2026-12-06T03:38:58Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-113637-cloud",
+      "mode": "retained",
+      "created_utc": "2026-12-06T01:10:25Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918740",
+      "author": "코나미의아들히어로",
+      "evidence": "回归玩家按推荐用胡帕和阿勃梭鲁组牌，报告打到大师球。",
+      "platform": "dcinside",
+      "source_id": "918740",
+      "parent_thread_id": "918740",
+      "verified_at": "2026-12-06T04:45:38.939167Z",
+      "species": [
+        "Hoopa",
+        "Absol"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T21:47:38Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918735",
+      "author": "칠슝좍",
+      "evidence": "求能打水君戟脊龙等热门牌组的构筑，并问如何限制神奇糖果快速展开",
+      "platform": "dcinside",
+      "source_id": "918735",
+      "parent_thread_id": "918735",
+      "verified_at": "2026-12-06T04:45:37.979971Z",
+      "species": [
+        "Suicune",
+        "Baxcalibur"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T19:23:58Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/381",
+      "author": "ID:v1Hn3MRn0",
+      "evidence": "玩家近期很少遇到新版胖丁，但指出自己未准备睡眠对策时这场对局相当吃力。",
+      "platform": "5ch",
+      "source_id": "1796206690-381",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:31.738000Z",
+      "species": [
+        "Jigglypuff"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T19:13:02.810000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918723",
+      "author": "대깨징",
+      "evidence": "作者用超级路卡利欧后手反复遇到七夕青鸟／甲贺忍蛙，手里只有一只宝可梦，铃铛响又压住精灵球。",
+      "platform": "dcinside",
+      "source_id": "918723",
+      "parent_thread_id": "918723",
+      "verified_at": "2026-12-06T04:45:37.825520Z",
+      "species": [
+        "Lucario",
+        "Altaria",
+        "Greninja",
+        "Chingling"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T17:51:11Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918718",
+      "author": "ini",
+      "evidence": "作者在20层遇到较多超级七夕青鸟，因此把娜姿放进自己的套牌。",
+      "platform": "dcinside",
+      "source_id": "918718",
+      "parent_thread_id": "918718",
+      "verified_at": "2026-12-06T04:45:38.708880Z",
+      "species": [
+        "Altaria"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T17:41:41Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=NezRLQZrcu0",
+      "author": "Luckycad",
+      "evidence": "作者列出休闲实测牌表，阿罗拉椰蛋树 ex 给前排100及随机后排50伤害，随后用狙射树枭选择已经受伤的目标再打100。",
+      "platform": "youtube",
+      "source_id": "NezRLQZrcu0",
+      "parent_thread_id": "NezRLQZrcu0",
+      "verified_at": "2026-12-06T04:47:10.027391Z",
+      "species": [
+        "Exeggutor",
+        "Decidueye"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T17:41:10Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918679",
+      "author": "OpenSP",
+      "evidence": "玩家报告当天掉70分，自己的手牌常卡住，对手的三首恶龙却能迅速进化。",
+      "platform": "dcinside",
+      "source_id": "918679",
+      "parent_thread_id": "918679",
+      "verified_at": "2026-12-06T04:45:59.725319Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T16:48:59Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918637",
+      "author": "ㅇㅇ",
+      "evidence": "玩家自己用超级快龙排位已三连败，向其他玩家请教操作。",
+      "platform": "dcinside",
+      "source_id": "918637",
+      "parent_thread_id": "918637",
+      "verified_at": "2026-12-06T04:46:06.307530Z",
+      "species": [
+        "Dragonite"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T15:01:21Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=7QvMf5ylTMk",
+      "author": "spragels Pocket",
+      "evidence": "玩家在排位中用甲贺忍蛙点后排，配合超级七夕青鸟快速收尾；作者选取个人打得最快的几场对局来演示启动顺序。",
+      "platform": "youtube",
+      "source_id": "7QvMf5ylTMk",
+      "parent_thread_id": "7QvMf5ylTMk",
+      "verified_at": "2026-12-06T04:47:04.846392Z",
+      "species": [
+        "Greninja",
+        "Altaria"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T15:00:09Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918628",
+      "author": "땅을기는지능",
+      "evidence": "作者解释自己的套牌带了喷火龙 Y 并明确为一张；图外文字未说明具体对局理由。",
+      "platform": "dcinside",
+      "source_id": "918628",
+      "parent_thread_id": "918628",
+      "verified_at": "2026-12-06T04:01:12.936000Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-114908-cloud-web-intake",
+      "mode": "retained",
+      "created_utc": "2026-12-05T14:46:52Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918615",
+      "author": "아린",
+      "evidence": "玩家想保留超级喷火龙 Y，看中它能多挨一击翻盘，询问这种场景能否抵得上占用的卡位。",
+      "platform": "dcinside",
+      "source_id": "918615",
+      "parent_thread_id": "918615",
+      "verified_at": "2026-12-06T04:49:30.872000Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T14:32:12Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=Un1NOX5LDd4",
+      "author": "たこやきGames",
+      "evidence": "作者用胡帕 ex 搭超级阿勃梭鲁 ex 和达克莱伊 ex，称难点在胡帕的操作；正文列出牌表二维码以及对炎帝 ex＋喷火龙、太阳伊布＋达克莱伊的对局。",
+      "platform": "youtube",
+      "source_id": "Un1NOX5LDd4",
+      "parent_thread_id": "Un1NOX5LDd4",
+      "verified_at": "2026-12-06T04:47:29.655195Z",
+      "species": [
+        "Hoopa",
+        "Absol",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T13:30:19Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918561",
+      "author": "ㅇㅇ",
+      "evidence": "作者描述对手后手铺出宝宝丁、胖丁与达克莱伊，自己的手牌卡住，面临被一次击倒的压力。",
+      "platform": "dcinside",
+      "source_id": "918561",
+      "parent_thread_id": "918561",
+      "verified_at": "2026-12-06T04:46:16.284572Z",
+      "species": [
+        "Igglybuff",
+        "Jigglypuff",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T13:16:50Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918546",
+      "author": "ㅇㅇ",
+      "evidence": "玩家构筑胡帕时仅剩一个补牌位，列出两名候选并问应留哪张。",
+      "platform": "dcinside",
+      "source_id": "918546",
+      "parent_thread_id": "918546",
+      "verified_at": "2026-12-06T04:45:43.525094Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T12:56:21Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918530",
+      "author": "스누피카소",
+      "evidence": "喷火龙玩家很少用第二张青绿挑衅，换成喷雾，并移除实际用处不多的另一喷火龙版本",
+      "platform": "dcinside",
+      "source_id": "918530",
+      "parent_thread_id": "918530",
+      "verified_at": "2026-12-06T04:46:36.815604Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T12:14:14Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918525",
+      "author": "ㅇㅇ",
+      "evidence": "作者报告自己用超级路卡利欧打到13层，个人胜率接近56%。",
+      "platform": "dcinside",
+      "source_id": "918525",
+      "parent_thread_id": "918525",
+      "verified_at": "2026-12-06T04:46:36.007617Z",
+      "species": [
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T12:06:38Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=YKI6momJwXw",
+      "author": "マキムラch",
+      "evidence": "作者用戽斗尖梭打第一场时，一边显示所用水系牌表，一边用字幕指出这招会让自己承受20点反伤。",
+      "platform": "youtube",
+      "source_id": "YKI6momJwXw",
+      "parent_thread_id": "YKI6momJwXw",
+      "verified_at": "2026-12-06T04:48:28.100275Z",
+      "species": [
+        "Barraskewda"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T12:00:10Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/369",
+      "author": "ID:8lJRhcEz0",
+      "evidence": "玩家报告自己起手摸不到基础宝可梦，对面第三回合已展开多种甲贺忍蛙；没有据此猜卡号或卡位数量。",
+      "platform": "5ch",
+      "source_id": "1796206690-369",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:31.739000Z",
+      "species": [
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T11:56:11.490000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918512",
+      "author": "ㅇㅇ",
+      "evidence": "玩家看到去掉超级喷火龙 Y 改带神奇糖果、或满编两张青绿的不同方案，询问目前构筑怎样取舍。",
+      "platform": "dcinside",
+      "source_id": "918512",
+      "parent_thread_id": "918512",
+      "verified_at": "2026-12-06T04:46:36.602850Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T11:42:41Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918471",
+      "author": "ㅇㅇ",
+      "evidence": "玩家询问喷火龙 Y 的训练家配置，具体比较一张满充加一张青绿，还是两张青绿。",
+      "platform": "dcinside",
+      "source_id": "918471",
+      "parent_thread_id": "918471",
+      "verified_at": "2026-12-06T04:46:35.898549Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T10:49:18Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918450",
+      "author": "아길레온",
+      "evidence": "玩家抱怨自己用的蜂女王套牌连铃铛响都难以击倒，指出具体的对局障碍。",
+      "platform": "dcinside",
+      "source_id": "918450",
+      "parent_thread_id": "918450",
+      "verified_at": "2026-12-06T04:46:37.410777Z",
+      "species": [
+        "Vespiquen",
+        "Chingling"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T10:30:33Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918429",
+      "author": "윽우지랑사귀고싶다",
+      "evidence": "玩家试用超级喷火龙 Y 时常赶不上成型，现在先给炎帝积四能量，询问是否应该调整启动顺序。",
+      "platform": "dcinside",
+      "source_id": "918429",
+      "parent_thread_id": "918429",
+      "verified_at": "2026-12-06T04:49:39.945000Z",
+      "species": [
+        "Charizard",
+        "Entei"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T10:07:53Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918417",
+      "author": "늅늅늅늅늅",
+      "evidence": "三首恶龙阿勃梭鲁玩家加入冰棒和治疗中心，兼顾小额回血及睡眠对局，报告个人连胜",
+      "platform": "dcinside",
+      "source_id": "918417",
+      "parent_thread_id": "918417",
+      "verified_at": "2026-12-06T04:46:42.479463Z",
+      "species": [
+        "Hydreigon",
+        "Absol"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:55:50Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918414",
+      "author": "ㅇㅇ",
+      "evidence": "频遇睡眠与胡帕，改回蜂女王，随即遇花舞鸟不利对局",
+      "platform": "dcinside",
+      "source_id": "918414",
+      "parent_thread_id": "918414",
+      "verified_at": "2026-12-06T04:46:43.232950Z",
+      "species": [
+        "Vespiquen",
+        "Hoopa",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:52:54Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918402",
+      "author": "한아",
+      "evidence": "玩家说明自己借用排名第15的三首恶龙＋阿勃梭鲁构筑并实测；只计其体验，不声称牌表原创。",
+      "platform": "dcinside",
+      "source_id": "918402",
+      "parent_thread_id": "918402",
+      "verified_at": "2026-12-06T04:46:42.461428Z",
+      "species": [
+        "Hydreigon",
+        "Absol"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:34:58Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=tMkoqYe_ybo",
+      "author": "ポメ生徒会長",
+      "evidence": "作者展示自用超级阿勃梭鲁 ex 牌表并演示实际对局中的训练家和布阵；开头的大师球排名画面与标题中的个人1400分目标相符。",
+      "platform": "youtube",
+      "source_id": "tMkoqYe_ybo",
+      "parent_thread_id": "tMkoqYe_ybo",
+      "verified_at": "2026-12-06T04:48:28.108360Z",
+      "species": [
+        "Absol"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:07:16Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vxazo45c2l",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "同一套牌的实操顺序：前期挂进化奇石，等对方攻击手成长后用吹风机移除自己的宝可梦道具，换金属核心屏障。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vxazo45c2l",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vx5iz2ss2l",
+      "verified_at": "2026-12-06T04:45:08.685563Z",
+      "species": [
+        "Mawile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:06:14.098000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vx5izjhk2l",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "同一作者解释超级大嘴娃启动慢，会被低能耗基础宝可梦抢血；进化奇石改善承伤，药水把富余能量转为续航，并称这套现在能挑战专家难度。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vx5izjhk2l",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vx5iz2ss2l",
+      "verified_at": "2026-12-06T04:44:45.746547Z",
+      "species": [
+        "Mawile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:04:15.967000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vx5iz2ss2l",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "作者自组单张超级大嘴娃配19张训练家的20张牌组。从用图鉴、手持透视镜补位，改为用新药水和进化奇石提升持续作战能力。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vx5iz2ss2l",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vx5iz2ss2l",
+      "verified_at": "2026-12-06T04:44:45.745856Z",
+      "species": [
+        "Mawile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:04:15.966000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918381",
+      "author": "야채부락리",
+      "evidence": "玩家注意到Mega路卡利欧退出常用名单，询问这套构筑目前能否使用。",
+      "platform": "dcinside",
+      "source_id": "918381",
+      "parent_thread_id": "918381",
+      "verified_at": "2026-12-06T04:46:41.772422Z",
+      "species": [
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T09:01:09Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/360",
+      "author": "ID:Fgr96Irz0",
+      "evidence": "玩家因起手不顺连败而转用日文简称ププダク的套牌，随后接连两场碰到阿尔宙斯。未用缩写补齐未知卡表。",
+      "platform": "5ch",
+      "source_id": "1796206690-360",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:31.739000Z",
+      "species": [
+        "Arceus"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T08:01:45.800000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918351",
+      "author": "Mysitc",
+      "evidence": "使用炎帝喷火龙爬分的玩家觉得实际节奏比预想慢，对面超级单核或巴布土拨和皮卡丘可能抢在蓄能前启动。",
+      "platform": "dcinside",
+      "source_id": "918351",
+      "parent_thread_id": "918351",
+      "verified_at": "2026-12-06T04:49:28.152000Z",
+      "species": [
+        "Charizard",
+        "Entei",
+        "Pawmot",
+        "Pikachu"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T07:55:09Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vszlimqc2e",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "同一实战的补充：开局靠刺尾虫、毒粉蛾、神奇糖果及驱虫喷雾展开；蜂女王直到牌库只余五张才到手，凯罗斯充当挡伤前排。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vszlimqc2e",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vsdsdoyk2e",
+      "verified_at": "2026-12-06T04:45:08.681407Z",
+      "species": [
+        "Vespiquen",
+        "Dustox",
+        "Wurmple",
+        "Pinsir"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T07:50:29.389000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vsnohts22e",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "同一作者把这套无ex虫队带入排位，遇到带两张花舞鸟的对手，并记录毒粉蛾迫使换位、浪费能量，最后蜂女王完成连续击倒。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vsnohts22e",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vsdsdoyk2e",
+      "verified_at": "2026-12-06T04:44:48.914984Z",
+      "species": [
+        "Vespiquen",
+        "Dustox",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T07:43:49.857000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3vsdsdoyk2e",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "玩家公开主题虫系套牌。以蝶结萌虻供能／支持蜂女王攻击，毒粉蛾干扰，凯罗斯作为前排争取时间。作者说明驱虫喷雾是主题卡位，平常更愿用娜姿。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vsdsdoyk2e",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3vsdsdoyk2e",
+      "verified_at": "2026-12-06T04:44:48.919463Z",
+      "species": [
+        "Vespiquen",
+        "Ribombee",
+        "Dustox",
+        "Pinsir"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T07:38:18.368000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/whimzeevt.bsky.social/post/3n3vppyldx22b",
+      "author": "whimzeevt.bsky.social",
+      "evidence": "玩家公开 Sleeping Beauty 的个人20张牌表，同时贴出同名牌组在C1排位高级球3段、666分的截图；牌表可辨达克莱伊、胖丁、胖可丁、青绵鸟与超级七夕青鸟。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:5g6h6y2zb5azm6wj4viomvl6/app.bsky.feed.post/3n3vppyldx22b",
+      "parent_thread_id": "at://did:plc:5g6h6y2zb5azm6wj4viomvl6/app.bsky.feed.post/3n3vppyldx22b",
+      "verified_at": "2026-12-06T04:44:56.411207Z",
+      "species": [
+        "Darkrai",
+        "Jigglypuff",
+        "Wigglytuff",
+        "Swablu",
+        "Altaria"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:51:26.330000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/whousedamachine.bsky.social/post/3n3votwta5c25",
+      "author": "whousedamachine.bsky.social",
+      "evidence": "玩家贴出随机对战上级单人模式100连胜截图及20张牌表。可辨古剑豹、凉脊龙、戟脊龙、水君。证据仅涉及单人对战。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:yshvw4oy2gkgbd6itzshn5vi/app.bsky.feed.post/3n3votwta5c25",
+      "parent_thread_id": "at://did:plc:yshvw4oy2gkgbd6itzshn5vi/app.bsky.feed.post/3n3votwta5c25",
+      "verified_at": "2026-12-06T04:44:48.954411Z",
+      "species": [
+        "Chien-Pao",
+        "Frigibax",
+        "Baxcalibur",
+        "Suicune"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:35:44.975000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918281",
+      "author": "웨하쓰",
+      "evidence": "作者根据多次实战，认为该套牌必须满编两张竹兰。文字未辨明图片中的物种。",
+      "platform": "dcinside",
+      "source_id": "918281",
+      "parent_thread_id": "918281",
+      "verified_at": "2026-12-06T04:46:41.644503Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:26:03Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918273",
+      "author": "땅을기는지능",
+      "evidence": "玩家称自己先出火恐龙时，对面使用炎帝喷火龙的人常立即投降。",
+      "platform": "dcinside",
+      "source_id": "918273",
+      "parent_thread_id": "918273",
+      "verified_at": "2026-12-06T04:47:02.468875Z",
+      "species": [
+        "Charmeleon",
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:20:13Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918260",
+      "author": "난_베니야",
+      "evidence": "玩家具体求教炎帝／超级喷火龙 Y 对局，问题是头两个回合即可能吃到60伤害。",
+      "platform": "dcinside",
+      "source_id": "918260",
+      "parent_thread_id": "918260",
+      "verified_at": "2026-12-06T04:49:36.811000Z",
+      "species": [
+        "Charizard",
+        "Entei"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:06:44Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918255",
+      "author": "일붕이",
+      "evidence": "玩家询问针对炎帝和喷火龙的构筑，称自己即使利用弱点也难突破对手。",
+      "platform": "dcinside",
+      "source_id": "918255",
+      "parent_thread_id": "918255",
+      "verified_at": "2026-12-06T04:46:47.583199Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T06:02:50Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918248",
+      "author": "도라지무침",
+      "evidence": "作者贴出自己打到15层的蜂女王套牌，称碰到花舞鸟时直接认输。",
+      "platform": "dcinside",
+      "source_id": "918248",
+      "parent_thread_id": "918248",
+      "verified_at": "2026-12-06T04:46:46.752597Z",
+      "species": [
+        "Vespiquen",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:53:20Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/353",
+      "author": "ID:E/paIDo00",
+      "evidence": "胡帕玩家复盘一次因连续回复与撤退，原本打出的30点、20点伤害被抹平的对局，并说明自己为何曾考虑投降。",
+      "platform": "5ch",
+      "source_id": "1796206690-353",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.431000Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:38:35.220000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/352",
+      "author": "ID:E/paIDo00",
+      "evidence": "针对梦幻加速位，玩家比较了可回收前排、第二枚能量后能攻击的优点，以及在场时施压不足的问题。",
+      "platform": "5ch",
+      "source_id": "1796206690-352",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.431000Z",
+      "species": [
+        "Mew"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:33:24.280000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/350",
+      "author": "ID:pVFGJLe80",
+      "evidence": "玩家更喜欢超级超梦搭蒂安希双攻击手或用幼年宝可梦加速；他亲自感到梦幻加速版本不理想。",
+      "platform": "5ch",
+      "source_id": "1796206690-350",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.431000Z",
+      "species": [
+        "Mewtwo",
+        "Diancie",
+        "Mew"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:25:04.690000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918223",
+      "author": "ㅇㅇ",
+      "evidence": "作者根据自己使用炎帝喷火龙的对局经验，推荐当时最难应对的阿罗拉九尾路线，并提出将小遥换成莎莉娜。",
+      "platform": "dcinside",
+      "source_id": "918223",
+      "parent_thread_id": "918223",
+      "verified_at": "2026-12-06T04:46:46.838726Z",
+      "species": [
+        "Ninetales",
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:13:40Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918218",
+      "author": "포늅이",
+      "evidence": "玩家已用古剑豹／水君／戟脊龙试打，仍输给炎帝喷火龙，向其他玩家征集克制套牌。",
+      "platform": "dcinside",
+      "source_id": "918218",
+      "parent_thread_id": "918218",
+      "verified_at": "2026-12-06T04:47:06.382197Z",
+      "species": [
+        "Chien-Pao",
+        "Suicune",
+        "Baxcalibur",
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T05:05:56Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/347",
+      "author": "ID:L0DBNf+S0",
+      "evidence": "玩家在比较超级路卡利欧的使用价值时，具体指出它不用承受专门打击基础宝可梦的风险。",
+      "platform": "5ch",
+      "source_id": "1796206690-347",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.431000Z",
+      "species": [
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T04:50:44.690000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/344",
+      "author": "ID:g8Ya4vkb0",
+      "evidence": "玩家解释简单攻击手的入牌门槛：会与七夕青鸟或路卡利欧比较，低于基准就缺少卡位理由；下一张宝石海星只是他举的预判例子。",
+      "platform": "5ch",
+      "source_id": "1796206690-344",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.432000Z",
+      "species": [
+        "Altaria",
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T04:37:09.010000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918192",
+      "author": "hem",
+      "evidence": "问第一伙伴版小火龙是否需要在牌组中放满两张",
+      "platform": "dcinside",
+      "source_id": "918192",
+      "parent_thread_id": "918192",
+      "verified_at": "2026-12-06T04:46:47.570186Z",
+      "species": [
+        "Charmander",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T04:05:18Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/338",
+      "author": "ID:ZknaacpJ0",
+      "evidence": "作者实际选用皮丘与振翼发，认为皮丘的卡位可以交给其他能加速的幼年宝可梦。",
+      "platform": "5ch",
+      "source_id": "1796206690-338",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.432000Z",
+      "species": [
+        "Pichu",
+        "Flutter Mane"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T03:42:23.670000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918179",
+      "author": "gogo",
+      "evidence": "玩家报告从高级球3起步，短暂试斗牌后改用骑拉帝纳，打出16胜4负升大师球。",
+      "platform": "dcinside",
+      "source_id": "918179",
+      "parent_thread_id": "918179",
+      "verified_at": "2026-12-06T04:46:48.306427Z",
+      "species": [
+        "Giratina"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T03:13:18Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/arakin.bsky.social/post/3n3vdco4rfs23",
+      "author": "arakin.bsky.social",
+      "evidence": "作者贴大师晋级、当前20张牌表与分享码，个人估计胜率五至六成。图中可辨露奈雅拉、随风球和美洛耶塔；文中提议新洛奇亚推出后替代随风球，尚未实测这项替换。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:gghw7n7lvmxiyo3d7spnitbo/app.bsky.feed.post/3n3vdco4rfs23",
+      "parent_thread_id": "at://did:plc:gghw7n7lvmxiyo3d7spnitbo/app.bsky.feed.post/3n3vdco4rfs23",
+      "verified_at": "2026-12-06T04:44:48.862296Z",
+      "species": [
+        "Lunala",
+        "Drifblim",
+        "Meloetta",
+        "Lugia"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T03:09:14.258000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918174",
+      "author": "Lana",
+      "evidence": "作者展示娱乐套牌，称自己可在先手第二回合做出一能量的弱化版三首恶龙效果，建议在普通对局尝试。",
+      "platform": "dcinside",
+      "source_id": "918174",
+      "parent_thread_id": "918174",
+      "verified_at": "2026-12-06T04:47:18.955373Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T03:01:19Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=iEBVzkPhJ3U",
+      "author": "アスタリスク@Asutarisuku",
+      "evidence": "作者用胖丁让对手睡眠，在对方无法行动的回合攒能量让蒂安希收尾；他同时指出这套牌的起手依赖梦幻，卡手时难以补救。",
+      "platform": "youtube",
+      "source_id": "iEBVzkPhJ3U",
+      "parent_thread_id": "iEBVzkPhJ3U",
+      "verified_at": "2026-12-06T04:46:58.294417Z",
+      "species": [
+        "Jigglypuff",
+        "Diancie",
+        "Mew"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T03:00:22Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918143",
+      "author": "ㅇㅇ",
+      "evidence": "玩家亲测铃铛响先手站前，有效压住对方原本可打精灵球的回合。",
+      "platform": "dcinside",
+      "source_id": "918143",
+      "parent_thread_id": "918143",
+      "verified_at": "2026-12-06T04:47:36.393052Z",
+      "species": [
+        "Chingling"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T01:32:15Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/317",
+      "author": "ID:L0DBNf+S0",
+      "evidence": "玩家比较所见妙蛙花与水箭龟的搭档，主张水系二阶套牌应考虑水君，并指出要为妙蛙花以外的牌消耗提取物会增加卡手；以炎帝喷火龙各牌能互相配合作为对照。",
+      "platform": "5ch",
+      "source_id": "1796206690-317",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:34.432000Z",
+      "species": [
+        "Venusaur",
+        "Blastoise",
+        "Suicune",
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T00:36:32.220000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918112",
+      "author": "ㅇㅇ",
+      "evidence": "作者建议因七夕青鸟／甲贺忍蛙多配铃铛响，超级路卡利欧套牌应调整其道具卡位。",
+      "platform": "dcinside",
+      "source_id": "918112",
+      "parent_thread_id": "918112",
+      "verified_at": "2026-12-06T04:47:35.799125Z",
+      "species": [
+        "Lucario",
+        "Altaria",
+        "Greninja",
+        "Chingling"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-05T00:31:51Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918102",
+      "author": "ㅇㅇ",
+      "evidence": "玩家比较近季以少数热门套牌升分与本季高段位的亲身对阵，列出胡帕、三首恶龙、单炎帝、甲贺忍蛙、水君和蒂安希等不同体系，称实战很难预测对手。",
+      "platform": "dcinside",
+      "source_id": "918102",
+      "parent_thread_id": "918102",
+      "verified_at": "2026-12-06T04:47:46.673522Z",
+      "species": [
+        "Hoopa",
+        "Hydreigon",
+        "Entei",
+        "Greninja",
+        "Suicune",
+        "Diancie"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T23:59:47Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918093",
+      "author": "아머까오",
+      "evidence": "玩家复盘对手需要预先蓄力的套牌，指出进化奇石应交给蒂安希。",
+      "platform": "dcinside",
+      "source_id": "918093",
+      "parent_thread_id": "918093",
+      "verified_at": "2026-12-06T04:47:50.400544Z",
+      "species": [
+        "Diancie"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T23:36:53Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918089",
+      "author": "ㅇㅇ",
+      "evidence": "作者遇过小碎钻／蒂安希搭超梦、双蒂安希及爱管侍负责打后排的不同版本。",
+      "platform": "dcinside",
+      "source_id": "918089",
+      "parent_thread_id": "918089",
+      "verified_at": "2026-12-06T04:47:35.717496Z",
+      "species": [
+        "Carbink",
+        "Diancie",
+        "Mewtwo",
+        "Indeedee"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T23:16:27Z"
+    },
+    {
+      "canonical_url": "https://app.pocketmads.com/feed/11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "author": "SwordTCG",
+      "evidence": "SwordTCG 的个人20张牌表，包含两张暴颚龙、两种多丽米亚各一张、一张宝宝暴龙、两张颚之化石及两张神奇糖果。正文主要讨论该站排位人数，没有宣称此牌表胜率。",
+      "platform": "pocketmads",
+      "source_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "parent_thread_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "verified_at": "2026-12-06T04:44:49.998554Z",
+      "species": [
+        "Tyrantrum",
+        "Furfrou",
+        "Tyrunt"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T22:23:44.567540Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918066",
+      "author": "건축학과",
+      "evidence": "从对局角度列出炎帝挂进化奇石、喷火龙从能量区接能时打30伤、青绿的挑衅三项压力。",
+      "platform": "dcinside",
+      "source_id": "918066",
+      "parent_thread_id": "918066",
+      "verified_at": "2026-12-06T04:47:51.602560Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T18:12:41Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918064",
+      "author": "ㅇㅇ",
+      "evidence": "玩家询问如何对喷火龙，称自从对方有能给一能量的火恐龙后，自己就很难获胜。",
+      "platform": "dcinside",
+      "source_id": "918064",
+      "parent_thread_id": "918064",
+      "verified_at": "2026-12-06T04:47:55.289462Z",
+      "species": [
+        "Charmeleon",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T18:09:57Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918057",
+      "author": "ㅇㅇ",
+      "evidence": "作者分享梦幻／蒂安希套牌，明确说选择拉鲁拉丝是为了减少卡手。",
+      "platform": "dcinside",
+      "source_id": "918057",
+      "parent_thread_id": "918057",
+      "verified_at": "2026-12-06T04:47:56.445640Z",
+      "species": [
+        "Mew",
+        "Diancie",
+        "Ralts"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T17:47:19Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/r-ace.bsky.social/post/3n3ud4bpao22e",
+      "author": "r-ace.bsky.social",
+      "evidence": "作者公布大师达成，并附当次对局、晋级和20张完整火系牌表截图；亲自查看原始图片。仅把喷火龙记为可辨的基础物种，未据低清卡图补卡号。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:uhv5ozcgsw3ejoo3ny6etyak/app.bsky.feed.post/3n3ud4bpao22e",
+      "parent_thread_id": "at://did:plc:uhv5ozcgsw3ejoo3ny6etyak/app.bsky.feed.post/3n3ud4bpao22e",
+      "verified_at": "2026-12-06T04:44:52.571020Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T17:33:00.171000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918048",
+      "author": "건축학과",
+      "evidence": "作者推荐巴大蝶搭超级蜥蜴王给新手，理由是容易操作且能针对恶系。",
+      "platform": "dcinside",
+      "source_id": "918048",
+      "parent_thread_id": "918048",
+      "verified_at": "2026-12-06T04:47:37.205431Z",
+      "species": [
+        "Butterfree",
+        "Sceptile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T17:20:28Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/306",
+      "author": "ID:pIqUT0KE0",
+      "evidence": "玩家分析喷火龙体系的强点来自火恐龙加速、喷火龙本身与挑衅的组合；以同样能用挑衅却较少出现的水箭龟和妙蛙花作对照。",
+      "platform": "5ch",
+      "source_id": "1796206690-306",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.050000Z",
+      "species": [
+        "Charmeleon",
+        "Charizard",
+        "Blastoise",
+        "Venusaur"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T16:40:44.470000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/305",
+      "author": "ID:pVFGJLe80",
+      "evidence": "回帖人质疑把无法享受火恐龙能量加速的轰擂金刚猩放在备战区后由谁输出，并提示甲贺忍蛙配赤日是可比较的现有方案。",
+      "platform": "5ch",
+      "source_id": "1796206690-305",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.050000Z",
+      "species": [
+        "Rillaboom",
+        "Charmeleon",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T16:19:28.510000Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=0eQzpUxZGbU",
+      "author": "ボオルトオレ【ポケポケデッキ解説】【サカつく2026解説】",
+      "evidence": "作者把超级阿勃梭鲁 ex 和超级勾魂眼 ex 放进同一副牌，给出两个牌表二维码，分别讨论卡鲁穆与琴音两个支援卡位置，并点出花舞鸟对局的困难。",
+      "platform": "youtube",
+      "source_id": "0eQzpUxZGbU",
+      "parent_thread_id": "0eQzpUxZGbU",
+      "verified_at": "2026-12-06T04:46:27.363156Z",
+      "species": [
+        "Absol",
+        "Sableye",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T16:11:42Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/304",
+      "author": "ID:j0YX8HpH0",
+      "evidence": "就用轰擂金刚猩应对环境的提议，回帖人提出两种失利情形：掷硬币不利，或成功拉出对手的超级进化宝可梦后反遭击倒。属于对方案的评估。",
+      "platform": "5ch",
+      "source_id": "1796206690-304",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.050000Z",
+      "species": [
+        "Rillaboom"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T16:10:53.630000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918032",
+      "author": "탈출버튼",
+      "evidence": "玩家试过电蜘蛛后指出每回合稳定麻痹的价值，并把妮莫视为关键卡。",
+      "platform": "dcinside",
+      "source_id": "918032",
+      "parent_thread_id": "918032",
+      "verified_at": "2026-12-06T04:47:36.475893Z",
+      "species": [
+        "Galvantula"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:55:24Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918029",
+      "author": "brrrah",
+      "evidence": "作者未亲自操练甲贺忍蛙，向玩家询问与胡帕对阵时哪套牌占优。",
+      "platform": "dcinside",
+      "source_id": "918029",
+      "parent_thread_id": "918029",
+      "verified_at": "2026-12-06T04:47:42.489776Z",
+      "species": [
+        "Greninja",
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:46:15Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918021",
+      "author": "ㅇㅇ",
+      "evidence": "玩家已反复使用月月熊，希望获得另一套有新意、胜率不错的构筑。",
+      "platform": "dcinside",
+      "source_id": "918021",
+      "parent_thread_id": "918021",
+      "verified_at": "2026-12-06T04:47:41.989645Z",
+      "species": [
+        "Ursaluna"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:23:08Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918013",
+      "author": "웨하쓰",
+      "evidence": "作者试了大嘴娃几局后投入两张金属核心屏障，询问哪套钢系牌能实际利用这两个卡位。",
+      "platform": "dcinside",
+      "source_id": "918013",
+      "parent_thread_id": "918013",
+      "verified_at": "2026-12-06T04:47:41.309984Z",
+      "species": [
+        "Mawile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:15:26Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/302",
+      "author": "ID:DMdXEo0A0",
+      "evidence": "玩家在青绿的挑衅变强的环境下，提出重新考虑轰擂金刚猩作为构筑选择。这是环境应对提议，未给实测。",
+      "platform": "5ch",
+      "source_id": "1796206690-302",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.050000Z",
+      "species": [
+        "Rillaboom"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:11:43.310000Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=nfXBSxOcem4",
+      "author": "spragels Pocket",
+      "evidence": "玩家举自己用洗翠黏美龙取得连胜时的具体对局来解释兼顾承伤与输出的用法，正文没有提供精确连胜场数。",
+      "platform": "youtube",
+      "source_id": "nfXBSxOcem4",
+      "parent_thread_id": "nfXBSxOcem4",
+      "verified_at": "2026-12-06T04:47:04.583403Z",
+      "species": [
+        "Goodra"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T15:00:20Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/heiseinoize.bsky.social/post/3n3u24kmf3s2j",
+      "author": "heiseinoize.bsky.social",
+      "evidence": "C1以三首恶龙升大师，称从高级3起段共17战13胜4负，用它打短局，并解释草系对手较少是其判断。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:nicacupype7hojmawwnduipp/app.bsky.feed.post/3n3u24kmf3s2j",
+      "parent_thread_id": "at://did:plc:nicacupype7hojmawwnduipp/app.bsky.feed.post/3n3u24kmf3s2j",
+      "verified_at": "2026-12-06T04:44:52.571171Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T14:52:05.815000Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=U6CPyzmfh-A",
+      "author": "つるおかかものはし",
+      "evidence": "作者自述让百变怪在维持睡眠期间蓄能并用流星群；本人封面呈现胖丁、百变怪、超级快龙ex与招式，视频取样画面中出现对局。本轮单凭封面和抽帧无法还原全套20张。",
+      "platform": "youtube",
+      "source_id": "U6CPyzmfh-A",
+      "parent_thread_id": "U6CPyzmfh-A",
+      "verified_at": "2026-12-06T04:48:09.492738Z",
+      "species": [
+        "Ditto",
+        "Jigglypuff",
+        "Dragonite"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T14:42:03Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=gq_FkqWX8U8",
+      "author": "Luckycad",
+      "evidence": "甲贺忍蛙先给后排造成伤害，再用月伊布 ex 将受伤目标拉到前排；玩家最终牌表同带两张普通月伊布和一张 ex。",
+      "platform": "youtube",
+      "source_id": "gq_FkqWX8U8",
+      "parent_thread_id": "gq_FkqWX8U8",
+      "verified_at": "2026-12-06T04:47:09.879362Z",
+      "species": [
+        "Umbreon",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T14:10:56Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/295",
+      "author": "ID:cW4G52YF0",
+      "evidence": "玩家连续两场遇见三首恶龙，均见对手先手第二回合进化，结果一胜一负；另称自己使用这体系时遭遇五连败。",
+      "platform": "5ch",
+      "source_id": "1796206690-295",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.051000Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T13:56:24.040000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917891",
+      "author": "Guts",
+      "evidence": "玩家根据他人牌表亲自打出了七连胜，选择宝可梦中心工作人员版三首恶龙，并称正从掉分后往回打。",
+      "platform": "dcinside",
+      "source_id": "917891",
+      "parent_thread_id": "917891",
+      "verified_at": "2026-12-06T04:48:04.660956Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T13:31:20Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917852",
+      "author": "ㅇㅇ",
+      "evidence": "作者从勉强维持60%个人胜率的喷火龙改用甲贺忍蛙／七夕青鸟，称打出七连胜，并把低能量需求和幸运蛋列为原因。",
+      "platform": "dcinside",
+      "source_id": "917852",
+      "parent_thread_id": "917852",
+      "verified_at": "2026-12-06T04:48:10.403324Z",
+      "species": [
+        "Greninja",
+        "Altaria",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T12:41:07Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917842",
+      "author": "ini",
+      "evidence": "作者解释自己原来给三首恶龙配置两张博士、两张模仿和一张莎莉娜，另测试过喷雾与宝可梦中心工作人员的卡位。",
+      "platform": "dcinside",
+      "source_id": "917842",
+      "parent_thread_id": "917842",
+      "verified_at": "2026-12-06T04:48:10.501307Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T12:24:09Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=0ml68A8dLgc",
+      "author": "マキムラch",
+      "evidence": "玩家用河马兽作主攻，展示第一场及实际牌表。字幕具体比较三能量100伤害、要投币的代价，以及给基础形态沙河马戴头盔的选择。",
+      "platform": "youtube",
+      "source_id": "0ml68A8dLgc",
+      "parent_thread_id": "0ml68A8dLgc",
+      "verified_at": "2026-12-06T04:48:28.101527Z",
+      "species": [
+        "Hippowdon",
+        "Hippopotas"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T12:00:01Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/286",
+      "author": "ID:NclxI5ef0",
+      "evidence": "玩家描述一场败局：对手手里只剩一张牌，回合开始抽牌后仍用两张手牌以最快速度进化出三首恶龙。",
+      "platform": "5ch",
+      "source_id": "1796206690-286",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.051000Z",
+      "species": [
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T11:23:55.040000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917762",
+      "author": "ㅇㅇ",
+      "evidence": "作者亲试满编青绿和神奇糖果的赛事版炎帝喷火龙后觉得卡手，改用两张补牌卡加快20张的循环。",
+      "platform": "dcinside",
+      "source_id": "917762",
+      "parent_thread_id": "917762",
+      "verified_at": "2026-12-06T04:48:14.845912Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T11:15:42Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917750",
+      "author": "ㅇㅇ",
+      "evidence": "作者用月月熊套牌遇到连续三次硬币反面，报告自己的喵喵和两只月月熊均被击倒。",
+      "platform": "dcinside",
+      "source_id": "917750",
+      "parent_thread_id": "917750",
+      "verified_at": "2026-12-06T04:48:15.436243Z",
+      "species": [
+        "Ursaluna",
+        "Meowth"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T11:00:22Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/273",
+      "author": "ID:8CFuupnQ0",
+      "evidence": "玩家在胡帕与达克莱伊配合中加入火箭队瓦斯弹。若太早用掉双弹瓦斯的毒和灼伤，后续处理对手主攻的难度会上升。",
+      "platform": "5ch",
+      "source_id": "1796206690-273",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.051000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai",
+        "Koffing",
+        "Weezing"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:56:08.010000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/272",
+      "author": "ID:8CFuupnQ0",
+      "evidence": "玩家比较胡帕打出100伤和搭配达克莱伊补到120伤的路线，同时指出需要的能量太高，难以作为稳妥应对。",
+      "platform": "5ch",
+      "source_id": "1796206690-272",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:37.051000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:52:59.900000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917717",
+      "author": "메타몽몽",
+      "evidence": "作者偶尔使用胖丁和达克莱伊的套牌，说明留下这副牌是想继续使用自己喜欢的胖丁。",
+      "platform": "dcinside",
+      "source_id": "917717",
+      "parent_thread_id": "917717",
+      "verified_at": "2026-12-06T04:48:20.012355Z",
+      "species": [
+        "Jigglypuff",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:46:16Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=7n7saAHce2s",
+      "author": "ポメ生徒会長",
+      "evidence": "作者实际演示超级甲贺忍蛙 ex 排位构筑，画面同时列牌表、后排布阵和宝可梦进化；分数是作者个人排位成绩。",
+      "platform": "youtube",
+      "source_id": "7n7saAHce2s",
+      "parent_thread_id": "7n7saAHce2s",
+      "verified_at": "2026-12-06T04:48:28.109806Z",
+      "species": [
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:37:22Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/269",
+      "author": "ID:cW4G52YF0",
+      "evidence": "玩家说会在喷火龙套牌放入神奇糖果，并分享以这一选择出其不意的体验。",
+      "platform": "5ch",
+      "source_id": "1796206690-269",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:18:47.540000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/266",
+      "author": "ID:7NeDfZHDM",
+      "evidence": "回复者具体提出胡帕可采用除虫喷雾，没有报告采用后的战绩。",
+      "platform": "5ch",
+      "source_id": "1796206690-266",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:13:44.100000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/265",
+      "author": "ID:6VAchqok0",
+      "evidence": "玩家说自己有时会给战斗场宝可梦配斗篷；提出用风露打耐久、在睡眠增多时换面纱，若三首恶龙或妙蛙花增加则考虑叶伊布与火伊布。后两项为条件性换卡。",
+      "platform": "5ch",
+      "source_id": "1796206690-265",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Leafeon",
+        "Flareon",
+        "Hydreigon",
+        "Venusaur"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:07:12.300000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/264",
+      "author": "ID:A/hhllcR0",
+      "evidence": "玩家谈百变怪与大比鸟搭配时抱怨对手几乎都用基础宝可梦。可作为实际遇到的对手类型，楼内没有战绩或卡表。",
+      "platform": "5ch",
+      "source_id": "1796206690-264",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Ditto",
+        "Pidgeot"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:06:10.090000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917705",
+      "author": "한그",
+      "evidence": "玩家亲见两皮丘、两花舞鸟、一超级超梦的套牌，向有使用经验的人询问效果。",
+      "platform": "dcinside",
+      "source_id": "917705",
+      "parent_thread_id": "917705",
+      "verified_at": "2026-12-06T04:48:25.222829Z",
+      "species": [
+        "Pichu",
+        "Oricorio",
+        "Mewtwo"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T09:03:54Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/261",
+      "author": "ID:51HRkpyH0",
+      "evidence": "玩家比较针类道具配达克莱伊削血，及胡帕打后排再用赤日调位两种打法。",
+      "platform": "5ch",
+      "source_id": "1796206690-261",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:52:22.400000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/259",
+      "author": "ID:fAx8hWQF0",
+      "evidence": "玩家给出不利对局的一条应对思路：先攻击备战区，再借助赤日调出目标找胜机。",
+      "platform": "5ch",
+      "source_id": "1796206690-259",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:43:27.420000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/258",
+      "author": "ID:f5ElFrDz0",
+      "evidence": "玩家询问带胡帕后的针对方案，担心仅靠达克莱伊的特性不足；对手在原文中简称为“鸟”。",
+      "platform": "5ch",
+      "source_id": "1796206690-258",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:40:36.070000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/254",
+      "author": "ID:amTMaop3M",
+      "evidence": "玩家看过牌表后点名想加小菊儿，同时指出已经没有空余卡位。讨论的是一张训练家卡的取舍，未从这楼单独认定所用物种。",
+      "platform": "5ch",
+      "source_id": "1796206690-254",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:27:01.950000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/251",
+      "author": "ID:VslEHr0p0",
+      "evidence": "玩家反馈自己的咚咚鼠与花舞鸟体系难以击败喷火龙和炎帝，明确指出一个不利对阵，未给胜率和改牌方案。",
+      "platform": "5ch",
+      "source_id": "1796206690-251",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Dedenne",
+        "Oricorio",
+        "Charizard",
+        "Entei"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:21:54.650000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/250",
+      "author": "ID:cgRkITRc0",
+      "evidence": "玩家表示自己在高级球段位看不到胡帕，并以能否打出120至140伤作为判断该套牌是否适用的门槛。属于个人段位观察。",
+      "platform": "5ch",
+      "source_id": "1796206690-250",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.671000Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T08:12:38.200000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/248",
+      "author": "ID:51HRkpyH0",
+      "evidence": "玩家指出后排防护应能应对胡帕、甲贺忍蛙等常见的备战区狙击；本楼没有单列装备卡名。",
+      "platform": "5ch",
+      "source_id": "1796206690-248",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Hoopa",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:53:17.620000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/247",
+      "author": "ID:51HRkpyH0",
+      "evidence": "玩家明确采用花舞鸟来针对完全由基础 ex 组成的牌组。",
+      "platform": "5ch",
+      "source_id": "1796206690-247",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:51:11.620000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/246",
+      "author": "ID:NclxI5ef0",
+      "evidence": "凤王 ex／洛奇亚 ex 玩家在排位频遇花舞鸟，另指出旧大比鸟的每回合强制换位带来的问题。",
+      "platform": "5ch",
+      "source_id": "1796206690-246",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Ho-Oh",
+        "Lugia",
+        "Oricorio",
+        "Pidgeot"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:40:31.690000Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=fI5frZKIf7o",
+      "author": "リジル -RIZIRU-",
+      "evidence": "玩家在自己的喷火龙牌表中测试青绿的挑衅，画面显示对局使用训练家卡时完整的火系牌表和所占卡位。",
+      "platform": "youtube",
+      "source_id": "fI5frZKIf7o",
+      "parent_thread_id": "fI5frZKIf7o",
+      "verified_at": "2026-12-06T04:48:28.111280Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:15:02Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/244",
+      "author": "ID:oKKi11ZY0",
+      "evidence": "新手具体比较保护斗篷、大披风、Clear Veil 与气球，想弄明白多轴套牌中爱管侍、厄诡椪的后排装备该怎么选。",
+      "platform": "5ch",
+      "source_id": "1796206690-244",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Dedenne",
+        "Indeedee",
+        "Oricorio",
+        "Ogerpon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:12:25.680000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917632",
+      "author": "뎀겜",
+      "evidence": "在水君／甲贺忍蛙中，作者询问普通甲贺忍蛙1张加 ex 2张，还是普通2张加 ex 1张。",
+      "platform": "dcinside",
+      "source_id": "917632",
+      "parent_thread_id": "917632",
+      "verified_at": "2026-12-06T04:48:40.856792Z",
+      "species": [
+        "Suicune",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T07:00:31Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917631",
+      "author": "행뽀",
+      "evidence": "作者在炎帝喷火龙里加入满充，却发现它无法触发所期待的30伤，询问它在牌组里是否专为超级喷火龙 Y 服务。",
+      "platform": "dcinside",
+      "source_id": "917631",
+      "parent_thread_id": "917631",
+      "verified_at": "2026-12-06T04:49:39.734000Z",
+      "species": [
+        "Charizard",
+        "Entei"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:59:59Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917630",
+      "author": "건축학과",
+      "evidence": "作者报告用巴大蝶／蜥蜴王升大师球，另说自己的牌表还欠四个卡位；文字未列具体缺卡。",
+      "platform": "dcinside",
+      "source_id": "917630",
+      "parent_thread_id": "917630",
+      "verified_at": "2026-12-06T04:48:44.910205Z",
+      "species": [
+        "Butterfree",
+        "Sceptile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:59:25Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917628",
+      "author": "ㅇㅇ",
+      "evidence": "玩家准备在睡眠队进一步增加时加入猫鼬斩，同时也想用它处理中间遇到的铃铛响。",
+      "platform": "dcinside",
+      "source_id": "917628",
+      "parent_thread_id": "917628",
+      "verified_at": "2026-12-06T04:48:45.464070Z",
+      "species": [
+        "Zangoose",
+        "Chingling"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:57:54Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/240",
+      "author": "ID:NkZumxSz0",
+      "evidence": "玩家实测串内推荐的牌表，输给对手装备进化奇石的双爱管侍；明确区分了自己试用的套牌与对手。",
+      "platform": "5ch",
+      "source_id": "1796206690-240",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Indeedee"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:51:34.540000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917620",
+      "author": "ㅇㅇ",
+      "evidence": "准备使用超级路卡利欧的作者询问目前是否习惯省去飞腿郎和盆才怪。",
+      "platform": "dcinside",
+      "source_id": "917620",
+      "parent_thread_id": "917620",
+      "verified_at": "2026-12-06T04:48:45.489220Z",
+      "species": [
+        "Lucario",
+        "Hitmonlee",
+        "Bonsly"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:42:20Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/239",
+      "author": "ID:Jp6I1SrX0",
+      "evidence": "玩家打胡帕时会用披风或场地诱出吹风机，再挂后排防护斗篷；也提出用水伊布调动对手后排的胡帕和达克莱伊。",
+      "platform": "5ch",
+      "source_id": "1796206690-239",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai",
+        "Vaporeon",
+        "Sylveon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:26:42.560000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/238",
+      "author": "ID:Jp6I1SrX0",
+      "evidence": "针对炎帝与喷火龙，玩家建议先强制换动后排进化线消耗能量，并说明披风或仙子伊布回复可以承受对方的连续伤害。",
+      "platform": "5ch",
+      "source_id": "1796206690-238",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Vaporeon",
+        "Sylveon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T06:16:55.760000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/237",
+      "author": "ID:Jp6I1SrX0",
+      "evidence": "牌表作者解释不放瑟蕾娜的理由：水君和炎帝常见，玩家提防水伊布与水君时倾向保留手牌。",
+      "platform": "5ch",
+      "source_id": "1796206690-237",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [
+        "Suicune",
+        "Entei",
+        "Vaporeon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T05:56:06.050000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917578",
+      "author": "tcg",
+      "evidence": "玩家比较骑拉帝纳与自己仍觉更好用的进化奇石／烈空坐构筑，认为前者面板不足。",
+      "platform": "dcinside",
+      "source_id": "917578",
+      "parent_thread_id": "917578",
+      "verified_at": "2026-12-06T04:48:50.049906Z",
+      "species": [
+        "Giratina",
+        "Rayquaza"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T05:40:28Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917576",
+      "author": "아머까오",
+      "evidence": "玩家比较火焰补丁从弃牌区供能与火恐龙从能量区供能，询问哪条路线能启动新版喷火龙的效果。",
+      "platform": "dcinside",
+      "source_id": "917576",
+      "parent_thread_id": "917576",
+      "verified_at": "2026-12-06T04:49:39.734000Z",
+      "species": [
+        "Charmeleon",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T05:37:07Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917569",
+      "author": "ㅇㅇ",
+      "evidence": "作者称约20场败局源自测试新套牌，另说明若只用炎帝喷火龙和超级路卡利欧，其排位进度可能更高。",
+      "platform": "dcinside",
+      "source_id": "917569",
+      "parent_thread_id": "917569",
+      "verified_at": "2026-12-06T04:48:49.529512Z",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T05:20:23Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/232",
+      "author": "ID:jrETajTO0",
+      "evidence": "针对别人实贴的牌组，玩家单独指出缺少瑟蕾娜这个卡位，质疑牌表在当前环境的适用性。",
+      "platform": "5ch",
+      "source_id": "1796206690-232",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:39.672000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T04:35:19.650000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917535",
+      "author": "내일의나는오늘의나보다낫기를",
+      "evidence": "作者自称完成单核心爱管侍牌组，发帖时尚待实战；仅支撑原创构筑意图。",
+      "platform": "dcinside",
+      "source_id": "917535",
+      "parent_thread_id": "917535",
+      "verified_at": "2026-12-06T04:48:54.960550Z",
+      "species": [
+        "Indeedee"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T04:11:27Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917525",
+      "author": "ㅇㅇ",
+      "evidence": "作者准备构建防守前排，询问拿掉原先的一张卡改带一张平原能否达成目的；未从文字辨明前排物种。",
+      "platform": "dcinside",
+      "source_id": "917525",
+      "parent_thread_id": "917525",
+      "verified_at": "2026-12-06T04:01:35.538000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-114908-cloud-web-intake",
+      "mode": "retained",
+      "created_utc": "2026-12-04T03:38:11Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917522",
+      "author": "킬과루도",
+      "evidence": "作者以更新后的坚盾剑怪套牌到大师球，自报胜率约40%；这条记录仅代表其个人表现。",
+      "platform": "dcinside",
+      "source_id": "917522",
+      "parent_thread_id": "917522",
+      "verified_at": "2026-12-06T04:48:59.923930Z",
+      "species": [
+        "Aegislash"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:33:14Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917515",
+      "author": "stj",
+      "evidence": "玩家的超级大嘴娃套牌还差一张卡，向其他玩家询问补齐后能否实际用于排位。",
+      "platform": "dcinside",
+      "source_id": "917515",
+      "parent_thread_id": "917515",
+      "verified_at": "2026-12-06T04:48:58.757565Z",
+      "species": [
+        "Mawile"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:23:44Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917512",
+      "author": "딱보니까능",
+      "evidence": "作者调整自己的炎帝喷火龙，移除超级喷火龙 Y 和进化奇石，并追问其他版本保留神奇糖果的用途。",
+      "platform": "dcinside",
+      "source_id": "917512",
+      "parent_thread_id": "917512",
+      "verified_at": "2026-12-06T04:48:58.860964Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:17:39Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917506",
+      "author": "ㅇㅇ",
+      "evidence": "玩家称自己在前200名附近排位时险些输给超级差不多娃娃牌组，询问这种实战构筑如何运作。",
+      "platform": "dcinside",
+      "source_id": "917506",
+      "parent_thread_id": "917506",
+      "verified_at": "2026-12-06T04:48:59.396418Z",
+      "species": [
+        "Audino"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:11:54Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917499",
+      "author": "ㅇㅇ",
+      "evidence": "作者的炎帝喷火龙保留超级喷火龙 Y，明确表示可一击打倒挂披风的超级路卡利欧，并比较不带 Y 和进化奇石的版本。",
+      "platform": "dcinside",
+      "source_id": "917499",
+      "parent_thread_id": "917499",
+      "verified_at": "2026-12-06T04:49:04.497927Z",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Lucario"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:01:52Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=p6bI4MUjUm8",
+      "author": "アスタリスク@Asutarisuku",
+      "evidence": "作者实测骑拉帝纳配哈克龙，准时进化可以率先给对手施压，迟一个回合会拖慢整套牌的推进。",
+      "platform": "youtube",
+      "source_id": "p6bI4MUjUm8",
+      "parent_thread_id": "p6bI4MUjUm8",
+      "verified_at": "2026-12-06T04:46:57.754111Z",
+      "species": [
+        "Giratina",
+        "Dragonair"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T03:00:14Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917493",
+      "author": "ㅇㅇ",
+      "evidence": "作者用甲贺忍蛙／七夕青鸟，先手铃铛响解决阿勃梭鲁／三首恶龙，又遇同一对手改用胡帕套牌。",
+      "platform": "dcinside",
+      "source_id": "917493",
+      "parent_thread_id": "917493",
+      "verified_at": "2026-12-06T04:49:04.027316Z",
+      "species": [
+        "Greninja",
+        "Altaria",
+        "Absol",
+        "Hydreigon",
+        "Chingling",
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T02:53:20Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917490",
+      "author": "땅을기는지능",
+      "evidence": "使用两张另一版喷火龙的玩家比较了超级喷火龙 Y 搭双火焰补丁、满充进行一击击倒的路线。",
+      "platform": "dcinside",
+      "source_id": "917490",
+      "parent_thread_id": "917490",
+      "verified_at": "2026-12-06T04:49:48.411000Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T02:46:38Z"
+    },
+    {
+      "canonical_url": "https://www.reddit.com/r/PTCGP/comments/1yd4yod/new_step_up_battle_system_kinda_bad/",
+      "author": "Inddie",
+      "evidence": "玩家比较单人阶梯的阿罗拉椰蛋树和超级甲贺忍蛙对阵，称为过椰蛋树的全恶属性或无ex额外目标实际试过三四套牌、十多次。",
+      "platform": "reddit",
+      "source_id": "t3_1yd4yod",
+      "parent_thread_id": "t3_1yd4yod",
+      "verified_at": "2026-12-06T03:44:41.227859Z",
+      "species": [
+        "Exeggutor",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-113447-cloud-acceptance",
+      "mode": "retained",
+      "published_at_bounds_utc": [
+        "2026-12-04T02:44:41.227859Z",
+        "2026-12-06T02:46:41.227859Z"
+      ]
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917487",
+      "author": "호우빵",
+      "evidence": "胡帕使用者比较冰棒在自己与对手手中续用的差异，询问这是否才是套牌关键位置。",
+      "platform": "dcinside",
+      "source_id": "917487",
+      "parent_thread_id": "917487",
+      "verified_at": "2026-12-06T04:49:03.923348Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T02:42:18Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917486",
+      "author": "ㅇㅇ",
+      "evidence": "作者比较抽掉超级巨牙鲨后牌组空间的变化，认为古剑豹更适合与波加曼配合。",
+      "platform": "dcinside",
+      "source_id": "917486",
+      "parent_thread_id": "917486",
+      "verified_at": "2026-12-06T04:49:05.082124Z",
+      "species": [
+        "Sharpedo",
+        "Chien-Pao",
+        "Piplup"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T02:39:52Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/218",
+      "author": "ID:YbrtyWVE0",
+      "evidence": "玩家用中毒配合天然鸟击倒超级宝可梦，但也说明自己的组合更常遇到无法顺利发动的情况。",
+      "platform": "5ch",
+      "source_id": "1796206690-218",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:42.249000Z",
+      "species": [
+        "Xatu"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T01:35:00.630000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917450",
+      "author": "메타버스기사",
+      "evidence": "作者亲测不带 ex 的岩狗狗／土王，强调鬃岩狼人的自损联动和冰棒翻盘机会。",
+      "platform": "dcinside",
+      "source_id": "917450",
+      "parent_thread_id": "917450",
+      "verified_at": "2026-12-06T04:49:13.246579Z",
+      "species": [
+        "Rockruff",
+        "Clodsire",
+        "Lycanroc"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-04T01:12:15Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917436",
+      "author": "프키먼",
+      "evidence": "使用炎帝喷火龙的作者拿掉洞窟，替换的卡挂到炎帝后，主观觉得前排更难突破。",
+      "platform": "dcinside",
+      "source_id": "917436",
+      "parent_thread_id": "917436",
+      "verified_at": "2026-12-06T04:49:14.386191Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T23:56:30Z"
+    },
+    {
+      "canonical_url": "https://www.reddit.com/r/PTCGP/comments/1yd1tif/another_season_another_masterball_with_my_pet/",
+      "author": "AWildModAppeared",
+      "evidence": "玩家用烈咬陆鲨打到大师球，报告搭配竹兰可达170伤、常以120伤击倒甲贺忍蛙，再解释另一版本烈咬陆鲨的进化回合与小球飞鱼撤退路线。",
+      "platform": "reddit",
+      "source_id": "t3_1yd1tif",
+      "parent_thread_id": "t3_1yd1tif",
+      "verified_at": "2026-12-06T03:44:41.227859Z",
+      "species": [
+        "Garchomp",
+        "Greninja",
+        "Suicune",
+        "Mantyke"
+      ],
+      "origin_run_id": "2026-12-06-113447-cloud-acceptance",
+      "mode": "retained",
+      "published_at_bounds_utc": [
+        "2026-12-03T23:44:41.227859Z",
+        "2026-12-06T01:44:41.227859Z"
+      ]
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/bkmemo.bsky.social/post/3n3sdrkhcas2r",
+      "author": "bkmemo.bsky.social",
+      "evidence": "作者说明自己的常规构筑近来不顺，实际加入带熟睡/沉睡效果的胖丁尝试改善，没有声称胜率。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:5roubr4yh56ckv2qmokrakxv/app.bsky.feed.post/3n3sdrkhcas2r",
+      "parent_thread_id": "at://did:plc:5roubr4yh56ckv2qmokrakxv/app.bsky.feed.post/3n3sdrkhcas2r",
+      "verified_at": "2026-12-06T04:45:03.285963Z",
+      "species": [
+        "Jigglypuff"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T22:39:34.508000Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=oY7mtnUI1_8",
+      "author": "Luckycad",
+      "evidence": "玩家用化石翼龙 ex 限制对方前排进化，以鬃岩狼人 ex 的受击反弹30点搭配斗系增伤场地与可尔妮，说明其牌表在休闲对局展示。",
+      "platform": "youtube",
+      "source_id": "oY7mtnUI1_8",
+      "parent_thread_id": "oY7mtnUI1_8",
+      "verified_at": "2026-12-06T04:47:15.660930Z",
+      "species": [
+        "Aerodactyl",
+        "Lycanroc"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T18:48:11Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/200",
+      "author": "ID:NclxI5ef0",
+      "evidence": "玩家描述遇到炎帝与喷火龙套牌时需分辨两种喷火龙，也遇到用大比鸟反复强制换位的打法。",
+      "platform": "5ch",
+      "source_id": "1796206690-200",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:42.250000Z",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Pidgeot"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T17:55:03.450000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917405",
+      "author": "딱보니까능",
+      "evidence": "玩家报告自己遇到沙漠蜻蜓套牌至今全败，询问是否确属不利对局。",
+      "platform": "dcinside",
+      "source_id": "917405",
+      "parent_thread_id": "917405",
+      "verified_at": "2026-12-06T04:49:24.805954Z",
+      "species": [
+        "Flygon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T16:14:57Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917399",
+      "author": "ㅇㅇ",
+      "evidence": "作者描述对手先出泪眼蜥，并记录由可尔妮增强的攻击一击击倒随后上场的宝可梦。",
+      "platform": "dcinside",
+      "source_id": "917399",
+      "parent_thread_id": "917399",
+      "verified_at": "2026-12-06T04:49:24.674198Z",
+      "species": [
+        "Sobble"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T16:00:09Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=HJz_7zglWkg",
+      "author": "spragels Pocket",
+      "evidence": "作者实测把三个版本的月伊布同时放入一副牌，按对局情况分工，并请玩家比较三版并用与只保留一种的选择。",
+      "platform": "youtube",
+      "source_id": "HJz_7zglWkg",
+      "parent_thread_id": "HJz_7zglWkg",
+      "verified_at": "2026-12-06T04:47:09.809519Z",
+      "species": [
+        "Umbreon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T15:27:04Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917389",
+      "author": "ㅇㅇ",
+      "evidence": "玩家在对局中见过斗系宝可梦一能量击倒花舞鸟，询问哪张基础卡能向有特性的宝可梦追加伤害。",
+      "platform": "dcinside",
+      "source_id": "917389",
+      "parent_thread_id": "917389",
+      "verified_at": "2026-12-06T04:49:49.350000Z",
+      "species": [
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T15:26:41Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917352",
+      "author": "ㅇㅇ",
+      "evidence": "玩家列出博士和莎莉娜等支援者，想知道抽牌位优先级是否应随牌组调整。",
+      "platform": "dcinside",
+      "source_id": "917352",
+      "parent_thread_id": "917352",
+      "verified_at": "2026-12-06T04:49:27.973000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T14:25:18Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917346",
+      "author": "포케포케첫비상",
+      "evidence": "玩家对比娜姿和移动对手前排的道具，想知道哪些场景值得占用每回合一次的支援者机会。",
+      "platform": "dcinside",
+      "source_id": "917346",
+      "parent_thread_id": "917346",
+      "verified_at": "2026-12-06T04:49:36.875000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T14:10:19Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917342",
+      "author": "Love",
+      "evidence": "作者介绍自己让密勒顿先发、承伤再换位的用法，具体询问一密勒顿、两自爆磁怪的操作为何不同。",
+      "platform": "dcinside",
+      "source_id": "917342",
+      "parent_thread_id": "917342",
+      "verified_at": "2026-12-06T04:49:45.657000Z",
+      "species": [
+        "Miraidon",
+        "Magnezone"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:51:34Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917337",
+      "author": "단쿠",
+      "evidence": "作者记述胡帕／阿勃梭鲁与另一套牌的排位对局，打逾15分钟，并报告给花舞鸟积六能量后获胜。",
+      "platform": "dcinside",
+      "source_id": "917337",
+      "parent_thread_id": "917337",
+      "verified_at": "2026-12-06T04:49:34.822599Z",
+      "species": [
+        "Hoopa",
+        "Absol",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:47:25Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917332",
+      "author": "ㅇㅇ",
+      "evidence": "玩家注意到有的牌表去掉超级喷火龙 Y、带两张另一版本，问这种更换能否提供更多应变手段。",
+      "platform": "dcinside",
+      "source_id": "917332",
+      "parent_thread_id": "917332",
+      "verified_at": "2026-12-06T04:49:49.483000Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:40:28Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=W1QCSChedcw",
+      "author": "アライ /ARAIANCE",
+      "evidence": "作者展示不带赤日的超级勾魂眼 ex＋三首恶龙牌表及二维码，并用字幕解释自行考虑的技术卡和其在当前胡帕、水君对局中的价值。",
+      "platform": "youtube",
+      "source_id": "W1QCSChedcw",
+      "parent_thread_id": "W1QCSChedcw",
+      "verified_at": "2026-12-06T04:48:28.112451Z",
+      "species": [
+        "Sableye",
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:19:42Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917315",
+      "author": "아머까오",
+      "evidence": "作者曾自己玩睡眠队，觉得不弱，目前改用七夕青鸟／甲贺忍蛙，理由是后者更灵活。",
+      "platform": "dcinside",
+      "source_id": "917315",
+      "parent_thread_id": "917315",
+      "verified_at": "2026-12-06T04:49:40.403566Z",
+      "species": [
+        "Altaria",
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:09:46Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917304",
+      "author": "아머까오",
+      "evidence": "玩家讨论新洛奇亚的18训练家理论构筑、专属道具和治疗续航；只算玩家构筑问题，无实战表现。",
+      "platform": "dcinside",
+      "source_id": "917304",
+      "parent_thread_id": "917304",
+      "verified_at": "2026-12-06T04:48:40.781587Z",
+      "species": [
+        "Lugia"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:01:14Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917303",
+      "author": "도토리o",
+      "evidence": "玩家研究睡眠牌组，询问为什么只带一张宝宝丁，明确针对单卡数量的选择。",
+      "platform": "dcinside",
+      "source_id": "917303",
+      "parent_thread_id": "917303",
+      "verified_at": "2026-12-06T04:49:44.953193Z",
+      "species": [
+        "Igglybuff"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T13:00:51Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917233",
+      "author": "대회절대안하는사람",
+      "evidence": "作者指出洛托姆牌组中的电枪要求后场留有一只宝可梦，一只被打倒后会失去使用条件。",
+      "platform": "dcinside",
+      "source_id": "917233",
+      "parent_thread_id": "917233",
+      "verified_at": "2026-12-06T04:49:51.704742Z",
+      "species": [
+        "Rotom"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T12:05:22Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=GoOhY-6jg9Q",
+      "author": "マキムラch",
+      "evidence": "玩家接到步哨鼠、长毛狗两项点牌后，做成能同时上场的中速黑连构筑；作者在正式对局旁展示牌表，字幕明确两边要求均已采用。",
+      "platform": "youtube",
+      "source_id": "GoOhY-6jg9Q",
+      "parent_thread_id": "GoOhY-6jg9Q",
+      "verified_at": "2026-12-06T04:48:28.102677Z",
+      "species": [
+        "Watchog",
+        "Stoutland"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T12:00:22Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917221",
+      "author": "내일의나는오늘의나보다낫기를",
+      "evidence": "作者曾考虑将一张卡作为18张训练家套牌的主角，但因四能量仅70伤、110血而放弃。正文不足以识别卡名。",
+      "platform": "dcinside",
+      "source_id": "917221",
+      "parent_thread_id": "917221",
+      "verified_at": "2026-12-06T04:50:07.291664Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T11:44:45Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917220",
+      "author": "마크탕",
+      "evidence": "作者在原本带气球的花舞鸟／咚咚鼠套牌里试放电气发生器，实战自述常能提前制造对手未预计的攻击时机。",
+      "platform": "dcinside",
+      "source_id": "917220",
+      "parent_thread_id": "917220",
+      "verified_at": "2026-12-06T04:06:26.549000Z",
+      "species": [
+        "Oricorio",
+        "Dedenne"
+      ],
+      "origin_run_id": "2026-12-06-114908-cloud-web-intake",
+      "mode": "retained",
+      "created_utc": "2026-12-03T11:42:25Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917203",
+      "author": "오직직진",
+      "evidence": "作者用烈空坐路线停在高级球4，自报胜率66.7%，认为每回合的可选行动多。",
+      "platform": "dcinside",
+      "source_id": "917203",
+      "parent_thread_id": "917203",
+      "verified_at": "2026-12-06T04:50:08.251635Z",
+      "species": [
+        "Rayquaza"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T11:14:56Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/velkhout.bsky.social/post/3n3r4q5wklk2a",
+      "author": "velkhout.bsky.social",
+      "evidence": "速攻咚咚鼠上大师，作者较少遇到睡眠，去掉厄诡椪、改用红牌，称替换有效。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:lohq7ssxdwwdz6nqpcl6htgs/app.bsky.feed.post/3n3r4q5wklk2a",
+      "parent_thread_id": "at://did:plc:lohq7ssxdwwdz6nqpcl6htgs/app.bsky.feed.post/3n3r4q5wklk2a",
+      "verified_at": "2026-12-06T04:45:03.268879Z",
+      "species": [
+        "Dedenne",
+        "Ogerpon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T11:00:51.899000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917182",
+      "author": "ㅇㅇ",
+      "evidence": "1200分大师球玩家分别推荐咚咚鼠、三首恶龙／阿勃梭鲁和喷火龙，说明个人实战中谁胜率最高、谁更稳。",
+      "platform": "dcinside",
+      "source_id": "917182",
+      "parent_thread_id": "917182",
+      "verified_at": "2026-12-06T04:50:07.865091Z",
+      "species": [
+        "Dedenne",
+        "Hydreigon",
+        "Absol",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T10:28:10Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917175",
+      "author": "준스톤",
+      "evidence": "作者用月伊布／三首恶龙冲大师，把两张毒针改成一针加另一张道具，并说应先打空手牌再用模仿。",
+      "platform": "dcinside",
+      "source_id": "917175",
+      "parent_thread_id": "917175",
+      "verified_at": "2026-12-06T04:50:17.714559Z",
+      "species": [
+        "Umbreon",
+        "Hydreigon"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T10:17:57Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917164",
+      "author": "ㅇㅇ",
+      "evidence": "作者亲自试图让胖丁睡眠套牌用于排位，却遇到宝可梦中心工作人员、全复药、Clear Veil、厄诡椪及花疗环环等多个应对。",
+      "platform": "dcinside",
+      "source_id": "917164",
+      "parent_thread_id": "917164",
+      "verified_at": "2026-12-06T04:50:17.184842Z",
+      "species": [
+        "Jigglypuff",
+        "Ogerpon",
+        "Comfey"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T09:45:47Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=cgg7d1i0Y0Y",
+      "author": "ポメ生徒会長",
+      "evidence": "作者展示超级喷火龙Y ex 排位牌表，录入自己实际的开局及训练家用法，标题自述连胜；不推算胜率。",
+      "platform": "youtube",
+      "source_id": "cgg7d1i0Y0Y",
+      "parent_thread_id": "cgg7d1i0Y0Y",
+      "verified_at": "2026-12-06T03:42:31.698391Z",
+      "species": [
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-113447-cloud-acceptance",
+      "mode": "retained",
+      "created_utc": "2026-12-03T09:00:07Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917138",
+      "author": "ㅇㅇ",
+      "evidence": "作者多次遇到以水君先发、后场双呱呱泡蛙的甲贺忍蛙套牌，详细描述神奇糖果和普通／ex／超级版本进化的连续回合压力。",
+      "platform": "dcinside",
+      "source_id": "917138",
+      "parent_thread_id": "917138",
+      "verified_at": "2026-12-06T04:06:40.379000Z",
+      "species": [
+        "Suicune",
+        "Greninja",
+        "Froakie"
+      ],
+      "origin_run_id": "2026-12-06-114908-cloud-web-intake",
+      "mode": "retained",
+      "created_utc": "2026-12-03T08:59:56Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/128",
+      "author": "ID:a3Sb9wmd0",
+      "evidence": "玩家反复使用胡帕，报告达克莱伊 ex 起手和频遇花舞鸟会影响实际发挥。",
+      "platform": "5ch",
+      "source_id": "1796206690-128",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:47.373000Z",
+      "species": [
+        "Hoopa",
+        "Darkrai",
+        "Oricorio"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:48:01.120000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/ryukasensei.bsky.social/post/3n3qu2rpeok2c",
+      "author": "ryukasensei.bsky.social",
+      "evidence": "作者用水君套牌达大师，附本季战绩12胜0负和自己牌表截图。没有把个人成绩当群体胜率。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:n4jcsxqfazf46u3frhwwipdm/app.bsky.feed.post/3n3qu2rpeok2c",
+      "parent_thread_id": "at://did:plc:n4jcsxqfazf46u3frhwwipdm/app.bsky.feed.post/3n3qu2rpeok2c",
+      "verified_at": "2026-12-06T04:45:08.684256Z",
+      "species": [
+        "Suicune"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:25:44.499000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/8739.bsky.social/post/3n3qtvvupgs2r",
+      "author": "8739.bsky.social",
+      "evidence": "玩家根据前一日排位指出，面对甲贺忍蛙及 Mega 超梦时，花舞鸟是有针对性的选择。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:pns74b6idjevrka4nee5hgez/app.bsky.feed.post/3n3qtvvupgs2r",
+      "parent_thread_id": "at://did:plc:pns74b6idjevrka4nee5hgez/app.bsky.feed.post/3n3qtvvupgs2r",
+      "verified_at": "2026-12-06T04:45:08.730161Z",
+      "species": [
+        "Oricorio",
+        "Greninja",
+        "Mewtwo"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:23:01.094000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917120",
+      "author": "아닉뭐하지",
+      "evidence": "作者打超级甲贺忍蛙时仅靠场地难以管理血量，询问应否减一张甲贺忍蛙改带披风或冰棒。",
+      "platform": "dcinside",
+      "source_id": "917120",
+      "parent_thread_id": "917120",
+      "verified_at": "2026-12-06T04:50:27.560753Z",
+      "species": [
+        "Greninja"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:18:19Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917117",
+      "author": "ㅇㅇ",
+      "evidence": "作者报告自己操作胡帕套牌的胜率约20%，向其他玩家确认是否出在操作；未给完整牌表。",
+      "platform": "dcinside",
+      "source_id": "917117",
+      "parent_thread_id": "917117",
+      "verified_at": "2026-12-06T04:50:27.986092Z",
+      "species": [
+        "Hoopa"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:10:30Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=edyWo8Isgvw",
+      "author": "アスタリスク@Asutarisuku",
+      "evidence": "作者把呆火鳄和喷火龙组合，试让呆火鳄受击增益；低体力会被对手蓄力一击绕过，完整条件才有作者所称170伤害。",
+      "platform": "youtube",
+      "source_id": "edyWo8Isgvw",
+      "parent_thread_id": "edyWo8Isgvw",
+      "verified_at": "2026-12-06T04:46:57.871378Z",
+      "species": [
+        "Fuecoco",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T08:00:04Z"
+    },
+    {
+      "canonical_url": "https://www.youtube.com/watch?v=MJT0CkC-iig",
+      "author": "ボオルトオレ【ポケポケデッキ解説】【サカつく2026解説】",
+      "evidence": "作者用活动版乌贼王和谜拟丘 ex 从高级3升到4；视频00:26给出牌表码，随后依次说明对月伊布＋超级勾魂眼与皮卡丘 ex＋捷拉奥拉的做法。",
+      "platform": "youtube",
+      "source_id": "MJT0CkC-iig",
+      "parent_thread_id": "MJT0CkC-iig",
+      "verified_at": "2026-12-06T04:46:27.433988Z",
+      "species": [
+        "Malamar",
+        "Mimikyu"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T07:48:38Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917103",
+      "author": "ㅇㅇ",
+      "evidence": "作者打到14层时以炎帝喷火龙和七夕青鸟甲贺忍蛙为主，卡手时换胡帕或咚咚鼠，建议炎帝喷火龙保留神奇糖果创造反打。",
+      "platform": "dcinside",
+      "source_id": "917103",
+      "parent_thread_id": "917103",
+      "verified_at": "2026-12-06T04:50:27.627486Z",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Altaria",
+        "Greninja",
+        "Hoopa",
+        "Dedenne"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T07:36:20Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917092",
+      "author": "ㅇㅇ",
+      "evidence": "Mega路卡利欧玩家解释为何移除飞腿郎、保留不弱超能的前排，逐项比较睡眠七夕青鸟、电系、蜂女王及水君对局。",
+      "platform": "dcinside",
+      "source_id": "917092",
+      "parent_thread_id": "917092",
+      "verified_at": "2026-12-06T04:50:07.882803Z",
+      "species": [
+        "Lucario",
+        "Hitmonlee",
+        "Zygarde",
+        "Bonsly"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T07:19:39Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/114",
+      "author": "ID:BUcVKHqU0",
+      "evidence": "参加 C1 限定活动后，玩家解释缺少赤日和娜姿怎样降低撤退后被强拉回来的风险。",
+      "platform": "5ch",
+      "source_id": "1796206690-114",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:47.373000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T06:52:27.510000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917069",
+      "author": "호우빵",
+      "evidence": "玩家用自己的套牌始终无法越过炎帝的防守，往往清掉炎帝时对局已失控，询问如何打炎帝喷火龙。",
+      "platform": "dcinside",
+      "source_id": "917069",
+      "parent_thread_id": "917069",
+      "verified_at": "2026-12-06T04:50:32.824470Z",
+      "species": [
+        "Entei",
+        "Charizard"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T06:43:19Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/111",
+      "author": "ID:FR3spYpU0",
+      "evidence": "玩家在限卡活动后段反复遇到装备石头道具的超级超梦，希望放宽道具训练家的可选范围。",
+      "platform": "5ch",
+      "source_id": "1796206690-111",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:47.373000Z",
+      "species": [
+        "Mewtwo"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T06:32:52.570000Z"
+    },
+    {
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/105",
+      "author": "ID:a3Sb9wmd0",
+      "evidence": "青绿的挑衅原本考虑放两张，玩家最后只取一张，另一个位置可留给娜姿。",
+      "platform": "5ch",
+      "source_id": "1796206690-105",
+      "parent_thread_id": "1796206690",
+      "verified_at": "2026-12-06T04:44:47.373000Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T05:28:37.450000Z"
+    },
+    {
+      "canonical_url": "https://bsky.app/profile/kabimotiomotizuki.bsky.social/post/3n3qinkusa226",
+      "author": "kabimotiomotizuki.bsky.social",
+      "evidence": "玩家详细询问手持透视镜的卡位价值，分析红牌或奇树洗牌前侦察对手手牌的收益和局限。",
+      "platform": "bluesky",
+      "source_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3qinkusa226",
+      "parent_thread_id": "at://did:plc:eoyhr6irfubizxbqkyfo4t6i/app.bsky.feed.post/3n3qinkusa226",
+      "verified_at": "2026-12-06T04:45:13.290068Z",
+      "species": [],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T05:01:29.974000Z"
+    },
+    {
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=917014",
+      "author": "ㅇㅇ",
+      "evidence": "玩家排位多次遇到单核心爱管侍，提醒要把对方从备战区调动能量的线路计入算伤。",
+      "platform": "dcinside",
+      "source_id": "917014",
+      "parent_thread_id": "917014",
+      "verified_at": "2026-12-06T04:50:37.791457Z",
+      "species": [
+        "Indeedee"
+      ],
+      "origin_run_id": "2026-12-06-124354-cloud",
+      "mode": "this_run",
+      "created_utc": "2026-12-03T04:58:00Z"
+    }
+  ]
+}

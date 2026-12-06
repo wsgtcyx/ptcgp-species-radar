@@ -1,0 +1,52 @@
+{
+  "run_id": "2026-12-06-100308-daily",
+  "platform": "bluesky",
+  "window": {
+    "start": "2026-12-03T10:03:08+08:00",
+    "end": "2026-12-06T10:03:08+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "coverage": {
+    "state": "attempted",
+    "reviewed_unique_urls": 1,
+    "directly_opened": 0,
+    "eligible": 0,
+    "verified_author_accounts_or_board_ids": 0,
+    "verified_parent_thread_count": 0,
+    "window_slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "latest_eligible_exact_published_utc": null
+  },
+  "routes": [
+    {
+      "entry": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed",
+      "result": "直连DNS失败，单帖也未取得。"
+    }
+  ],
+  "next_run_cursors": [],
+  "records": [
+    {
+      "platform": "bluesky",
+      "source_id": "at://did:plc:is474jkkdmfc6oafmikgsfyj/app.bsky.feed.post/3n3sqx2kipc2r",
+      "canonical_url": "https://bsky.app/profile/yusrikhairi765.bsky.social/post/3n3sqx2kipc2r",
+      "kind": "post",
+      "author": null,
+      "parent_thread_id": "at://did:plc:is474jkkdmfc6oafmikgsfyj/app.bsky.feed.post/3n3sqx2kipc2r",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "原文及作者Feed直连不可用；本轮未读成功"
+    }
+  ]
+}

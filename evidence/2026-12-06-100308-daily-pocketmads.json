@@ -1,0 +1,84 @@
+{
+  "run_id": "2026-12-06-100308-daily",
+  "platform": "pocketmads",
+  "window": {
+    "start": "2026-12-03T10:03:08+08:00",
+    "end": "2026-12-06T10:03:08+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "coverage": {
+    "state": "attempted",
+    "reviewed_unique_urls": 1,
+    "directly_opened": 1,
+    "eligible": 1,
+    "verified_author_accounts_or_board_ids": 1,
+    "verified_parent_thread_count": 1,
+    "window_slices": {
+      "0-24h": 0,
+      "24-48h": 1,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "latest_eligible_exact_published_utc": "2026-12-04T22:23:44.56754+00:00"
+  },
+  "routes": [
+    {
+      "entry": "https://app.pocketmads.com/feed",
+      "result": "公开列表可读，一条当前窗内牌表重读；旧条不复用。"
+    }
+  ],
+  "next_run_cursors": [
+    {
+      "source_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "canonical_url": "https://app.pocketmads.com/feed/11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "parent_thread_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "author": "SwordTCG",
+      "first_seen_at": "2026-12-05T02:19:52.595620+00:00",
+      "last_success_at": "2026-12-06T02:12:16.793Z",
+      "last_verified_published_at": "2026-12-04T22:23:44.56754+00:00",
+      "prior_published_at_bounds_utc": null
+    }
+  ],
+  "records": [
+    {
+      "platform": "pocketmads",
+      "source_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "canonical_url": "https://app.pocketmads.com/feed/11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "kind": "post",
+      "author": "SwordTCG",
+      "parent_thread_id": "11ea7453-f28f-4a3a-abd8-095c8e835ce5",
+      "created_utc": "2026-12-04T22:23:44.56754+00:00",
+      "native_timestamp": null,
+      "first_seen_at": "2026-12-05T02:19:52.595620+00:00",
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": true,
+      "eligible": true,
+      "species": [
+        "Tyrantrum",
+        "Furfrou"
+      ],
+      "evidence": "本人署名的20张发布牌表：2怪颚龙、2多丽米亚、1宝宝暴龙、2颚之化石、2神奇糖果等。作者的附文主要呼吁回归排位，无胜率、实战说明或求优化。",
+      "deck_intent": "submitted_player_decklist",
+      "exclusion_reason": null,
+      "reason": null,
+      "original_language": "en",
+      "is_pocket": true,
+      "verification_method": "本轮重读同一不可变发布牌表ID、署名、原生日期及20张内容；上轮第一方 time datetime 精确 UTC 仍用于归档时间，本轮未提取原始 HTML 时间属性。即便仅以当前日期的全球时区保守界判断也完整落窗。",
+      "previously_in_latest_evidence": true,
+      "review_state": "first_party_original_substantive",
+      "duplicate_of": null,
+      "previously_seen_in_7day_records": true,
+      "first_seen_precision": "取有记录的首次发现或逐条复核时刻，可能晚于实际发现",
+      "previously_qualified_in_7day_records": true,
+      "window_slice": "24-48h",
+      "published_at_bjt": "2026-12-05T06:23:44.567540+08:00",
+      "current_visible_date": "Dec 4",
+      "published_at_bounds_utc": [
+        "2026-12-03T10:00:00Z",
+        "2026-12-05T12:00:00Z"
+      ],
+      "web_ref": "turn605075view9"
+    }
+  ]
+}

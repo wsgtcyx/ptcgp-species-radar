@@ -1,0 +1,124 @@
+{
+  "run_id": "2026-12-06-100308-daily",
+  "platform": "youtube",
+  "window": {
+    "start": "2026-12-03T10:03:08+08:00",
+    "end": "2026-12-06T10:03:08+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "coverage": {
+    "state": "attempted",
+    "reviewed_unique_urls": 5,
+    "directly_opened": 0,
+    "eligible": 0,
+    "verified_author_accounts_or_board_ids": 0,
+    "verified_parent_thread_count": 0,
+    "window_slices": {
+      "0-24h": 0,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "latest_eligible_exact_published_utc": null
+  },
+  "routes": [
+    {
+      "entry": "https://etc64.com/pokepoke/pokepoke-movielist/",
+      "result": "第三方频道目录可读；已知频道RSS直连DNS失败，视频读取失败；目录不计原文。"
+    }
+  ],
+  "next_run_cursors": [],
+  "records": [
+    {
+      "platform": "youtube",
+      "source_id": "U6CPyzmfh-A",
+      "canonical_url": "https://www.youtube.com/watch?v=U6CPyzmfh-A",
+      "kind": "video",
+      "author": null,
+      "parent_thread_id": "U6CPyzmfh-A",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "前3个直接视频读取失败；后2个检索线索未验第一方独立原作与原发时间"
+    },
+    {
+      "platform": "youtube",
+      "source_id": "gq_FkqWX8U8",
+      "canonical_url": "https://www.youtube.com/watch?v=gq_FkqWX8U8",
+      "kind": "video",
+      "author": null,
+      "parent_thread_id": "gq_FkqWX8U8",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "前3个直接视频读取失败；后2个检索线索未验第一方独立原作与原发时间"
+    },
+    {
+      "platform": "youtube",
+      "source_id": "MJT0CkC-iig",
+      "canonical_url": "https://www.youtube.com/watch?v=MJT0CkC-iig",
+      "kind": "video",
+      "author": null,
+      "parent_thread_id": "MJT0CkC-iig",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "前3个直接视频读取失败；后2个检索线索未验第一方独立原作与原发时间"
+    },
+    {
+      "platform": "youtube",
+      "source_id": "EEWiv7qc8qc",
+      "canonical_url": "https://www.youtube.com/watch?v=EEWiv7qc8qc",
+      "kind": "video",
+      "author": null,
+      "parent_thread_id": "EEWiv7qc8qc",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "前3个直接视频读取失败；后2个检索线索未验第一方独立原作与原发时间"
+    },
+    {
+      "platform": "youtube",
+      "source_id": "40Z84c8FMKo",
+      "canonical_url": "https://www.youtube.com/watch?v=40Z84c8FMKo",
+      "kind": "video",
+      "author": null,
+      "parent_thread_id": "40Z84c8FMKo",
+      "created_utc": null,
+      "native_timestamp": null,
+      "first_seen_at": null,
+      "verified_at": "2026-12-06T02:12:16.793Z",
+      "directly_opened": false,
+      "eligible": false,
+      "species": [],
+      "evidence": null,
+      "deck_intent": null,
+      "exclusion_reason": "前3个直接视频读取失败；后2个检索线索未验第一方独立原作与原发时间"
+    }
+  ]
+}

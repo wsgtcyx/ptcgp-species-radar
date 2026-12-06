@@ -8,7 +8,8 @@ import os
 from pathlib import Path
 import re
 import tempfile
-from urllib.parse import urlsplit
+import unicodedata
+from urllib.parse import urlsplit,parse_qs
 from urllib.request import Request,urlopen
 
 TAGS=('radar-snapshot','radar-evidence')
@@ -60,7 +61,10 @@ def verify(r,e):
     q=r['reporting'];goals=(q.get('source_goal',q.get('coverage_goal')),q.get('source_diversity_goal'))
     if not all(type(v) is int and v>0 for v in goals):raise ValueError('Missing explicit thresholds')
     passed=len(eligible)>=goals[0] and len(parents)>=goals[1]
-    if not passed and (r.get('candidates') or q.get('quality_gate')=='passed'):raise ValueError('Gate contradicts candidates or status')
+    if not passed and q.get('quality_gate')=='passed':raise ValueError('Collection gate contradicts the measured counts')
+    cs=r.get('candidates') or []
+    if cs and (not passed or any('gap_check' in c for c in cs)):
+        verify_topics(r,report_topics(r,e))
     return {'run_id':run,'window_end':wr['end'],'passed':passed,**counts}
 def split(html):
     parts=[];vals=[];cursor=0
@@ -72,12 +76,14 @@ def split(html):
     parts.append(html[cursor:]);return parts,vals
 def all_slots(html):
     parts,values=split(html)
-    marker=b'<script id="radar-usable"'
-    if marker not in html:return parts,values
-    pattern=rb'(<script id="radar-usable" type="application/json">)(.*?)(</script>)'
-    matches=list(re.finditer(pattern,parts[-1],re.S))
-    if html.count(marker)!=1 or len(matches)!=1:raise ValueError('Expected one optional usable slot after evidence')
-    m=matches[0];tail=parts.pop();parts.extend([tail[:m.start(2)],tail[m.end(2):]]);values.append(m.group(2))
+    for tag in ('radar-usable','radar-topics'):
+        marker=('<script id="'+tag+'"').encode()
+        if marker not in html:continue
+        if tag=='radar-topics' and len(values)!=3:raise ValueError('Topics slot requires the preceding usable slot')
+        pattern=rb'('+marker+rb' type="application/json">)(.*?)(</script>)'
+        matches=list(re.finditer(pattern,parts[-1],re.S))
+        if html.count(marker)!=1 or len(matches)!=1:raise ValueError('Invalid slot '+tag)
+        m=matches[0];tail=parts.pop();parts.extend([tail[:m.start(2)],tail[m.end(2):]]);values.append(m.group(2))
     return parts,values
 def join_slots(parts,values):
     return b''.join(x for pair in zip(parts,values) for x in pair)+parts[-1]
@@ -110,6 +116,80 @@ def verify_usable(r,e,u):
     counts={'usable':len(ids),'checked_this_run':checked,'retained':retained,'roots':len(roots)}
     if checked!=len(originals) or any(type(c.get(k)) is not int or c.get(k)!=v for k,v in counts.items()):raise ValueError('Usable rollup disagrees with evidence')
     return counts
+def source_key(row):
+    platform,ident=row.get('platform'),row.get('source_id')
+    if not isinstance(platform,str) or not platform.strip() or ident is None or not str(ident).strip():raise ValueError('Missing source identity')
+    return (platform,str(ident))
+def topic_author(row):
+    name=unicodedata.normalize('NFKC',str(row.get('author') or '')).strip().casefold()
+    if re.fullmatch(r'(?:名無し.*|匿名.*|anonymous|guest|unknown|deleted|\[deleted\]|名無しさん.*|ㅇ+|ᄋ+|이름없음)',name):
+        account=next((row.get(k) for k in ('author_did','channel_id','stable_author_id') if row.get(k)),None)
+        return (row['platform']+'|'+str(account)) if account else ''
+    return name.lstrip('@')
+def trusted_gap(g,start,generated):
+    if g.get('status')!='missing' or g.get('registry_missing') is not True or not start<=iso(g.get('checked_at'))<=generated:return False
+    status=g.get('http_status')
+    if status in (404,410):return True
+    if status not in (None,401,403,429,500,502,503,504):return False
+    if not re.match(r'^https://(?:github\.com/wsgtcyx/tcgp/(?:tree|blob)/[^/]+/data/pokemon-decks(?:/|$)|api\.github\.com/repos/wsgtcyx/tcgp/contents/data/pokemon-decks(?:[/?]|$))',g.get('registry_url') or ''):return False
+    checked=set()
+    for item in g.get('directory_checks') or []:
+        order=item.get('sort');pages=item.get('pages')
+        if order not in ('name','popular') or item.get('missing') is not True or not isinstance(pages,list) or not pages:continue
+        visited=set()
+        for address in pages:
+            parsed=urlsplit(address);query=parse_qs(parsed.query)
+            if parsed.scheme!='https' or parsed.netloc!='www.pokemontcgpocket.app' or parsed.path.rstrip('/')!='/en/deck/pokemon' or query.get('sort',['popular'])!=[order]:return False
+            page=query.get('page',['1'])
+            if len(page)!=1 or not page[0].isdigit():return False
+            visited.add(int(page[0]))
+        total=item.get('total_pages',len(pages))
+        if type(total) is int and 1<=total<=100 and visited==set(range(1,total+1)):checked.add(order)
+    return checked=={'popular','name'}
+def verify_topics(report,data):
+    if not isinstance(data,dict) or data.get('schema_version')!=1 or data.get('run_id')!=report['run_id'] or type(data.get('minimum')) is not int or data['minimum']<5:raise ValueError('Invalid topic package identity or goal')
+    start,end=[iso(report['window'][k]) for k in ('start','end')]
+    if (start,end)!=tuple(iso(data['window'][k]) for k in ('start','end')) or end-start!=timedelta(hours=72):raise ValueError('Topic window differs')
+    generated=iso(data.get('generated_at'))
+    if generated<end:raise ValueError('Topics precede their window cutoff')
+    rows=data.get('evidence_records');cs=data.get('candidates')
+    if not isinstance(rows,list) or not isinstance(cs,list):raise ValueError('Missing topic evidence or candidates')
+    by_id={};urls=set()
+    for row in rows:
+        key=source_key(row);link=row.get('canonical_url');text=row.get('evidence')
+        if key in by_id or link in urls or not url_ok(link) or not all(row.get(k) for k in ('author','parent_thread_id')) or not isinstance(text,str) or not text.strip() or row.get('eligible') is False or row.get('directly_opened') is not True:raise ValueError('Invalid topic evidence '+str(key))
+        if row.get('created_utc') is not None:lo=hi=iso(row['created_utc'])
+        else:
+            bounds=row.get('published_at_bounds_utc')
+            if not isinstance(bounds,list) or len(bounds)!=2:raise ValueError('Topic source lacks precise time or a complete range')
+            lo,hi=map(iso,bounds)
+        if not start<=lo<=hi<=end or not lo<=iso(row.get('verified_at'))<=generated:raise ValueError('Topic source outside window or unverifiable original read')
+        by_id[key]=row;urls.add(link)
+    slugs=set()
+    for c in cs:
+        slug=c.get('slug');g=c.get('gap_check') or {};sources=c.get('sources')
+        if not isinstance(slug,str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',slug) or slug in slugs:raise ValueError('Invalid or duplicate topic species')
+        if c.get('target_url','').rstrip('/')!='https://www.pokemontcgpocket.app/en/deck/pokemon/'+slug or not trusted_gap(g,start,generated):raise ValueError('Missing verified species gap '+slug)
+        if iso(g.get('checked_at'))>generated:raise ValueError('Gap check occurred after topic compilation')
+        if not all(isinstance(c.get(k),str) and c[k].strip() for k in ('intent','decision')) or not any(isinstance(c.get(k),str) and c[k].strip() for k in ('player_question','reader_question','question')):raise ValueError('Missing actionable topic '+slug)
+        if not isinstance(sources,list) or not sources:raise ValueError('No sources for '+slug)
+        refs=set()
+        for source in sources:
+            key=source_key(source)
+            if key in refs or key not in by_id:raise ValueError('Missing or duplicated topic citation '+str(key))
+            if source.get('canonical_url') and source['canonical_url']!=by_id[key]['canonical_url']:raise ValueError('Topic source URL differs from its record')
+            refs.add(key)
+        authors={topic_author(by_id[k]) for k in refs}-{''}
+        roots={(by_id[k]['platform'],str(by_id[k]['parent_thread_id'])) for k in refs}
+        if len(authors)<2 or len(roots)<2:raise ValueError('Requires two distinguishable authors and two independent roots: '+slug)
+        slugs.add(slug)
+    return {'candidates':len(slugs),'minimum':data['minimum'],'shortfall':max(0,data['minimum']-len(slugs)),'evidence':len(by_id),'generated_at':data.get('generated_at')}
+def report_topics(r,e):
+    cs=r.get('candidates') or []
+    records={source_key(row):row for row in e['records'] if row.get('eligible') is True}
+    for row in r.get('topic_evidence_records') or []:records.setdefault(source_key(row),row)
+    referenced={source_key(source) for c in cs for source in (c.get('sources') or [])}
+    return dict(schema_version=1,run_id=r['run_id'],window=r['window'],generated_at=r.get('topics_generated_at') or r.get('generated_at'),minimum=r.get('topics_minimum',5),candidates=cs,evidence_records=[records[k] for k in referenced if k in records])
 def compact(value):return json.dumps(value,ensure_ascii=False,allow_nan=False,separators=(',',':')).replace('&','\\u0026').replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029').encode()
 def atomic(path,data):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -130,17 +210,20 @@ def prepare(args):
     if isinstance(old_report,dict):
         old_end=iso(old_report['window']['end']);new_end=iso(report['window']['end'])
         if new_end<old_end or (new_end==old_end and iso(report['generated_at'])<iso(old_report['generated_at'])):raise ValueError('Input is older than the pinned snapshot')
-    payloads=[report,evidence];appendix=getattr(args,'usable',None);slot=len(old)==3
-    if appendix and not slot:raise ValueError('This Pages template predates the optional usable slot')
-    if slot:
-        addon=read(appendix) if appendix else None
-        if addon is None and not appendix and isinstance(old_report,dict) and old_report.get('run_id')==report['run_id']:
-            prior=json.loads(old[2])
+    payloads=[report,evidence]
+    for idx,name,validator,stat_name in [(2,'usable',lambda value:verify_usable(report,evidence,value),'usable_counts'),(3,'topics',lambda value:verify_topics(report,value),'topics')]:
+        file=getattr(args,name,None)
+        if idx>=len(old):
+            if file:raise ValueError('This Pages template lacks a '+name+' slot')
+            continue
+        addon=read(file) if file else None
+        if addon is None and not file and isinstance(old_report,dict) and old_report.get('run_id')==report['run_id']:
+            prior=json.loads(old[idx])
             if prior is not None:
-                try:verify_usable(report,evidence,prior);addon=prior
-                except (ValueError,KeyError,TypeError):pass
-        if addon is not None:stats['usable_counts']=verify_usable(report,evidence,addon)
-        elif appendix:raise ValueError('Expected a complete usable manifest')
+                try:validator(prior);addon=prior
+                except (ValueError,KeyError,TypeError,AttributeError):pass
+        if addon is not None:stats[stat_name]=validator(addon)
+        elif file:raise ValueError('Expected a complete '+name+' manifest')
         payloads.append(addon)
     out=join_slots(parts,[compact(v) if json.loads(previous)!=v else previous for v,previous in zip(payloads,old)])
     new_parts,embedded=all_slots(out)
@@ -153,11 +236,13 @@ def verify_public(args):
     body,status,final_url=open_public(args.url)
     if body!=expected:raise ValueError('Public response differs from the prepared homepage')
     _,values=all_slots(body);report,evidence=map(json.loads,values[:2]);counts=verify(report,evidence)
-    if len(values)==3 and (addon:=json.loads(values[2])) is not None:counts['usable_counts']=verify_usable(report,evidence,addon)
+    if len(values)>=3 and (addon:=json.loads(values[2])) is not None:counts['usable_counts']=verify_usable(report,evidence,addon)
+    if len(values)>=4 and (addon:=json.loads(values[3])) is not None:counts['topics']=verify_topics(report,addon)
     return {'status':status,'url':final_url,'sha256':digest(body),'bytes':len(body),**counts}
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='op',required=True)
     prep=sub.add_parser('prepare');prep.add_argument('pinned_html',type=Path);prep.add_argument('report',type=Path);prep.add_argument('evidence',type=Path);prep.add_argument('output',type=Path);prep.add_argument('--expected-blob',required=True);prep.add_argument('--usable',type=Path,help='Optional validated 72-hour usable manifest for this report')
+    prep.add_argument('--topics',type=Path,help='Optional verified new-species editorial package for this report')
     check=sub.add_parser('verify-public');check.add_argument('built_html',type=Path);check.add_argument('--url',default='https://wsgtcyx.github.io/ptcgp-species-radar/')
     a=p.parse_args();result=prepare(a) if a.op=='prepare' else verify_public(a);print(json.dumps(result,ensure_ascii=False))
 if __name__=='__main__':main()

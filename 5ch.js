@@ -82,7 +82,8 @@ async function collect5(web, config = {}) {
       const body=block.body.join(" ").replace(/\s+/g," ").trim();
       if(!body) return;
       const prior=allFloors.get(block.num);
-      const marker=block.utc+"|"+block.author+"|"+body;
+      const fullVisibleBody=block.visible.join("\n").trim();
+      const marker=block.utc+"|"+block.author+"|"+fullVisibleBody;
       if(prior && prior!==marker){observedConflict.add(block.num);records.delete(block.num);return}
       if (prior || observedConflict.has(block.num)) return;
       allFloors.set(block.num,marker);
@@ -92,14 +93,14 @@ async function collect5(web, config = {}) {
       const hints=signals.filter(([,re])=>re.test(body)).map(([name])=>name);
       const row={platform:"5ch",source_id:tid+"-"+block.num,parent_thread_id:tid,kind:"comment",floor_number:block.num,canonical_url:url+"#"+block.num,verification_parent_url:url,author:block.author,author_identity_scope:"rotating board posting ID",native_timestamp:block.ts,created_utc:block.utc,verified_at:observedAt,actual_opened:true,directly_opened:true,verified_ref:s.ref,source_lines:[block.header,block.last],verification_method:"A single contiguous first-party web excerpt supplied the numbered post header, native JST timestamp, public posting ID, and a bounded body.",semantic_hints:hints,eligible:null,review_state:"needs_review",body_length:body.length};
       if(config.includeReviewText===true)row.private_review_text=body.slice(0,320);
-      records.set(block.num,row);scopes.push({row,body});
+      records.set(block.num,row);scopes.push({row,body,fullVisibleBody});
     }
     let last=null;
     for(const [ln,txt] of lines){
       if(last!==null && ln!==last+1)slot=null;
       last=ln;
       const header=txt.match(floorHeader);
-      if(header){finish();slot={num:+header[1],header:ln,body:[]};continue}
+      if(header){finish();slot={num:+header[1],header:ln,body:[],visible:[]};continue}
       if(!slot)continue;
       if(/\[Button: 大砲\]|5ch即うp|^\* 【\d+†(?:全部|前100|次100)】/.test(txt)){finish();slot=null;continue}
       const m=txt.match(stamp);
@@ -108,8 +109,12 @@ async function collect5(web, config = {}) {
         if(!Number.isFinite(Date.parse(iso))){slot=null;continue}
         slot.ts=m[0].split(" ID:")[0]+" JST";slot.utc=new Date(iso).toISOString();slot.author="ID:"+m[8];continue;
       }
-      if(!slot.ts || !txt || /^\[(?:Button|Input):/.test(txt))continue;
+      if(!slot.ts)continue;
+      // Preserve every visible body line, including reply targets and link labels,
+      // before removing UI/reply references for semantic screening.
       const clean=txt.replace(/【\d+†([^】]+)】/g,"$1");
+      slot.visible.push(clean);
+      if(!txt || /^\[(?:Button|Input):/.test(txt))continue;
       if(/^\s*(?:>>\d+\s*)+$/.test(clean))continue;
       slot.body.push(clean);slot.last=ln;
     }

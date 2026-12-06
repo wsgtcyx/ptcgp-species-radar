@@ -1,0 +1,639 @@
+{
+  "1796206690-105": {
+    "source_id": "1796206690-105",
+    "author": "ID:a3Sb9wmd0",
+    "created_utc": "2026-12-03T05:28:37.450Z",
+    "native_timestamp": "2026/12/03(木) 14:28:37.45 JST",
+    "body_sha256": "cff5f1be4077aea10dfc77c0425f7f314f937971f1b40631000e08de8c2342cc",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "青绿的挑衅原本考虑放两张，玩家最后只取一张，另一个位置可留给娜姿。",
+    "species": [],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-111": {
+    "source_id": "1796206690-111",
+    "author": "ID:FR3spYpU0",
+    "created_utc": "2026-12-03T06:32:52.570Z",
+    "native_timestamp": "2026/12/03(木) 15:32:52.57 JST",
+    "body_sha256": "09815fa14dda8979bca8a36d413f98ebdb83c2924e32b4a17c969c73cf2654c4",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家在限卡活动后段反复遇到装备石头道具的超级超梦，希望放宽道具训练家的可选范围。",
+    "species": [
+      "Mewtwo"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-114": {
+    "source_id": "1796206690-114",
+    "author": "ID:BUcVKHqU0",
+    "created_utc": "2026-12-03T06:52:27.510Z",
+    "native_timestamp": "2026/12/03(木) 15:52:27.51 JST",
+    "body_sha256": "9d7a9813a86d61aa381524f21edf3c5710d9c90bac057d8c599ce917a14d961d",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "参加 C1 限定活动后，玩家解释缺少赤日和娜姿怎样降低撤退后被强拉回来的风险。",
+    "species": [],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-128": {
+    "source_id": "1796206690-128",
+    "author": "ID:a3Sb9wmd0",
+    "created_utc": "2026-12-03T08:48:01.120Z",
+    "native_timestamp": "2026/12/03(木) 17:48:01.12 JST",
+    "body_sha256": "9499d132a682d6f5d963975ce4c6f5aef5f9bb1590dd97d5e65bf501f29f8cb7",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家反复使用胡帕，报告达克莱伊 ex 起手和频遇花舞鸟会影响实际发挥。",
+    "species": [
+      "Hoopa",
+      "Darkrai",
+      "Oricorio"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-200": {
+    "source_id": "1796206690-200",
+    "author": "ID:NclxI5ef0",
+    "created_utc": "2026-12-03T17:55:03.450Z",
+    "native_timestamp": "2026/12/04(金) 02:55:03.45 JST",
+    "body_sha256": "68c3ca23863beff12f75060fe8f5d7462ef2840d375e813cb3840a2bbbb9fdba",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家描述遇到炎帝与喷火龙套牌时需分辨两种喷火龙，也遇到用大比鸟反复强制换位的打法。",
+    "species": [
+      "Entei",
+      "Charizard",
+      "Pidgeot"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-218": {
+    "source_id": "1796206690-218",
+    "author": "ID:YbrtyWVE0",
+    "created_utc": "2026-12-04T01:35:00.630Z",
+    "native_timestamp": "2026/12/04(金) 10:35:00.63 JST",
+    "body_sha256": "5e95c33081b8f8d457b102f7d114f209f4be7067121d56ec50b6d09ad8960930",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家用中毒配合天然鸟击倒超级宝可梦，但也说明自己的组合更常遇到无法顺利发动的情况。",
+    "species": [
+      "Xatu"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-232": {
+    "source_id": "1796206690-232",
+    "author": "ID:jrETajTO0",
+    "created_utc": "2026-12-04T04:35:19.650Z",
+    "native_timestamp": "2026/12/04(金) 13:35:19.65 JST",
+    "body_sha256": "0b3db45f62260c89619cf85201314aa76c3aa4fa652ed7ac12fdfb42ad2034fd",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "针对别人实贴的牌组，玩家单独指出缺少瑟蕾娜这个卡位，质疑牌表在当前环境的适用性。",
+    "species": [],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-237": {
+    "source_id": "1796206690-237",
+    "author": "ID:Jp6I1SrX0",
+    "created_utc": "2026-12-04T05:56:06.050Z",
+    "native_timestamp": "2026/12/04(金) 14:56:06.05 JST",
+    "body_sha256": "73ca831812c2a1bb95e0a788726c7601e91cbe9ea384d77d5c73bfa2a513d2ec",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "牌表作者解释不放瑟蕾娜的理由：水君和炎帝常见，玩家提防水伊布与水君时倾向保留手牌。",
+    "species": [
+      "Suicune",
+      "Entei",
+      "Vaporeon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-238": {
+    "source_id": "1796206690-238",
+    "author": "ID:Jp6I1SrX0",
+    "created_utc": "2026-12-04T06:16:55.760Z",
+    "native_timestamp": "2026/12/04(金) 15:16:55.76 JST",
+    "body_sha256": "e5a4ee330072f9bcca1a244f4a304374d59cf0d74afb963a0b9ffcaafc768dc3",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "针对炎帝与喷火龙，玩家建议先强制换动后排进化线消耗能量，并说明披风或仙子伊布回复可以承受对方的连续伤害。",
+    "species": [
+      "Entei",
+      "Charizard",
+      "Vaporeon",
+      "Sylveon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-239": {
+    "source_id": "1796206690-239",
+    "author": "ID:Jp6I1SrX0",
+    "created_utc": "2026-12-04T06:26:42.560Z",
+    "native_timestamp": "2026/12/04(金) 15:26:42.56 JST",
+    "body_sha256": "bb7b772276e682aa921656eca64282ecd3d58b0c9b814555777bdfc796de2ec3",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家打胡帕时会用披风或场地诱出吹风机，再挂后排防护斗篷；也提出用水伊布调动对手后排的胡帕和达克莱伊。",
+    "species": [
+      "Hoopa",
+      "Darkrai",
+      "Vaporeon",
+      "Sylveon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-240": {
+    "source_id": "1796206690-240",
+    "author": "ID:NkZumxSz0",
+    "created_utc": "2026-12-04T06:51:34.540Z",
+    "native_timestamp": "2026/12/04(金) 15:51:34.54 JST",
+    "body_sha256": "586e59902c0e75a2844e867ad287eada3b1fb23bbfdd10a063f0c2508d75b86b",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家实测串内推荐的牌表，输给对手装备进化奇石的双爱管侍；明确区分了自己试用的套牌与对手。",
+    "species": [
+      "Indeedee"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-244": {
+    "source_id": "1796206690-244",
+    "author": "ID:oKKi11ZY0",
+    "created_utc": "2026-12-04T07:12:25.680Z",
+    "native_timestamp": "2026/12/04(金) 16:12:25.68 JST",
+    "body_sha256": "b23cb3001b2a43bcadece2e42519d4cd6ce44b167ba9ee1a9d15e74bf5a30bac",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "新手具体比较保护斗篷、大披风、Clear Veil 与气球，想弄明白多轴套牌中爱管侍、厄诡椪的后排装备该怎么选。",
+    "species": [
+      "Dedenne",
+      "Indeedee",
+      "Oricorio",
+      "Ogerpon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-246": {
+    "source_id": "1796206690-246",
+    "author": "ID:NclxI5ef0",
+    "created_utc": "2026-12-04T07:40:31.690Z",
+    "native_timestamp": "2026/12/04(金) 16:40:31.69 JST",
+    "body_sha256": "11d2a34ee7b5713fc0c5949fca149358a689c329bd8138384c3b045dc0ff3c47",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "凤王 ex／洛奇亚 ex 玩家在排位频遇花舞鸟，另指出旧大比鸟的每回合强制换位带来的问题。",
+    "species": [
+      "Ho-Oh",
+      "Lugia",
+      "Oricorio",
+      "Pidgeot"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-247": {
+    "source_id": "1796206690-247",
+    "author": "ID:51HRkpyH0",
+    "created_utc": "2026-12-04T07:51:11.620Z",
+    "native_timestamp": "2026/12/04(金) 16:51:11.62 JST",
+    "body_sha256": "fef41e1402b1f75ab875ce7c94151daff09a47aea52e046ba41b5c0f6c3d91c5",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家明确采用花舞鸟来针对完全由基础 ex 组成的牌组。",
+    "species": [
+      "Oricorio"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-248": {
+    "source_id": "1796206690-248",
+    "author": "ID:51HRkpyH0",
+    "created_utc": "2026-12-04T07:53:17.620Z",
+    "native_timestamp": "2026/12/04(金) 16:53:17.62 JST",
+    "body_sha256": "460c673498e15a795982575be70eb4e8a5120022831f09d65a12e01c97c9bd64",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家指出后排防护应能应对胡帕、甲贺忍蛙等常见的备战区狙击；本楼没有单列装备卡名。",
+    "species": [
+      "Hoopa",
+      "Greninja"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-250": {
+    "source_id": "1796206690-250",
+    "author": "ID:cgRkITRc0",
+    "created_utc": "2026-12-04T08:12:38.200Z",
+    "native_timestamp": "2026/12/04(金) 17:12:38.20 JST",
+    "body_sha256": "d2297e7524ff9085a96ebeb5faf5fb3b5f75484a259fd32e7273e21c1acaa60e",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家表示自己在高级球段位看不到胡帕，并以能否打出120至140伤作为判断该套牌是否适用的门槛。属于个人段位观察。",
+    "species": [
+      "Hoopa"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-251": {
+    "source_id": "1796206690-251",
+    "author": "ID:VslEHr0p0",
+    "created_utc": "2026-12-04T08:21:54.650Z",
+    "native_timestamp": "2026/12/04(金) 17:21:54.65 JST",
+    "body_sha256": "51e6210d65ed439be51a51cbb11f5f8ade5e4561b2dd9f705499f55e96e5a4fa",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家反馈自己的咚咚鼠与花舞鸟体系难以击败喷火龙和炎帝，明确指出一个不利对阵，未给胜率和改牌方案。",
+    "species": [
+      "Dedenne",
+      "Oricorio",
+      "Charizard",
+      "Entei"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-254": {
+    "source_id": "1796206690-254",
+    "author": "ID:amTMaop3M",
+    "created_utc": "2026-12-04T08:27:01.950Z",
+    "native_timestamp": "2026/12/04(金) 17:27:01.95 JST",
+    "body_sha256": "1e121fca393cfc866d84856256a3f3ed5b968617c7b8450bc5812a7659eb0bab",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家看过牌表后点名想加小菊儿，同时指出已经没有空余卡位。讨论的是一张训练家卡的取舍，未从这楼单独认定所用物种。",
+    "species": [],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-258": {
+    "source_id": "1796206690-258",
+    "author": "ID:f5ElFrDz0",
+    "created_utc": "2026-12-04T08:40:36.070Z",
+    "native_timestamp": "2026/12/04(金) 17:40:36.07 JST",
+    "body_sha256": "9087d23e6084203385037e831b56d0ee8e450c7c8350ad46b64d0fac63a930bc",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家询问带胡帕后的针对方案，担心仅靠达克莱伊的特性不足；对手在原文中简称为“鸟”。",
+    "species": [
+      "Hoopa",
+      "Darkrai"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-259": {
+    "source_id": "1796206690-259",
+    "author": "ID:fAx8hWQF0",
+    "created_utc": "2026-12-04T08:43:27.420Z",
+    "native_timestamp": "2026/12/04(金) 17:43:27.42 JST",
+    "body_sha256": "9122e6be43f893329d6afff657d3267b1fe49c8cd5f53fe01c2b6072fe860fcc",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家给出不利对局的一条应对思路：先攻击备战区，再借助赤日调出目标找胜机。",
+    "species": [],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-261": {
+    "source_id": "1796206690-261",
+    "author": "ID:51HRkpyH0",
+    "created_utc": "2026-12-04T08:52:22.400Z",
+    "native_timestamp": "2026/12/04(金) 17:52:22.40 JST",
+    "body_sha256": "e340913ab30f9cac0af0036d8959a5dc0fb34db462d00355b9209e6dd8a8e8da",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家比较针类道具配达克莱伊削血，及胡帕打后排再用赤日调位两种打法。",
+    "species": [
+      "Hoopa",
+      "Darkrai"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-264": {
+    "source_id": "1796206690-264",
+    "author": "ID:A/hhllcR0",
+    "created_utc": "2026-12-04T09:06:10.090Z",
+    "native_timestamp": "2026/12/04(金) 18:06:10.09 JST",
+    "body_sha256": "28e253e55751c2c92cbee8dc08fa24626f3157e310fccd75313ce99f697f813b",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家谈百变怪与大比鸟搭配时抱怨对手几乎都用基础宝可梦。可作为实际遇到的对手类型，楼内没有战绩或卡表。",
+    "species": [
+      "Ditto",
+      "Pidgeot"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-265": {
+    "source_id": "1796206690-265",
+    "author": "ID:6VAchqok0",
+    "created_utc": "2026-12-04T09:07:12.300Z",
+    "native_timestamp": "2026/12/04(金) 18:07:12.30 JST",
+    "body_sha256": "92b4211b8ef824bfbd3ec1b051199576bfd8a402c495a71956ace185b64d0a83",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家说自己有时会给战斗场宝可梦配斗篷；提出用风露打耐久、在睡眠增多时换面纱，若三首恶龙或妙蛙花增加则考虑叶伊布与火伊布。后两项为条件性换卡。",
+    "species": [
+      "Leafeon",
+      "Flareon",
+      "Hydreigon",
+      "Venusaur"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-266": {
+    "source_id": "1796206690-266",
+    "author": "ID:7NeDfZHDM",
+    "created_utc": "2026-12-04T09:13:44.100Z",
+    "native_timestamp": "2026/12/04(金) 18:13:44.10 JST",
+    "body_sha256": "771df51a131d7fdc9b224b981ce018de970dd29e2450abc51bc1c48771adb26e",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "回复者具体提出胡帕可采用除虫喷雾，没有报告采用后的战绩。",
+    "species": [
+      "Hoopa"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-269": {
+    "source_id": "1796206690-269",
+    "author": "ID:cW4G52YF0",
+    "created_utc": "2026-12-04T09:18:47.540Z",
+    "native_timestamp": "2026/12/04(金) 18:18:47.54 JST",
+    "body_sha256": "7fbbb32f1dc6925e31624d17666907c9707e7a14e1712a2d945a07c3749d699f",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家说会在喷火龙套牌放入神奇糖果，并分享以这一选择出其不意的体验。",
+    "species": [
+      "Charizard"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-272": {
+    "source_id": "1796206690-272",
+    "author": "ID:8CFuupnQ0",
+    "created_utc": "2026-12-04T09:52:59.900Z",
+    "native_timestamp": "2026/12/04(金) 18:52:59.90 JST",
+    "body_sha256": "57026df2fd0123d14021b4c0b704eb225676fe0693ffa7aa8b5f01dbb7a4b5b8",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家比较胡帕打出100伤和搭配达克莱伊补到120伤的路线，同时指出需要的能量太高，难以作为稳妥应对。",
+    "species": [
+      "Hoopa",
+      "Darkrai"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-273": {
+    "source_id": "1796206690-273",
+    "author": "ID:8CFuupnQ0",
+    "created_utc": "2026-12-04T09:56:08.010Z",
+    "native_timestamp": "2026/12/04(金) 18:56:08.01 JST",
+    "body_sha256": "fd989beee46900a5f34407fb8fbad28cf1a17b9f39df15f34bdb2ca598d9dc5b",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家在胡帕与达克莱伊配合中加入火箭队瓦斯弹。若太早用掉双弹瓦斯的毒和灼伤，后续处理对手主攻的难度会上升。",
+    "species": [
+      "Hoopa",
+      "Darkrai",
+      "Koffing",
+      "Weezing"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-286": {
+    "source_id": "1796206690-286",
+    "author": "ID:NclxI5ef0",
+    "created_utc": "2026-12-04T11:23:55.040Z",
+    "native_timestamp": "2026/12/04(金) 20:23:55.04 JST",
+    "body_sha256": "b9beaaa418cf8df83dd59ede2b399313aede70b3cbc1c76323a6d34009434dc8",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家描述一场败局：对手手里只剩一张牌，回合开始抽牌后仍用两张手牌以最快速度进化出三首恶龙。",
+    "species": [
+      "Hydreigon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-295": {
+    "source_id": "1796206690-295",
+    "author": "ID:cW4G52YF0",
+    "created_utc": "2026-12-04T13:56:24.040Z",
+    "native_timestamp": "2026/12/04(金) 22:56:24.04 JST",
+    "body_sha256": "4ada171121f6ea08b24495894bb68f17393519a5dafafd4a643f4a3a6dd66e50",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家连续两场遇见三首恶龙，均见对手先手第二回合进化，结果一胜一负；另称自己使用这体系时遭遇五连败。",
+    "species": [
+      "Hydreigon"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-302": {
+    "source_id": "1796206690-302",
+    "author": "ID:DMdXEo0A0",
+    "created_utc": "2026-12-04T15:11:43.310Z",
+    "native_timestamp": "2026/12/05(土) 00:11:43.31 JST",
+    "body_sha256": "7b6ffca257895bc685b60232a55bc6ceb7ec968ce59e3985812ea972f3da8fa1",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家在青绿的挑衅变强的环境下，提出重新考虑轰擂金刚猩作为构筑选择。这是环境应对提议，未给实测。",
+    "species": [
+      "Rillaboom"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-304": {
+    "source_id": "1796206690-304",
+    "author": "ID:j0YX8HpH0",
+    "created_utc": "2026-12-04T16:10:53.630Z",
+    "native_timestamp": "2026/12/05(土) 01:10:53.63 JST",
+    "body_sha256": "1b7cfcc2d368ce37dd19a477e88b5737c084b4f7f498c8e402e6f4a21d298a73",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "就用轰擂金刚猩应对环境的提议，回帖人提出两种失利情形：掷硬币不利，或成功拉出对手的超级进化宝可梦后反遭击倒。属于对方案的评估。",
+    "species": [
+      "Rillaboom"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-305": {
+    "source_id": "1796206690-305",
+    "author": "ID:pVFGJLe80",
+    "created_utc": "2026-12-04T16:19:28.510Z",
+    "native_timestamp": "2026/12/05(土) 01:19:28.51 JST",
+    "body_sha256": "46f7999c2bc23364397c7c44038809f74c9323a90368151edc3c8deba52f3f62",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "回帖人质疑把无法享受火恐龙能量加速的轰擂金刚猩放在备战区后由谁输出，并提示甲贺忍蛙配赤日是可比较的现有方案。",
+    "species": [
+      "Rillaboom",
+      "Charmeleon",
+      "Greninja"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-306": {
+    "source_id": "1796206690-306",
+    "author": "ID:pIqUT0KE0",
+    "created_utc": "2026-12-04T16:40:44.470Z",
+    "native_timestamp": "2026/12/05(土) 01:40:44.47 JST",
+    "body_sha256": "19b38b52419a4a0eaed0e7867b1cfeaabcb680245038f74566033b5e2f720ee3",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家分析喷火龙体系的强点来自火恐龙加速、喷火龙本身与挑衅的组合；以同样能用挑衅却较少出现的水箭龟和妙蛙花作对照。",
+    "species": [
+      "Charmeleon",
+      "Charizard",
+      "Blastoise",
+      "Venusaur"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-317": {
+    "source_id": "1796206690-317",
+    "author": "ID:L0DBNf+S0",
+    "created_utc": "2026-12-05T00:36:32.220Z",
+    "native_timestamp": "2026/12/05(土) 09:36:32.22 JST",
+    "body_sha256": "4c44f7086b204f8f9b74da78a0b14bfee3d829cb5e48e7a4b79fbf1476aea780",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家比较所见妙蛙花与水箭龟的搭档，主张水系二阶套牌应考虑水君，并指出要为妙蛙花以外的牌消耗提取物会增加卡手；以炎帝喷火龙各牌能互相配合作为对照。",
+    "species": [
+      "Venusaur",
+      "Blastoise",
+      "Suicune",
+      "Entei",
+      "Charizard"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-338": {
+    "source_id": "1796206690-338",
+    "author": "ID:ZknaacpJ0",
+    "created_utc": "2026-12-05T03:42:23.670Z",
+    "native_timestamp": "2026/12/05(土) 12:42:23.67 JST",
+    "body_sha256": "92d6c3db29ed7e1f4d468fa340c7465a68eeff79b6026ef479c625c472618e8b",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "作者实际选用皮丘与振翼发，认为皮丘的卡位可以交给其他能加速的幼年宝可梦。",
+    "species": [
+      "Pichu",
+      "Flutter Mane"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-344": {
+    "source_id": "1796206690-344",
+    "author": "ID:g8Ya4vkb0",
+    "created_utc": "2026-12-05T04:37:09.010Z",
+    "native_timestamp": "2026/12/05(土) 13:37:09.01 JST",
+    "body_sha256": "a1ca98df31f4e53d676371fc20cbfdae2d29d2092020fb69577ca0966813a600",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家解释简单攻击手的入牌门槛：会与七夕青鸟或路卡利欧比较，低于基准就缺少卡位理由；下一张宝石海星只是他举的预判例子。",
+    "species": [
+      "Altaria",
+      "Lucario"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-347": {
+    "source_id": "1796206690-347",
+    "author": "ID:L0DBNf+S0",
+    "created_utc": "2026-12-05T04:50:44.690Z",
+    "native_timestamp": "2026/12/05(土) 13:50:44.69 JST",
+    "body_sha256": "3e0d7e4d8eb6fb9281543c138e0096682564c5c4cd146c2fef09e2ce31ff5797",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家在比较超级路卡利欧的使用价值时，具体指出它不用承受专门打击基础宝可梦的风险。",
+    "species": [
+      "Lucario"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-350": {
+    "source_id": "1796206690-350",
+    "author": "ID:pVFGJLe80",
+    "created_utc": "2026-12-05T05:25:04.690Z",
+    "native_timestamp": "2026/12/05(土) 14:25:04.69 JST",
+    "body_sha256": "4f391a5e0b411aaa9a70c7c3a6a785c308790ce9eb19faa00128f4598c36e3cb",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家更喜欢超级超梦搭蒂安希双攻击手或用幼年宝可梦加速；他亲自感到梦幻加速版本不理想。",
+    "species": [
+      "Mewtwo",
+      "Diancie",
+      "Mew"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-352": {
+    "source_id": "1796206690-352",
+    "author": "ID:E/paIDo00",
+    "created_utc": "2026-12-05T05:33:24.280Z",
+    "native_timestamp": "2026/12/05(土) 14:33:24.28 JST",
+    "body_sha256": "5b8c576c5066a9777a4a2bc874bb0d9c47f8eb909afdb9e0b01f1288c294de2b",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "针对梦幻加速位，玩家比较了可回收前排、第二枚能量后能攻击的优点，以及在场时施压不足的问题。",
+    "species": [
+      "Mew"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-353": {
+    "source_id": "1796206690-353",
+    "author": "ID:E/paIDo00",
+    "created_utc": "2026-12-05T05:38:35.220Z",
+    "native_timestamp": "2026/12/05(土) 14:38:35.22 JST",
+    "body_sha256": "5406cb1cc9200d91e43147e3285437b25538947ec798bd62a4d322d1aef95e54",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "胡帕玩家复盘一次因连续回复与撤退，原本打出的30点、20点伤害被抹平的对局，并说明自己为何曾考虑投降。",
+    "species": [
+      "Hoopa"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-360": {
+    "source_id": "1796206690-360",
+    "author": "ID:Fgr96Irz0",
+    "created_utc": "2026-12-05T08:01:45.800Z",
+    "native_timestamp": "2026/12/05(土) 17:01:45.80 JST",
+    "body_sha256": "a2f558b7105ff21d9d5d7b7bab1ea319fa87fa9f0a4e16091e307a76ba0689d7",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家因起手不顺连败而转用日文简称ププダク的套牌，随后接连两场碰到阿尔宙斯。未用缩写补齐未知卡表。",
+    "species": [
+      "Arceus"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-369": {
+    "source_id": "1796206690-369",
+    "author": "ID:8lJRhcEz0",
+    "created_utc": "2026-12-05T11:56:11.490Z",
+    "native_timestamp": "2026/12/05(土) 20:56:11.49 JST",
+    "body_sha256": "c11aea9e187ea2cd2a16943c1a7fc1f6429c44deb318852434a26ebedf7ea94a",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家报告自己起手摸不到基础宝可梦，对面第三回合已展开多种甲贺忍蛙；没有据此猜卡号或卡位数量。",
+    "species": [
+      "Greninja"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  },
+  "1796206690-381": {
+    "source_id": "1796206690-381",
+    "author": "ID:v1Hn3MRn0",
+    "created_utc": "2026-12-05T19:13:02.810Z",
+    "native_timestamp": "2026/12/06(日) 04:13:02.81 JST",
+    "body_sha256": "120c5c8d53abc7b1735ddf6b19fe042613814cf6049f05ca1d124d4532fa0ce6",
+    "body_normalization": "5ch-web-complete-visible-lines-v2",
+    "evidence": "玩家近期很少遇到新版胖丁，但指出自己未准备睡眠对策时这场对局相当吃力。",
+    "species": [
+      "Jigglypuff"
+    ],
+    "review_scope": "All visible body lines after the native timestamp through the next structural boundary; keeps reply arrows, targets and newlines. Only renderer citation ordinals and outer display whitespace are normalized.",
+    "fully_text_supported": true
+  }
+}

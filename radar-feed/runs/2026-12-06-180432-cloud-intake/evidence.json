@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-06-180432-cloud-intake",
+  "window": {
+    "start": "2026-12-03T18:04:32+08:00",
+    "end": "2026-12-06T18:04:32+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-06T10:11:16.527Z",
+  "scope": "定时增量取证",
+  "reporting": {
+    "strict_eligible_count": 12,
+    "eligible_sources": 12,
+    "actually_opened_unique_originals": 29,
+    "actually_opened_count_basis": "保守下界：25个韩国独立原帖、2个正文可读Reddit原帖、2个日本完整楼层；其他日本楼层不重复/未经逐条计量",
+    "verified_parent_thread_count": 12,
+    "quality_gate": "incomplete",
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "reviewed_unique_urls": 29,
+    "per_platform_eligible": {
+      "dcinside": 11,
+      "5ch": 1
+    },
+    "new_id_count": 12,
+    "newly_discovered_eligible_count": 12,
+    "latest_24h_confirmed": 12,
+    "slices": {
+      "0-24h": 12,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "verified_unique_authors": 8,
+    "coverage_met": false,
+    "source_diversity_insufficient": false,
+    "shortfall": 138,
+    "prior_links_reverified_count": 0,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_count": 0,
+    "history_path": "radar-feed/runs/2026-12-06-180432-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-06-180432-cloud-intake/evidence.json"
+  },
+  "provenance": {
+    "scheduler_dispatched": true,
+    "source": "第一方公开网页原文，GitHub连接器读取历史",
+    "prior_head": "4bb37f8b37a274f315a665a63735828987898a9e",
+    "prior_runs_checked": [
+      "2026-12-06-100308-cloud-recovery",
+      "2026-12-06-113447-cloud-acceptance",
+      "2026-12-06-113637-cloud",
+      "2026-12-06-114908-cloud-web-intake",
+      "2026-12-06-120414-cloud",
+      "2026-12-06-124354-cloud"
+    ],
+    "prior_runs_unread": [],
+    "no_workflows": true
+  },
+  "candidates": [],
+  "records": [
+    {
+      "platform": "dcinside",
+      "source_id": "919048",
+      "parent_thread_id": "919048",
+      "author": "트루테일",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919048",
+      "created_utc": "2026-12-06T09:41:05.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "同时克制胡帕和喷火龙的构筑如何选；玩家依据对局表提出问题，并未给出自己验证的胜率。",
+      "species": [
+        "Hoopa",
+        "Charizard"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919048&page=1",
+      "verification_ref": "turn610452view0",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918942",
+      "parent_thread_id": "918942",
+      "author": "망고사랑",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918942",
+      "created_utc": "2026-12-06T07:23:06.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "回归玩家受现有卡池限制，只能组出胡帕牌组，询问能否打到大师球；附件牌表未读，不推断卡位。",
+      "species": [
+        "Hoopa"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918942&page=3",
+      "verification_ref": "turn727801view2",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918937",
+      "parent_thread_id": "918937",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918937",
+      "created_utc": "2026-12-06T07:19:03.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "询问娜姿与瑟蕾娜的卡位选择，担心模仿少女、瑟蕾娜和博士的研究各两张导致支持者过多。",
+      "species": [],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918937&page=3",
+      "verification_ref": "turn727801view3",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918910",
+      "parent_thread_id": "918910",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918910",
+      "created_utc": "2026-12-06T06:57:56.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "为旧版本杯赛比较小霞水箭龟、旧超梦与皮卡丘三种选择；未提供完整牌表。",
+      "species": [
+        "Blastoise",
+        "Mewtwo",
+        "Pikachu"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918910&page=4",
+      "verification_ref": "turn727801view4",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918902",
+      "parent_thread_id": "918902",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918902",
+      "created_utc": "2026-12-06T06:49:53.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "三首恶龙与超级阿勃梭鲁玩家报告首次仅用下石鸟清掉对手鲨鱼牌组；这是单局自述，不作胜率结论。",
+      "species": [
+        "Hydreigon",
+        "Absol",
+        "Bombirdier"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918902&page=4",
+      "verification_ref": "turn727801view5",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "Bombirdier"
+        ],
+        "player_question": "三首恶龙与超级阿勃梭鲁玩家报告首次仅用下石鸟清掉对手鲨鱼牌组；这是单局自述，不作胜率结论。",
+        "comparison_deck": [
+          "三首恶龙/超级阿勃梭鲁构筑（原帖对照，具体站内牌组URL待核）"
+        ],
+        "status": "待主日报补齐独立作者与根帖、复核站点缺页，不计为正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919006",
+      "parent_thread_id": "919006",
+      "author": "메타버스기사",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919006",
+      "created_utc": "2026-12-06T08:30:09.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "后攻遇到首回合铃铛响封锁，手里有精灵球和场地吸尘器；对方装备幸运蛋。具体困惑是道具封锁下如何展开。",
+      "species": [
+        "Chingling"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919006&page=2",
+      "verification_ref": "turn800245view0",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "Chingling"
+        ],
+        "player_question": "后攻遇到首回合铃铛响封锁，手里有精灵球和场地吸尘器；对方装备幸运蛋。具体困惑是道具封锁下如何展开。",
+        "comparison_deck": [
+          "https://www.pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1"
+        ],
+        "status": "待主日报补齐独立作者与根帖、复核站点缺页，不计为正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919027",
+      "parent_thread_id": "919027",
+      "author": "내일의나는오늘의나보다낫기를",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919027",
+      "created_utc": "2026-12-06T09:12:15.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家称面对冰砌鹅时即使二阶攻击也造成零伤害；需要辨别防御条件及替代攻击线，未核实附件。",
+      "species": [
+        "Eiscue"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919027&page=2",
+      "verification_ref": "turn800245view2",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "Eiscue"
+        ],
+        "player_question": "玩家称面对冰砌鹅时即使二阶攻击也造成零伤害；需要辨别防御条件及替代攻击线，未核实附件。",
+        "comparison_deck": [
+          "二阶攻击手对冰砌鹅防御条件的不同解法（具体站内牌组待核）"
+        ],
+        "status": "待主日报补齐独立作者与根帖、复核站点缺页，不计为正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919021",
+      "parent_thread_id": "919021",
+      "author": "호우하고운다",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919021",
+      "created_utc": "2026-12-06T08:58:46.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "胡帕玩家自述九局起手为两次达克莱伊、七次阿勃梭鲁，询问为何不能胡帕开局；不是总体概率统计。",
+      "species": [
+        "Hoopa",
+        "Darkrai",
+        "Absol"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919021&page=2",
+      "verification_ref": "turn800245view3",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919017",
+      "parent_thread_id": "919017",
+      "author": "대굴레오",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919017",
+      "created_utc": "2026-12-06T08:52:08.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家认为水君/戟脊龙操作困难，询问更容易操作、可冲大师球的牌组。",
+      "species": [
+        "Suicune",
+        "Baxcalibur"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919017&page=2",
+      "verification_ref": "turn800245view4",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918846",
+      "parent_thread_id": "918846",
+      "author": "호우빵",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918846",
+      "created_utc": "2026-12-06T05:13:50.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "三首恶龙/超级阿勃梭鲁玩家描述卡手时先用下石鸟争取回合、尝试用超级阿勃梭鲁过渡，询问如何撑到三首恶龙成型。",
+      "species": [
+        "Hydreigon",
+        "Absol",
+        "Bombirdier",
+        "Deino"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918846&page=5",
+      "verification_ref": "turn800245view6",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "Bombirdier"
+        ],
+        "player_question": "三首恶龙/超级阿勃梭鲁玩家描述卡手时先用下石鸟争取回合、尝试用超级阿勃梭鲁过渡，询问如何撑到三首恶龙成型。",
+        "comparison_deck": [
+          "三首恶龙/超级阿勃梭鲁构筑（原帖对照，具体站内牌组URL待核）"
+        ],
+        "status": "待主日报补齐独立作者与根帖、复核站点缺页，不计为正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "918964",
+      "parent_thread_id": "918964",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918964",
+      "created_utc": "2026-12-06T07:45:12.000Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "讨论虚吾伊德的卡位成本：很难腾出位置但入组后感到安心，并提出假设性的场地版本；没有实战数据。",
+      "species": [
+        "Nihilego"
+      ],
+      "kind": "post",
+      "verification_method": "打开专板原生标题链接，阅读原帖正文、公开署名和KST首发时间；未读取的附件不作为证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918964&page=3",
+      "verification_ref": "turn727801view0",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "Nihilego"
+        ],
+        "player_question": "讨论虚吾伊德的卡位成本：很难腾出位置但入组后感到安心，并提出假设性的场地版本；没有实战数据。",
+        "comparison_deck": [
+          "原帖假设性场地版本；没有验证过的牌组"
+        ],
+        "status": "待主日报补齐独立作者与根帖、复核站点缺页，不计为正式选题"
+      }
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-471",
+      "parent_thread_id": "1796206690",
+      "author": "ID:INmf/dc50",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/471",
+      "created_utc": "2026-12-06T07:00:11.410Z",
+      "verified_at": "2026-12-06T10:11:16.527Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "水君/水箭龟玩家自述大师球段出现5、5、3连胜，主观估计不足七成；指出对手高roll或自己卡手导致败局。",
+      "species": [
+        "Suicune",
+        "Blastoise"
+      ],
+      "kind": "reply",
+      "verification_method": "直接读取同一第一方线程楼号、公开作者ID、原发JST及正文",
+      "verification_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/",
+      "verification_ref": "turn562157view3",
+      "verification_lines": "4511–4521",
+      "first_seen_at": "2026-12-06T10:11:16.527Z",
+      "window_slice": "0-24h"
+    }
+  ]
+}

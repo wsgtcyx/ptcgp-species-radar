@@ -8,3 +8,9 @@ Run both adapters with the current frozen 72-hour window. Pass the native manage
 - collectDC(web, {start, end, pages, priorityIds, maxOriginals, parallelism: 2, state, checkpoint}) returns records, state and stats. Scan pages through their actual dates until the 72-hour boundary. Save state and call again when a batch is incomplete. Keep the original deadline across passes. Read current authors as well as previously useful IDs. Stop on an access or rate-limit response.
 - Review the returned body in context. Record a Chinese summary, specific card choices or a concrete player question, and the matching permalink. Never automatically approve a review hint or previous classification.
 - usable.py, when present, separately reconciles verified and still-in-window prior sources. Retained records never count as originals opened in this run.
+
+## Report publication
+
+Build the separate 72-hour usable inventory with usable.py, as in USABLE.md. Never add the retained rows to this run's directly opened counts. When replaying an older batch, use a real as-of time and label later recomputation separately.
+
+After validating the original-source report and its paired evidence, write the immutable report.json, evidence.json and usable.json alongside the live pointer. Preserve the existing branch tree and compare the expected head and the report cutoff before moving it. Read back the written Git objects. Use update_snapshot.py to embed all three matching datasets in the original page. Its prepare command accepts the pinned previous HTML, report, evidence and output paths, followed by --expected-blob and --usable. The helper checks the pinned HTML blob, timestamps, counts, source IDs and JSON escaping. Only index.html is changed on the Pages branch. The official built-in Pages publish handles the HTML. No repository workflow is required.

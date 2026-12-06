@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-06",
+  "run_id": "2026-12-06-120414-cloud",
+  "generated_at": "2026-12-06T12:10:05+08:00",
+  "window": {
+    "start": "2026-12-03T12:04:14+08:00",
+    "end": "2026-12-06T12:04:14+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "strict_eligible_count": 48,
+    "eligible_sources": 48,
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "quality_gate": "failed",
+    "shortfall": 102,
+    "reviewed_unique_urls": 74,
+    "actually_opened_unique_originals": 68,
+    "verified_parent_thread_count": 8,
+    "verified_unique_authors": 37,
+    "author_count_scope": "平台公开ID/昵称；5ch ID可能轮换，非自然人数",
+    "per_platform_eligible": {
+      "5ch": 41,
+      "dcinside": 6,
+      "reddit": 0,
+      "pocketmads": 1,
+      "youtube": 0,
+      "bluesky": 0,
+      "note": 0,
+      "x": null
+    },
+    "slices": {
+      "0-24h": 12,
+      "24-48h": 31,
+      "48-72h": 4,
+      "unresolved": 1
+    },
+    "latest_24h_confirmed": 12,
+    "newly_discovered_eligible_count": 1,
+    "prior_links_reverified_count": 47,
+    "previously_seen_first_qualified": 0,
+    "discovery_delay_hours_median": null,
+    "discovery_delay_sample": 0,
+    "qualified_count": 0,
+    "target_count": 5,
+    "watchlist_count": 1,
+    "largest_root": {
+      "platform": "5ch",
+      "parent_id": "1796206690",
+      "count": 41,
+      "share": 0.8541666666666666
+    },
+    "history_path": "radar-feed/runs/2026-12-06-120414-cloud/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-06-120414-cloud/evidence.json",
+    "usable_path": "radar-feed/runs/2026-12-06-120414-cloud/usable.json",
+    "previous_qualified_run_id": "2026-12-06-113447-cloud-acceptance",
+    "usable_counts": {
+      "usable": 154,
+      "checked_this_run": 48,
+      "retained": 106,
+      "roots": 103
+    },
+    "usable_target": 150
+  },
+  "summary": {
+    "message": "本轮直读合格 48/150 条，8/10 个独立讨论根，正式新建0项。执行器两域DNS故障，实际使用云端第一方网页逐楼/点击读取。仍缺 102 条合格原文；滚动清单单列，不冒充本轮直读。 独立滚动清单 154/150 条（本轮 48、沿用 106），不可用来代替本轮门槛。"
+  },
+  "source_coverage": {
+    "5ch": {
+      "state": "attempted",
+      "reviewed_unique_urls": 51,
+      "directly_opened": 51,
+      "eligible": 41,
+      "verified_parent_thread_count": 1,
+      "window_slices": {
+        "48-72h": 4,
+        "24-48h": 31,
+        "0-24h": 6
+      },
+      "note": "当前★64整串与最新50楼分段；读到428楼，已审入库的独立楼为计数；其余大量闲聊、交易、预告不计。未完整审核全部楼层。"
+    },
+    "dcinside": {
+      "state": "attempted",
+      "reviewed_unique_urls": 21,
+      "directly_opened": 15,
+      "eligible": 6,
+      "verified_parent_thread_count": 6,
+      "window_slices": {
+        "0-24h": 6
+      },
+      "note": "目录1–8、12、18页可读；25、35页网页读取失败；点击所选主题21个，部分原文失败。18页仍为12月4日，未到起点，下一步为19–24页。"
+    },
+    "reddit": {
+      "state": "attempted",
+      "reviewed_unique_urls": 1,
+      "directly_opened": 1,
+      "eligible": 0,
+      "verified_parent_thread_count": 0,
+      "window_slices": {},
+      "note": "检查近期列表与烈咬陆鲨原帖；正文可读但相对时间基准不可证。"
+    },
+    "pocketmads": {
+      "state": "attempted",
+      "reviewed_unique_urls": 1,
+      "directly_opened": 1,
+      "eligible": 1,
+      "verified_parent_thread_count": 1,
+      "window_slices": {
+        "unresolved": 1
+      },
+      "note": "一份12月4日玩家牌表，全球时区保守范围全部落窗。"
+    },
+    "youtube": {
+      "state": "attempted",
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "eligible": 0,
+      "verified_parent_thread_count": 0,
+      "window_slices": {},
+      "note": "目录可读，未取得满足本轮时窗的可核作者视频正文；未审核逐条视频。"
+    },
+    "bluesky": {
+      "state": "attempted",
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "eligible": 0,
+      "verified_parent_thread_count": 0,
+      "window_slices": {},
+      "note": "历史原文入口未取得正文；未保存可核新帖。"
+    },
+    "note": {
+      "state": "attempted",
+      "reviewed_unique_urls": 0,
+      "directly_opened": 0,
+      "eligible": 0,
+      "verified_parent_thread_count": 0,
+      "window_slices": {},
+      "note": "公开标签最新列表已读，所见部分付费，列表无可核独立正文及时间；未计。"
+    },
+    "x": {
+      "state": "not_checked",
+      "reviewed_unique_urls": null,
+      "directly_opened": null,
+      "eligible": null,
+      "verified_parent_thread_count": null,
+      "window_slices": null,
+      "note": "本轮未独立核查。"
+    }
+  },
+  "site_audit": {
+    "directory_url": "https://www.pokemontcgpocket.app/en/deck/pokemon",
+    "status": "名称、热门排序均检查两页；名称页2确认末页；两种排序观察到58个入口；未核全量源码注册项与sitemap，不作缺页认定。喷火龙、水君原页实际可读。",
+    "catalog_entries_observed": 58,
+    "pages_opened": 4,
+    "registry_verified": false
+  },
+  "candidates": [],
+  "editorial_actions": [
+    {
+      "species": "Charizard",
+      "zh": "喷火龙",
+      "target": "https://www.pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "section": "补充待核 · 青绿挑衅第二张与喷雾的取舍",
+      "action": "韩语玩家实际将第二张青绿挑衅改成喷雾，日语玩家也建议单青绿并考虑娜姿。现页已解释超级X/Y、普通喷火龙与供能，网页查找未见该两张牌名的明确对照。先核现有20张牌表与玩家完整截图，再补FAQ：何时保留第二张、何时使用喷雾或娜姿；不写未经验证的胜率。",
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "918530",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918530",
+          "parent_thread_id": "918530",
+          "author": "스누피카소",
+          "created_utc": "2026-12-05T12:14:14.000Z",
+          "source_time_display": "2026-12-05T21:14:14+09:00",
+          "verified_at": "2026-12-06T12:10:05+08:00",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "喷火龙玩家很少用第二张青绿挑衅，换成喷雾，并移除实际用处不多的另一喷火龙版本",
+          "exclusion_reason": null,
+          "kind": "post",
+          "window_slice": "0-24h",
+          "species": [
+            "Charizard"
+          ],
+          "verification_method": "第一方目录真实链接点击；帖头昵称、KST原发与正文",
+          "deck_intent": "卡位取舍、构筑求助或实战",
+          "first_seen_at": null,
+          "is_pocket": true,
+          "review_state": "qualified",
+          "previously_seen_in_available_history": true,
+          "previously_qualified_in_available_history": true,
+          "history_status": "previously_recorded"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-105",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/105",
+          "parent_thread_id": "1796206690",
+          "author": "a3Sb9wmd0",
+          "created_utc": "2026-12-03T05:28:37.000Z",
+          "source_time_display": "2026-12-03T14:28:37+09:00",
+          "verified_at": "2026-12-06T12:10:05+08:00",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "青绿挑衅一张即可，认为娜姿可补位",
+          "exclusion_reason": null,
+          "kind": "comment",
+          "window_slice": "48-72h",
+          "species": [],
+          "verification_method": "第一方整串楼号/公开发帖ID/JST原发与正文；保留到秒",
+          "deck_intent": "卡位取舍、构筑求助或实战",
+          "first_seen_at": null,
+          "is_pocket": true,
+          "review_state": "qualified",
+          "previously_seen_in_available_history": true,
+          "previously_qualified_in_available_history": true,
+          "history_status": "previously_recorded"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-306",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/306",
+          "parent_thread_id": "1796206690",
+          "author": "pIqUT0KE0",
+          "created_utc": "2026-12-04T16:40:44.000Z",
+          "source_time_display": "2026-12-05T01:40:44+09:00",
+          "verified_at": "2026-12-06T12:10:05+08:00",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "喷火龙强度来自火恐龙供能及自身能力而非只靠青绿挑衅",
+          "exclusion_reason": null,
+          "kind": "comment",
+          "window_slice": "24-48h",
+          "species": [
+            "Charizard"
+          ],
+          "verification_method": "第一方整串楼号/公开发帖ID/JST原发与正文；保留到秒",
+          "deck_intent": "卡位取舍、构筑求助或实战",
+          "first_seen_at": null,
+          "is_pocket": true,
+          "review_state": "qualified",
+          "previously_seen_in_available_history": true,
+          "previously_qualified_in_available_history": true,
+          "history_status": "previously_recorded"
+        }
+      ]
+    },
+    {
+      "species": "Suicune",
+      "zh": "水君",
+      "target": "https://www.pokemontcgpocket.app/en/deck/pokemon/suicune",
+      "section": "已有覆盖 · Choose protection by its actual condition",
+      "action": "新读到回归玩家询问斗篷与进化奇石取舍；现有段落已比较进化奇石对基础宝可梦减伤20与斗篷增加20HP，并给Melma牌表示例。已有回答，不另建页。可将该段链接用作回复；如需补充，先核该玩家完整牌表。",
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "918788",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=918788",
+          "parent_thread_id": "918788",
+          "author": "나랑드사이다",
+          "created_utc": "2026-12-06T02:33:21.000Z",
+          "source_time_display": "2026-12-06T11:33:21+09:00",
+          "verified_at": "2026-12-06T12:10:05+08:00",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "回归玩家原水君戟脊龙卡在第10层，问斗篷是否换成进化奇石",
+          "exclusion_reason": null,
+          "kind": "post",
+          "window_slice": "0-24h",
+          "species": [
+            "Suicune",
+            "Baxcalibur"
+          ],
+          "verification_method": "第一方目录真实链接点击；帖头昵称、KST原发与正文",
+          "deck_intent": "卡位取舍、构筑求助或实战",
+          "first_seen_at": "2026-12-06T12:10:05+08:00",
+          "is_pocket": true,
+          "review_state": "qualified",
+          "previously_seen_in_available_history": false,
+          "previously_qualified_in_available_history": false,
+          "history_status": "first_in_available_history"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "species": "Garchomp",
+      "zh": "烈咬陆鲨",
+      "reason": "玩家详谈TRA与STS版本、竹兰、睡眠免疫和替代卡位；原帖相对时间缺少可信基准，先取证不计本轮合格。",
+      "source": "https://www.reddit.com/r/PTCGP/comments/1yd1tif/another_season_another_masterball_with_my_pet/"
+    }
+  ],
+  "collection_notes": [
+    "固定采集发行版 c2fdcdb5a7495416b10865fa39815f85b4ff4295 已读取；此环境不提供JS与网页工具的组合回调，采用原生网页调用及结构化人工审核。",
+    "原生网页并未受沙盒DNS失败影响。未能完成计划的180–220个可望合格原文。已记录的来源以逐条明细复算，未将全部目录/整串计数。",
+    "本轮旧链接按原帖实际读取；同日三档仅供历史身份对照和独立滚动清单。"
+  ]
+}

@@ -176,14 +176,15 @@ def verify_topics(report,data):
         if iso(g.get('checked_at'))>generated:raise ValueError('Gap check occurred after topic compilation')
         if not all(isinstance(c.get(k),str) and c[k].strip() for k in ('intent','decision')) or not any(isinstance(c.get(k),str) and c[k].strip() for k in ('player_question','reader_question','question')):raise ValueError('Missing actionable topic '+slug)
         if not isinstance(sources,list) or not sources:raise ValueError('No sources for '+slug)
-        refs=set()
+        refs=set();gate_refs=set()
         for source in sources:
             key=source_key(source)
             if key in refs or key not in by_id:raise ValueError('Missing or duplicated topic citation '+str(key))
             if source.get('canonical_url') and source['canonical_url']!=by_id[key]['canonical_url']:raise ValueError('Topic source URL differs from its record')
             refs.add(key)
-        authors={topic_author(by_id[k]) for k in refs}-{''}
-        roots={(by_id[k]['platform'],str(by_id[k]['parent_thread_id'])) for k in refs}
+            if source.get('counts_for_topic_gate') is not False:gate_refs.add(key)
+        authors={topic_author(by_id[k]) for k in gate_refs}-{''}
+        roots={(by_id[k]['platform'],str(by_id[k]['parent_thread_id'])) for k in gate_refs}
         if len(authors)<2 or len(roots)<2:raise ValueError('Requires two distinguishable authors and two independent roots: '+slug)
         slugs.add(slug)
     return {'candidates':len(slugs),'minimum':data['minimum'],'shortfall':max(0,data['minimum']-len(slugs)),'evidence':len(by_id),'generated_at':data.get('generated_at')}
@@ -196,7 +197,7 @@ def verify_report_sidecar(report,topics):
     # Verify the report's own references against those exact evidence rows too.
     verify_topics(report,{**topics,'candidates':candidates})
     def citations(items):
-        return {c['slug']:{source_key(ref) for ref in c['sources']} for c in items}
+        return {c['slug']:{(source_key(ref),ref.get('counts_for_topic_gate') is not False) for ref in c['sources']} for c in items}
     if citations(candidates)!=citations(topics['candidates']):
         raise ValueError('Report and sidecar candidate slugs or citations differ')
     return stats

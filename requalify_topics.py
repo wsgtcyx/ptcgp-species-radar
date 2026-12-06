@@ -123,6 +123,11 @@ def source_reason(row, start, end, reviewed):
         return "not_verified_as_an_independent_original"
     if not in_period(row.get("verified_at"), end, reviewed):
         return "no_current_original_read_before_review"
+    if row.get("inspected_at") and not in_period(row["inspected_at"], end, reviewed):
+        return "no_current_source_inspection_before_review"
+    for item in row.get("image_receipts", []):
+        if not isinstance(item, dict) or not in_period(item.get("observed_at"), end, reviewed):
+            return "source_image_not_verified_before_review"
     if not all(row.get(k) for k in ("parent_thread_id", "author", "evidence", "verification_method")) or not canonical(row.get("canonical_url")):
         return "incomplete_original_receipt"
     return None
@@ -146,18 +151,27 @@ def site_check(site, slug, expected, run_id, end, as_of):
     if not in_period(site.get("checked_at"), end, as_of):
         return fail("site_snapshot_not_current")
     leaf_time = entry.get("checked_at")
-    if code == 404 and target(entry.get("final_url"), slug) and in_period(leaf_time, end, as_of):
-        return {**entry, "basis": "current_direct_404", "registry_url": site.get("registry_url")}, None
+    if (code in (404, 410) and target(entry.get("final_url"), slug) and in_period(leaf_time, end, as_of)
+            and entry.get("registry_missing") is True):
+        return {**entry, "status": "missing", "basis": "current_direct_" + str(code),
+                "registry_url": site.get("registry_url"), "registry_count": site.get("registry_count")}, None
     if not (code in (None, 403, 404, 429) and site.get("both_orders_and_registry_equal") is True
             and entry.get("directory_missing") is True and entry.get("registry_missing") is True
             and isinstance(public, list) and isinstance(registry, list) and public
             and len(registry) == site.get("registry_count") and set(public) == set(registry) and http_url(site.get("registry_url"))):
         return fail("missing_current_verifiable_site_gap")
+    # Old site schemas carry one timestamp covering both the directory and registry
+    # snapshot. An explicit registry timestamp, when present, takes precedence.
+    registry_time = site.get("registry_checked_at", site.get("checked_at"))
+    if not in_period(registry_time, end, as_of):
+        return fail("registry_not_verified_this_run")
     pages = site.get("directory_pages") or {}
-    groups = defaultdict(lambda: {"slugs": set(), "pages": set()})
+    groups = defaultdict(lambda: {"slugs": set(), "pages": set(), "urls": []})
     for path, page in pages.items():
         u = urlsplit(path)
         params = dict(parse_qsl(u.query))
+        if u.hostname and u.hostname not in HOSTS:
+            return fail("directory_pages_from_other_site")
         if u.path != "/en/deck/pokemon" or not isinstance(page, dict):
             continue
         order = params.get("sort", "popular")
@@ -169,16 +183,50 @@ def site_check(site, slug, expected, run_id, end, as_of):
         if not isinstance(page.get("slugs"), list):
             return fail("missing_directory_page_contents")
         groups[order]["pages"].add(int(n))
+        groups[order]["urls"].append("https://www.pokemontcgpocket.app" + u.path + ("?" + u.query if u.query else ""))
         groups[order]["slugs"].update(page["slugs"])
     for order in ("popular", "name"):
         snapshot = groups[order]
         nums = snapshot["pages"]
         if not nums or nums != set(range(1, max(nums) + 1)) or snapshot["slugs"] != set(registry):
             return fail("directory_registry_crosscheck_incomplete")
-    return {**entry, "basis": "current_complete_directory_and_registry", "registry_url": site["registry_url"],
+    checks = [{"sort": order, "total_pages": len(g["pages"]), "pages": g["urls"], "missing": True}
+              for order, g in groups.items()]
+    return {**entry, "basis": "current_complete_directory_and_registry", "status": "missing",
+            "registry_url": site["registry_url"], "directory_checks": checks,
             "registry_count": len(registry), "checked_at": site["checked_at"],
             "http_status": code if in_period(leaf_time, end, as_of) else None}, None
 
+
+def compact_source(row):
+    # Keep navigation, authorship, precise times and durable digest receipts. Strip
+    # transient image locations, embed HTML and duplicated proof descriptions.
+    wanted = ("platform","source_id","kind","author","author_id","author_did","author_identity_scope",
+              "channel_id","stable_author_id","parent_thread_id","canonical_url","created_utc",
+              "published_at_bounds_utc","native_timestamp","time_evidence","verified_at","inspected_at",
+              "verification_method","verification_url","verification_parent_url","verified_ref","source_lines",
+              "source_http_status","source_response_sha256","current_text_sha256","original_body_sha256",
+              "record_cid","source_scope","window_slice","evidence","directly_opened","eligible")
+    compact = {k:row[k] for k in wanted if k in row}
+    additional = row.get("additional_verification")
+    if additional:
+        compact["additional_verification"] = {k:additional[k] for k in ("url","ref","checked_at") if k in additional}
+    proof = []
+    for name, items in (("image",row.get("image_receipts",[])),("original",row.get("source_receipts",[])),
+                        ("feed",[row["feed_receipt"]] if row.get("feed_receipt") else [])):
+        for n,item in enumerate(items,1):
+            hashed = item.get("sha256") or item.get("response_sha256")
+            if hashed:
+                proof.append({"kind":item.get("name") or f"{name}_{n}", "sha256":hashed,
+                              "observed_at":item.get("observed_at")})
+    if proof:
+        compact["proof_digests"] = proof
+    return compact
+
+def reference(row):
+    fields = ("platform","source_id","canonical_url","author","created_utc","published_at_bounds_utc",
+              "parent_thread_id","role","evidence","counts_for_topic_gate")
+    return {k:row[k] for k in fields if k in row}
 
 def requalify(prior, site, evidence, reviews, run_id, window, as_of):
     start, end, seen = map(instant, (window.get("start"), window.get("end"), as_of))
@@ -235,7 +283,9 @@ def requalify(prior, site, evidence, reviews, run_id, window, as_of):
         gap, reason = site_check(site, slug, old.get("target_url"), run_id, end, seen)
         if reason:
             notes.append(reason)
-        if gap and reviewed and instant(gap["checked_at"]) > reviewed:
+        if gap and reviewed and (instant(gap["checked_at"]) > reviewed or
+                                 (gap["basis"] == "current_complete_directory_and_registry"
+                                  and instant(site.get("registry_checked_at", site["checked_at"])) > reviewed)):
             notes.append("review_predates_site_evidence")
         accepted, urls, linked = {}, {}, set()
         if current_review:
@@ -299,17 +349,17 @@ def requalify(prior, site, evidence, reviews, run_id, window, as_of):
             row["window_slice"] = label
             ident = key(row)
             if ident not in output_rows:
-                output_rows[ident] = {k:v for k,v in row.items() if k not in {"role","counts_for_topic_gate"}}
+                output_rows[ident] = compact_source(row)
         card = {k:old[k] for k in ("slug","zh","species","ja","form") if k in old}
         card.update({k:v for k,v in copy.items() if k in (*fields,"title","form","limits","site_references","existing_related_pages","search_expressions_inferred")})
-        card.update(priority=len(drafts)+1, title=card.get("title") or card["player_question"],target_url=gap["target_url"],
+        card.update(priority=len(drafts)+1, intent=card["player_question"], title=card.get("title") or card["player_question"],target_url=gap["target_url"],
                     gap_check=gap,strict_eligible_count=len(primary),evidence_original_count=len(accepted),distinct_parents=len(roots),verified_author_accounts=len(actors),
                     author_count_scope="Platform-scoped distinguishable IDs or public names; generic anonymous labels excluded.",
-                    sources=list(accepted.values()),window_slices={k:bins[k] for k in BINS},removed_sources=dropped,
+                    sources=[reference(r) for r in accepted.values()],window_slices={k:bins[k] for k in BINS},removed_sources=dropped,
                     editorial_review={k:rev[k] for k in ("reviewer","reviewed_at","reason")})
         drafts.append(card)
     return {"schema_version":1,"artifact_type":"previous_topics_requalification_draft","draft_only":True,"discovers_new_topics":False,
-            "run_id":run_id,"window":window,"as_of":as_of,"previous_topics_run_id":prior.get("run_id"),
+            "run_id":run_id,"window":window,"as_of":as_of,"generated_at":as_of,"previous_topics_run_id":prior.get("run_id"),
             "candidates":drafts,"evidence_records":list(output_rows.values()),"withheld_topics":rejected,
             "unmatched_review_slugs":sorted(str(k) for k in approved.keys()-groups.keys()),"minimum":MINIMUM,
             "candidate_count":len(drafts),"candidate_goal_met":len(drafts)>=MINIMUM,"candidate_shortfall":max(0,MINIMUM-len(drafts))}

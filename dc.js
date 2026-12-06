@@ -65,7 +65,8 @@ async function collectDC(web, config = {}) {
   const isPost = u => /^https:\/\/gall\.dcinside\.com\/mgallery\/board\/view\//.test(u) && qp(u,'id')==='pokemontcgpocket' && /^\d+$/.test(qp(u,'no')||'');
   const strip = s => s.replace(/【\d+†([^】†]+)(?:†[^】]+)?】/g,'$1').trim();
   const skip = /컬렉|트레|✨행운|짤방/;
-  const interest = /덱|랭크|대체|채용|마볼|마스터볼|승률|등반|연승|연패|몇장|몇 장|카드.?자리|상성|기띠|기적|엔자몽|와자몽|메가루카|기라티나|가디안|팬텀|수이쿤|드닐|엔테이|메앱|메겟|메리자|기띠|후공|선공|원툴|상대법|운영/;
+  const additional=(config.extraTitleWords || []).filter(x=>typeof x==='string' && x.length>0);
+  const interest = /몇층|층도착|카운터|대책|투입|교체|파트너|선봉|덱수정|카드.?추천|기용|리자드|드래곤|메가|춤추|파비|개닌|삼삼|에써르|비퀸|메무킹|망나뇽|암멍이|가디안|카바|로토무|버터나무|플패|휘석|얼굴맞|덱|랭크|대체|채용|마볼|마스터볼|승률|등반|연승|연패|몇장|몇 장|카드.?자리|상성|기띠|기적|엔자몽|와자몽|메가루카|기라티나|가디안|팬텀|수이쿤|드닐|엔테이|메앱|메겟|메리자|기띠|후공|선공|원툴|상대법|운영/;
   function parseList(s,page) {
     const posts=[],nav={},calendar=[];
     for(const l of lines(s.body)) {
@@ -81,7 +82,7 @@ async function collectDC(web, config = {}) {
       }
       if(row && !skip.test(row[2])) {
         const [_,id,category,link,title]=row;
-        if(priority.has(id) || interest.test(category+' '+title) || /질문/.test(category))
+        if(priority.has(id) || (!/트레이드|크라운|이펙작|엠블|카드실드|카드 실드|나눠주기|교환/.test(title) && (interest.test(category+' '+title) || /질문/.test(category) || additional.some(word=>title.includes(word)))))
           posts.push({id,category:category.trim(),title:title.trim(),link:+link,ref:s.ref});
       }
       if(/【\d+†(?:다음|끝|처음|이전)】/.test(l.s) && /【\d+†\d+】/.test(l.s))

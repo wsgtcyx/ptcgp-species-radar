@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-07-015627-cloud-intake",
+  "window": {
+    "start": "2026-12-04T01:56:27+08:00",
+    "end": "2026-12-07T01:56:27+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-06T18:01:00.226Z",
+  "scope": "定时增量取证",
+  "reporting": {
+    "strict_eligible_count": 9,
+    "eligible_sources": 9,
+    "actually_opened_unique_originals": 16,
+    "actually_opened_count_basis": "保守可逐URL复算下界：16个韩国独立原帖正文；日本最新50楼已读部分但未逐楼纳入计数，Reddit正文未确认亦不计",
+    "verified_parent_thread_count": 9,
+    "quality_gate": "incomplete",
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "reviewed_unique_urls": 20,
+    "per_platform_eligible": {
+      "dcinside": 9
+    },
+    "new_id_count": 9,
+    "newly_discovered_eligible_count": 9,
+    "latest_24h_confirmed": 9,
+    "slices": {
+      "0-24h": 9,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "verified_unique_authors": 5,
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 141,
+    "prior_links_reverified_count": 0,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_count": 0,
+    "history_path": "radar-feed/runs/2026-12-07-015627-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-07-015627-cloud-intake/evidence.json"
+  },
+  "provenance": {
+    "scheduler_dispatched": true,
+    "source": "第一方公开网页原文及GitHub历史、物种注册表",
+    "prior_head": "a987624470f94463563020d8ee99c94f7a305470",
+    "prior_runs_checked": [
+      "2026-12-06-100308-cloud-recovery",
+      "2026-12-06-113447-cloud-acceptance",
+      "2026-12-06-113637-cloud",
+      "2026-12-06-114908-cloud-web-intake",
+      "2026-12-06-120414-cloud",
+      "2026-12-06-124354-cloud",
+      "2026-12-06-180432-cloud-intake"
+    ],
+    "prior_runs_unread": [],
+    "no_workflows": true
+  },
+  "candidates": [],
+  "report_date": "2026-12-07",
+  "summary": "本轮定时增量取证新增9条，供同一10点日报复用；不发布正式选题。",
+  "editorial_actions": [],
+  "watchlist": [
+    {
+      "slug": "celebi",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919346"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "rotom",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919343"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "slowbro",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919308"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "blacephalon",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919093"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "charmeleon",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919093"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "jynx",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919060"
+      ],
+      "status": "观察项，不计新增选题"
+    },
+    {
+      "slug": "chingling",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "bombirdier",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "eiscue",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "nihilego",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "jigglypuff",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "indeedee",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "观察项，不计新增选题"
+    }
+  ],
+  "topic_evidence_records": [
+    {
+      "platform": "dcinside",
+      "source_id": "919346",
+      "parent_thread_id": "919346",
+      "author": "Mysitc",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346",
+      "created_utc": "2026-12-06T14:25:59.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "快龙构筑玩家询问：迷你龙借神奇糖果直接进化快龙时，如果牌组包含哈克龙，时拉比的招式回溯是否允许使用哈克龙招式；这是待验证的构筑机制问题而非已证实结论。",
+      "species": [
+        "Celebi",
+        "Dragonite",
+        "Dratini",
+        "Dragonair"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346&page=3",
+      "verification_ref": "turn691687view2",
+      "verification_lines": "379–396",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "celebi"
+        ],
+        "player_question": "快龙构筑玩家询问：迷你龙借神奇糖果直接进化快龙时，如果牌组包含哈克龙，时拉比的招式回溯是否允许使用哈克龙招式；这是待验证的构筑机制问题而非已证实结论。",
+        "comparison_deck": [
+          "dragonite（已核注册表物种，具体牌组页面本轮未确认）",
+          "dragonair（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919343",
+      "parent_thread_id": "919343",
+      "author": "트루테일",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343",
+      "created_utc": "2026-12-06T14:21:19.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "洛托姆ex玩家报告对手炎帝开场后用驱逐拉出后排小火龙，以黏性攻击限制撤退；讨论火箭队偷取道具常取到精灵球的实战收益。",
+      "species": [
+        "Rotom",
+        "Entei",
+        "Charmander"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343&page=3",
+      "verification_ref": "turn691687view3",
+      "verification_lines": "379–402",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "rotom"
+        ],
+        "player_question": "洛托姆ex玩家报告对手炎帝开场后用驱逐拉出后排小火龙，以黏性攻击限制撤退；讨论火箭队偷取道具常取到精灵球的实战收益。",
+        "comparison_deck": [
+          "entei（已核注册表物种，具体牌组页面本轮未确认）",
+          "charizard（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919308",
+      "parent_thread_id": "919308",
+      "author": "땅을기는지능",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308",
+      "created_utc": "2026-12-06T13:50:04.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "超级呆壳兽玩家描述快速进化、对手手牌较少而模仿少女补至5–6张、取得重型头盔等道具的条件，但与胡帕的战术对抗最终仍败。单局自述，不是胜率。",
+      "species": [
+        "Slowbro",
+        "Hoopa"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308&page=3",
+      "verification_ref": "turn691687view5",
+      "verification_lines": "379–408",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "slowbro"
+        ],
+        "player_question": "超级呆壳兽玩家描述快速进化、对手手牌较少而模仿少女补至5–6张、取得重型头盔等道具的条件，但与胡帕的战术对抗最终仍败。单局自述，不是胜率。",
+        "comparison_deck": [
+          "hoopa（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919093",
+      "parent_thread_id": "919093",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093",
+      "created_utc": "2026-12-06T10:24:32.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家讨论砰头小丑究极异兽构筑，不用露莎米奈、使用火恐龙而不带喷火龙，追求快速完成排位目标；认为保分环境及超级路卡利欧减少有利，但展开受阻时表现差。",
+      "species": [
+        "Blacephalon",
+        "Charmeleon",
+        "Lucario",
+        "Charizard"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093&page=8",
+      "verification_ref": "turn251693view0",
+      "verification_lines": "379–400",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "blacephalon",
+          "charmeleon"
+        ],
+        "player_question": "玩家讨论砰头小丑究极异兽构筑，不用露莎米奈、使用火恐龙而不带喷火龙，追求快速完成排位目标；认为保分环境及超级路卡利欧减少有利，但展开受阻时表现差。",
+        "comparison_deck": [
+          "charizard（已核注册表物种，具体牌组页面本轮未确认）",
+          "lucario（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919060",
+      "parent_thread_id": "919060",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060",
+      "created_utc": "2026-12-06T09:53:59.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家回顾超梦/沙奈朵旧构筑的150伤害循环、幻之石板、梦幻基因骇入应对喷火龙及新版拉鲁拉丝/奇鲁莉安，提及曾考虑迷唇姐；属于历史构筑回顾，不代表当前排位表现。",
+      "species": [
+        "Mewtwo",
+        "Gardevoir",
+        "Mew",
+        "Charizard",
+        "Ralts",
+        "Kirlia",
+        "Jynx"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060&page=8",
+      "verification_ref": "turn251693view1",
+      "verification_lines": "379–398",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "jynx"
+        ],
+        "player_question": "玩家回顾超梦/沙奈朵旧构筑的150伤害循环、幻之石板、梦幻基因骇入应对喷火龙及新版拉鲁拉丝/奇鲁莉安，提及曾考虑迷唇姐；属于历史构筑回顾，不代表当前排位表现。",
+        "comparison_deck": [
+          "mewtwo（已核注册表物种，具体牌组页面本轮未确认）",
+          "gardevoir（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    }
+  ],
+  "priority_species": [
+    {
+      "slug": "celebi",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919346"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "rotom",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919343"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "slowbro",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919308"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "blacephalon",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919093"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "charmeleon",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919093"
+      ],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "jynx",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [
+        "919060"
+      ],
+      "status": "观察项，不计新增选题"
+    },
+    {
+      "slug": "chingling",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "bombirdier",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "eiscue",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "nihilego",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "jigglypuff",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "待补独立作者与根及实际缺页"
+    },
+    {
+      "slug": "indeedee",
+      "registry_absent": true,
+      "site_gap_status": "已核代码注册表；公开站内目录未能读取，不能确认实际缺页",
+      "new_source_ids": [],
+      "status": "观察项，不计新增选题"
+    }
+  ],
+  "source_coverage": {
+    "reviewed_urls": [
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919441",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919428",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919354",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919350",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919336",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919307",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919380",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919166",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919264",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919178",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060",
+      "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919056",
+      "https://www.reddit.com/r/PTCGP/comments/1yd1tif/",
+      "https://www.reddit.com/r/PTCGP/comments/1yd043a/",
+      "https://www.reddit.com/r/PTCGP/comments/1yd17ya/",
+      "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50"
+    ],
+    "limitations": [
+      "增量仅核实9条，低于20–35目标，不是150条日报。",
+      "本轮仅韩国专板新增合格；日本5ch最新楼层实质构筑不足，较早指定楼层未读到；Reddit原帖正文未确认；其他平台无本轮合格新记录。",
+      "公开匿名通用署名不作可区别的作者；未读图片不推测牌表。",
+      "独立topics.json未找到；读取上一期正式current.json及上一批取证report，实际公开物种目录未能访问，代码注册表缺项不等于线上缺页。",
+      "同根的砰头小丑与火恐龙不作为两个已确认新增选题；迷唇姐属旧构筑观察。"
+    ]
+  },
+  "site_audit": {
+    "registry_count": 59,
+    "registry_url": "https://api.github.com/repos/wsgtcyx/tcgp/contents/data/pokemon-decks",
+    "directory_url": "https://pokemontcgpocket.app/en/deck/pokemon",
+    "status": "注册表已读取，公开目录未确认",
+    "previous_official_run": "2026-12-06-124354-cloud",
+    "previous_report_run": "2026-12-06-180432-cloud-intake"
+  },
+  "history_comparison": {
+    "previous_run_id": "2026-12-06-180432-cloud-intake",
+    "overlap_start": "2026-12-06T16:04:32+08:00",
+    "historical_id_count": 982,
+    "new_records": 9,
+    "duplicate_records_excluded": 0
+  },
+  "limitations": [
+    "增量仅核实9条，低于20–35目标，不是150条日报。",
+    "本轮仅韩国专板新增合格；日本5ch最新楼层实质构筑不足，较早指定楼层未读到；Reddit原帖正文未确认；其他平台无本轮合格新记录。",
+    "公开匿名通用署名不作可区别的作者；未读图片不推测牌表。",
+    "独立topics.json未找到；读取上一期正式current.json及上一批取证report，实际公开物种目录未能访问，代码注册表缺项不等于线上缺页。",
+    "同根的砰头小丑与火恐龙不作为两个已确认新增选题；迷唇姐属旧构筑观察。"
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-07-015627-cloud-intake",
+  "window": {
+    "start": "2026-12-04T01:56:27+08:00",
+    "end": "2026-12-07T01:56:27+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-06T18:01:00.226Z",
+  "scope": "定时增量取证",
+  "reporting": {
+    "strict_eligible_count": 9,
+    "eligible_sources": 9,
+    "actually_opened_unique_originals": 16,
+    "actually_opened_count_basis": "保守可逐URL复算下界：16个韩国独立原帖正文；日本最新50楼已读部分但未逐楼纳入计数，Reddit正文未确认亦不计",
+    "verified_parent_thread_count": 9,
+    "quality_gate": "incomplete",
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "reviewed_unique_urls": 20,
+    "per_platform_eligible": {
+      "dcinside": 9
+    },
+    "new_id_count": 9,
+    "newly_discovered_eligible_count": 9,
+    "latest_24h_confirmed": 9,
+    "slices": {
+      "0-24h": 9,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "verified_unique_authors": 5,
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 141,
+    "prior_links_reverified_count": 0,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_count": 0,
+    "history_path": "radar-feed/runs/2026-12-07-015627-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-07-015627-cloud-intake/evidence.json"
+  },
+  "provenance": {
+    "scheduler_dispatched": true,
+    "source": "第一方公开网页原文及GitHub历史、物种注册表",
+    "prior_head": "a987624470f94463563020d8ee99c94f7a305470",
+    "prior_runs_checked": [
+      "2026-12-06-100308-cloud-recovery",
+      "2026-12-06-113447-cloud-acceptance",
+      "2026-12-06-113637-cloud",
+      "2026-12-06-114908-cloud-web-intake",
+      "2026-12-06-120414-cloud",
+      "2026-12-06-124354-cloud",
+      "2026-12-06-180432-cloud-intake"
+    ],
+    "prior_runs_unread": [],
+    "no_workflows": true
+  },
+  "candidates": [],
+  "records": [
+    {
+      "platform": "dcinside",
+      "source_id": "919441",
+      "parent_thread_id": "919441",
+      "author": "ini",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919441",
+      "created_utc": "2026-12-06T17:17:18.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家以进入前1000为目标，比较4张与5张过牌，认为5张更稳；原用2博士研究、2模仿少女、1瑟蕾娜，改用一张登山男替换博士，并讨论娜姿位置的灵活替换。",
+      "species": [],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919441&page=1",
+      "verification_ref": "turn232631view3",
+      "verification_lines": "379–403",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919428",
+      "parent_thread_id": "919428",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919428",
+      "created_utc": "2026-12-06T16:45:55.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家即将能兑换第二张稀有瑟蕾娜，具体询问构筑是否有必要携带两张。",
+      "species": [],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919428&page=1",
+      "verification_ref": "turn232631view4",
+      "verification_lines": "379–394",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919350",
+      "parent_thread_id": "919350",
+      "author": "뎀겜",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919350",
+      "created_utc": "2026-12-06T14:35:23.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "询问七夕青鸟/甲贺忍蛙构筑中超级七夕青鸟带一张还是更多。",
+      "species": [
+        "Altaria",
+        "Greninja"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919350&page=3",
+      "verification_ref": "turn691687view1",
+      "verification_lines": "379–392",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919346",
+      "parent_thread_id": "919346",
+      "author": "Mysitc",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346",
+      "created_utc": "2026-12-06T14:25:59.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "快龙构筑玩家询问：迷你龙借神奇糖果直接进化快龙时，如果牌组包含哈克龙，时拉比的招式回溯是否允许使用哈克龙招式；这是待验证的构筑机制问题而非已证实结论。",
+      "species": [
+        "Celebi",
+        "Dragonite",
+        "Dratini",
+        "Dragonair"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346&page=3",
+      "verification_ref": "turn691687view2",
+      "verification_lines": "379–396",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "celebi"
+        ],
+        "player_question": "快龙构筑玩家询问：迷你龙借神奇糖果直接进化快龙时，如果牌组包含哈克龙，时拉比的招式回溯是否允许使用哈克龙招式；这是待验证的构筑机制问题而非已证实结论。",
+        "comparison_deck": [
+          "dragonite（已核注册表物种，具体牌组页面本轮未确认）",
+          "dragonair（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919343",
+      "parent_thread_id": "919343",
+      "author": "트루테일",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343",
+      "created_utc": "2026-12-06T14:21:19.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "洛托姆ex玩家报告对手炎帝开场后用驱逐拉出后排小火龙，以黏性攻击限制撤退；讨论火箭队偷取道具常取到精灵球的实战收益。",
+      "species": [
+        "Rotom",
+        "Entei",
+        "Charmander"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343&page=3",
+      "verification_ref": "turn691687view3",
+      "verification_lines": "379–402",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "rotom"
+        ],
+        "player_question": "洛托姆ex玩家报告对手炎帝开场后用驱逐拉出后排小火龙，以黏性攻击限制撤退；讨论火箭队偷取道具常取到精灵球的实战收益。",
+        "comparison_deck": [
+          "entei（已核注册表物种，具体牌组页面本轮未确认）",
+          "charizard（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919308",
+      "parent_thread_id": "919308",
+      "author": "땅을기는지능",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308",
+      "created_utc": "2026-12-06T13:50:04.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "超级呆壳兽玩家描述快速进化、对手手牌较少而模仿少女补至5–6张、取得重型头盔等道具的条件，但与胡帕的战术对抗最终仍败。单局自述，不是胜率。",
+      "species": [
+        "Slowbro",
+        "Hoopa"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308&page=3",
+      "verification_ref": "turn691687view5",
+      "verification_lines": "379–408",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "slowbro"
+        ],
+        "player_question": "超级呆壳兽玩家描述快速进化、对手手牌较少而模仿少女补至5–6张、取得重型头盔等道具的条件，但与胡帕的战术对抗最终仍败。单局自述，不是胜率。",
+        "comparison_deck": [
+          "hoopa（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919166",
+      "parent_thread_id": "919166",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919166",
+      "created_utc": "2026-12-06T11:46:42.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家称超级路卡利欧在排位13层面对喷火龙和睡眠七夕青鸟连续失利，换三首恶龙后升至14层。仅是个人上分经历。",
+      "species": [
+        "Lucario",
+        "Charizard",
+        "Altaria",
+        "Hydreigon"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919166&page=6",
+      "verification_ref": "turn834407view0",
+      "verification_lines": "379–399",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919093",
+      "parent_thread_id": "919093",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093",
+      "created_utc": "2026-12-06T10:24:32.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家讨论砰头小丑究极异兽构筑，不用露莎米奈、使用火恐龙而不带喷火龙，追求快速完成排位目标；认为保分环境及超级路卡利欧减少有利，但展开受阻时表现差。",
+      "species": [
+        "Blacephalon",
+        "Charmeleon",
+        "Lucario",
+        "Charizard"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093&page=8",
+      "verification_ref": "turn251693view0",
+      "verification_lines": "379–400",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "blacephalon",
+          "charmeleon"
+        ],
+        "player_question": "玩家讨论砰头小丑究极异兽构筑，不用露莎米奈、使用火恐龙而不带喷火龙，追求快速完成排位目标；认为保分环境及超级路卡利欧减少有利，但展开受阻时表现差。",
+        "comparison_deck": [
+          "charizard（已核注册表物种，具体牌组页面本轮未确认）",
+          "lucario（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919060",
+      "parent_thread_id": "919060",
+      "author": "ㅇㅇ",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060",
+      "created_utc": "2026-12-06T09:53:59.000Z",
+      "verified_at": "2026-12-06T18:01:00.226Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "玩家回顾超梦/沙奈朵旧构筑的150伤害循环、幻之石板、梦幻基因骇入应对喷火龙及新版拉鲁拉丝/奇鲁莉安，提及曾考虑迷唇姐；属于历史构筑回顾，不代表当前排位表现。",
+      "species": [
+        "Mewtwo",
+        "Gardevoir",
+        "Mew",
+        "Charizard",
+        "Ralts",
+        "Kirlia",
+        "Jynx"
+      ],
+      "kind": "post",
+      "verification_method": "本轮直接打开专板原生标题链接，逐行读取原帖正文、作者公开署名和KST首发时间；未读取的图片不作证据",
+      "verification_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060&page=8",
+      "verification_ref": "turn251693view1",
+      "verification_lines": "379–398",
+      "first_seen_at": "2026-12-06T18:01:00.226Z",
+      "window_slice": "0-24h",
+      "topic_evidence": {
+        "priority_species": [
+          "jynx"
+        ],
+        "player_question": "玩家回顾超梦/沙奈朵旧构筑的150伤害循环、幻之石板、梦幻基因骇入应对喷火龙及新版拉鲁拉丝/奇鲁莉安，提及曾考虑迷唇姐；属于历史构筑回顾，不代表当前排位表现。",
+        "comparison_deck": [
+          "mewtwo（已核注册表物种，具体牌组页面本轮未确认）",
+          "gardevoir（已核注册表物种，具体牌组页面本轮未确认）"
+        ],
+        "status": "待核第二位可区别的公开作者、第二个独立根及实际缺页；不计正式选题"
+      }
+    }
+  ],
+  "reviewed_rows": [
+    {
+      "platform": "dcinside",
+      "source_id": "919441",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919441",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919428",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919428",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919354",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919354",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "仅提长毛狗/爱管侍遭遇，缺具体构筑"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919350",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919350",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919346",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919346",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919343",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919343",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919336",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919336",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "正文无实质信息"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919308",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919308",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919307",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919307",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "单张卡位语境不足"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919380",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919380",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "正文泛泛，未形成具体对局证据"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919166",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919166",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919264",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919264",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "睡眠对策泛问，附件未读"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919178",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919178",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "一般弱点/场地机制问题，无明确构筑"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919093",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919093",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919060",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919060",
+      "directly_opened": true,
+      "eligible": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "919056",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=919056",
+      "directly_opened": true,
+      "eligible": false,
+      "reason": "仅称抽顺时能打，截图未核实"
+    }
+  ]
+}

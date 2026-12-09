@@ -1,0 +1,1636 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-10-015507-cloud-intake",
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-09T17:59:45.578Z",
+  "window": {
+    "start": "2026-12-07T01:55:07+08:00",
+    "end": "2026-12-10T01:55:07+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "history_commit": "cd7542b7c730160fd9108b900276692266e00fce",
+    "source_collection": "第一方目录原生点击与正文逐行读取",
+    "window_frozen_at": "2026-12-10T01:55:07+08:00",
+    "priority_since": "2026-12-09T16:03:21+08:00",
+    "verified_at_basis": "本批正文读取完成后的实际登记时间"
+  },
+  "reporting": {
+    "strict_eligible_count": 13,
+    "eligible_sources": 13,
+    "actually_opened_unique_originals": 32,
+    "actually_opened_count_basis": "逐行登记20个DC根及12个5ch楼层下界",
+    "reviewed_unique_urls": 32,
+    "verified_parent_thread_count": 11,
+    "verified_unique_authors": 11,
+    "per_platform_eligible": {
+      "dcinside": 10,
+      "5ch": 3,
+      "reddit": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "note": 0,
+      "pocketmads": 0
+    },
+    "latest_24h_confirmed": 13,
+    "quality_gate": "incomplete",
+    "coverage_met": false,
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "source_diversity_insufficient": false,
+    "shortfall": 137,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_count": 0,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 5,
+    "history_path": "radar-feed/runs/2026-12-10-015507-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-10-015507-cloud-intake/evidence.json",
+    "slices": {
+      "0-24h": 13,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "new_id_count": 13,
+    "newly_discovered_eligible_count": 13,
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "固定HEAD全部16批历史证据ID及规范URL去重已完成，13个ID均未见；跨平台同源未全面检查"
+  },
+  "candidates": [],
+  "records": [
+    {
+      "platform": "dcinside",
+      "source_id": "921330",
+      "parent_thread_id": "921330",
+      "kind": "root",
+      "author": "ㅇㅇ (creature15**)",
+      "created_utc": "2026-12-09T15:30:04.000Z",
+      "time_evidence": "2026-12-10T00:30:04+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "对手月亮伊布勾魂眼快速进化，复制后自己卡手，三连败弃用，未核牌表",
+      "species": [
+        "Umbreon",
+        "Sableye"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921330",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921330&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921320",
+      "parent_thread_id": "921320",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T15:13:05.000Z",
+      "time_evidence": "2026-12-10T00:13:05+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "为克制火系询问水君戟脊龙与超级巨牙鲨两种水系牌组怎么选",
+      "species": [
+        "Suicune",
+        "Baxcalibur",
+        "Sharpedo"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921320",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921320&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921313",
+      "parent_thread_id": "921313",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T15:02:22.000Z",
+      "time_evidence": "2026-12-10T00:02:22+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "厄诡椪牌组实战多次战胜睡眠轴，随后遇到火系；不推断匹配算法",
+      "species": [
+        "Ogerpon"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921295",
+      "parent_thread_id": "921295",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T14:18:38.000Z",
+      "time_evidence": "2026-12-09T23:18:38+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "蜂女王搭壶壶对古剑豹实战，剩10HP获胜；作者强调壶壶120与特性分开计算，抱怨壶壶连续反面",
+      "species": [
+        "Shuckle",
+        "Vespiquen",
+        "Chien-Pao"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921270",
+      "parent_thread_id": "921270",
+      "kind": "root",
+      "author": "ㅇㅇ (pasta98**)",
+      "created_utc": "2026-12-09T13:47:51.000Z",
+      "time_evidence": "2026-12-09T22:47:51+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "炎帝喷火龙对单爱管侍困难，高能量需求受针对，续航及进化奇石防止一击倒下",
+      "species": [
+        "Indeedee",
+        "Entei",
+        "Charizard"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921270",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921270&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921266",
+      "parent_thread_id": "921266",
+      "kind": "root",
+      "author": "Jackie",
+      "created_utc": "2026-12-09T13:44:15.000Z",
+      "time_evidence": "2026-12-09T22:44:15+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "别人推荐爱管侍，作者改试振翼发认为可用；主轴简称待确认，未核附件",
+      "species": [
+        "Indeedee",
+        "Flutter Mane"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921170",
+      "parent_thread_id": "921170",
+      "kind": "root",
+      "author": "아머까오",
+      "created_utc": "2026-12-09T12:08:04.000Z",
+      "time_evidence": "2026-12-09T21:08:04+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "对手后手第二回合完成超级火焰鸡与甲贺忍蛙进化，单局不外推",
+      "species": [
+        "Blaziken",
+        "Greninja"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921170",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921170&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921161",
+      "parent_thread_id": "921161",
+      "kind": "root",
+      "author": "ㅇㅇ (vietnam40**)",
+      "created_utc": "2026-12-09T11:52:34.000Z",
+      "time_evidence": "2026-12-09T20:52:34+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "败局复盘：神奇糖果先于模仿少女，为省撤退费被娜姿换上铃铛响，延迟进化遭伙星干扰",
+      "species": [
+        "Chingling"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921185",
+      "parent_thread_id": "921185",
+      "kind": "root",
+      "author": "쿠로마",
+      "created_utc": "2026-12-09T12:22:25.000Z",
+      "time_evidence": "2026-12-09T21:22:25+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "高级球3到大师17胜10负（含睡眠青绵鸟两败）；转标准炎帝喷火龙，认为两张选择比一张模仿少女更稳",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Swablu"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921199",
+      "parent_thread_id": "921199",
+      "kind": "root",
+      "author": "백스택초가스",
+      "created_utc": "2026-12-09T12:36:02.000Z",
+      "time_evidence": "2026-12-09T21:36:02+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+      "species": [
+        "Bombirdier",
+        "Mantyke",
+        "Flutter Mane",
+        "Chingling",
+        "Igglybuff"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-880",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:LUk8d4Go0",
+      "created_utc": "2026-12-09T13:34:02.740Z",
+      "time_evidence": "2026-12-09T22:34:02.74+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "假想类似骑拉帝纳达克莱伊的四张以上基础Mega构筑可发挥卡鲁穆，未实测",
+      "species": [
+        "Giratina",
+        "Darkrai"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/880",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "preview": true,
+      "counts_for_topic_gate": false
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-883",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:wgCu7NWj0",
+      "created_utc": "2026-12-09T14:12:15.710Z",
+      "time_evidence": "2026-12-09T23:12:15.71+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "呱头蛙机制不宜抽穿牌库；模仿少女会洗回采蜜生成物，针对检索可能更适合",
+      "species": [
+        "Frogadier"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/883",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-887",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:t5LiyoOC0",
+      "created_utc": "2026-12-09T15:07:17.560Z",
+      "time_evidence": "2026-12-10T00:07:17.56+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "甲贺忍蛙用小遥降低卡手；模仿少女可讨论，博士研究不应剔除",
+      "species": [
+        "Greninja"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/887",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文"
+    }
+  ],
+  "reviewed_rows": [
+    {
+      "platform": "dcinside",
+      "source_id": "921338",
+      "parent_thread_id": "921338",
+      "kind": "root",
+      "author": "ㅇㅇ (stem90**)",
+      "created_utc": "2026-12-09T16:01:37.000Z",
+      "time_evidence": "2026-12-10T01:01:37+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "长期使用，附件未核",
+      "species": [],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921338",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921338&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921335",
+      "parent_thread_id": "921335",
+      "kind": "root",
+      "author": "해피하기위해회피하기",
+      "created_utc": "2026-12-09T15:49:05.000Z",
+      "time_evidence": "2026-12-10T00:49:05+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "求卡牌对应牌组列表工具，未提供构筑",
+      "species": [],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921335",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921335&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921331",
+      "parent_thread_id": "921331",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T15:34:45.000Z",
+      "time_evidence": "2026-12-10T00:34:45+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "先手和匹配抱怨，缺操作",
+      "species": [],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921331",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921331&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921330",
+      "parent_thread_id": "921330",
+      "kind": "root",
+      "author": "ㅇㅇ (creature15**)",
+      "created_utc": "2026-12-09T15:30:04.000Z",
+      "time_evidence": "2026-12-10T00:30:04+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "对手月亮伊布勾魂眼快速进化，复制后自己卡手，三连败弃用，未核牌表",
+      "species": [
+        "Umbreon",
+        "Sableye"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921330",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921330&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921329",
+      "parent_thread_id": "921329",
+      "kind": "root",
+      "author": "죽순머리",
+      "created_utc": "2026-12-09T15:30:00.000Z",
+      "time_evidence": "2026-12-10T00:30:00+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "标题称青绵鸟睡眠致两败，正文缺构筑细节",
+      "species": [
+        "Swablu"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921329",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921329&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921320",
+      "parent_thread_id": "921320",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T15:13:05.000Z",
+      "time_evidence": "2026-12-10T00:13:05+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "为克制火系询问水君戟脊龙与超级巨牙鲨两种水系牌组怎么选",
+      "species": [
+        "Suicune",
+        "Baxcalibur",
+        "Sharpedo"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921320",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921320&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921313",
+      "parent_thread_id": "921313",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T15:02:22.000Z",
+      "time_evidence": "2026-12-10T00:02:22+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "厄诡椪牌组实战多次战胜睡眠轴，随后遇到火系；不推断匹配算法",
+      "species": [
+        "Ogerpon"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313&page=1",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921295",
+      "parent_thread_id": "921295",
+      "kind": "root",
+      "author": "ㅇㅇ (spoon92**)",
+      "created_utc": "2026-12-09T14:18:38.000Z",
+      "time_evidence": "2026-12-09T23:18:38+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "蜂女王搭壶壶对古剑豹实战，剩10HP获胜；作者强调壶壶120与特性分开计算，抱怨壶壶连续反面",
+      "species": [
+        "Shuckle",
+        "Vespiquen",
+        "Chien-Pao"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921292",
+      "parent_thread_id": "921292",
+      "kind": "root",
+      "author": "ㅇㅇ (bald04**)",
+      "created_utc": "2026-12-09T14:12:52.000Z",
+      "time_evidence": "2026-12-09T23:12:52+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "仅问哪套牌最快结束比赛，缺具体构筑",
+      "species": [
+        "Sharpedo",
+        "Pikachu"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921292",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921292&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921273",
+      "parent_thread_id": "921273",
+      "kind": "root",
+      "author": "건축학과",
+      "created_utc": "2026-12-09T13:52:52.000Z",
+      "time_evidence": "2026-12-09T22:52:52+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "考虑处理铜镜怪三地鼠，是否指构筑不明",
+      "species": [
+        "Bronzor",
+        "Dugtrio"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921273",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921273&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921270",
+      "parent_thread_id": "921270",
+      "kind": "root",
+      "author": "ㅇㅇ (pasta98**)",
+      "created_utc": "2026-12-09T13:47:51.000Z",
+      "time_evidence": "2026-12-09T22:47:51+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "炎帝喷火龙对单爱管侍困难，高能量需求受针对，续航及进化奇石防止一击倒下",
+      "species": [
+        "Indeedee",
+        "Entei",
+        "Charizard"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921270",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921270&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921266",
+      "parent_thread_id": "921266",
+      "kind": "root",
+      "author": "Jackie",
+      "created_utc": "2026-12-09T13:44:15.000Z",
+      "time_evidence": "2026-12-09T22:44:15+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "别人推荐爱管侍，作者改试振翼发认为可用；主轴简称待确认，未核附件",
+      "species": [
+        "Indeedee",
+        "Flutter Mane"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266&page=2",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921220",
+      "parent_thread_id": "921220",
+      "kind": "root",
+      "author": "bedpop45",
+      "created_utc": "2026-12-09T12:57:31.000Z",
+      "time_evidence": "2026-12-09T21:57:31+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "仅问超级超梦X是否好用",
+      "species": [
+        "Mewtwo"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921220",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921220&page=3",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921218",
+      "parent_thread_id": "921218",
+      "kind": "root",
+      "author": "사과한테사과해!",
+      "created_utc": "2026-12-09T12:55:32.000Z",
+      "time_evidence": "2026-12-09T21:55:32+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "遇时拉比输局，缺机制",
+      "species": [
+        "Celebi"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921218",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921218&page=3",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921178",
+      "parent_thread_id": "921178",
+      "kind": "root",
+      "author": "메스가키메가스키",
+      "created_utc": "2026-12-09T12:15:21.000Z",
+      "time_evidence": "2026-12-09T21:15:21+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "标题描述青绵鸟甲贺忍蛙混水超能，正文无实质说明",
+      "species": [
+        "Swablu",
+        "Greninja"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921178",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921178&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921170",
+      "parent_thread_id": "921170",
+      "kind": "root",
+      "author": "아머까오",
+      "created_utc": "2026-12-09T12:08:04.000Z",
+      "time_evidence": "2026-12-09T21:08:04+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "对手后手第二回合完成超级火焰鸡与甲贺忍蛙进化，单局不外推",
+      "species": [
+        "Blaziken",
+        "Greninja"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921170",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921170&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921169",
+      "parent_thread_id": "921169",
+      "kind": "root",
+      "author": "쿠로미",
+      "created_utc": "2026-12-09T12:05:31.000Z",
+      "time_evidence": "2026-12-09T21:05:31+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "问博士研究和模仿少女使用时机，无物种",
+      "species": [],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921169",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921169&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921161",
+      "parent_thread_id": "921161",
+      "kind": "root",
+      "author": "ㅇㅇ (vietnam40**)",
+      "created_utc": "2026-12-09T11:52:34.000Z",
+      "time_evidence": "2026-12-09T20:52:34+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "败局复盘：神奇糖果先于模仿少女，为省撤退费被娜姿换上铃铛响，延迟进化遭伙星干扰",
+      "species": [
+        "Chingling"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921185",
+      "parent_thread_id": "921185",
+      "kind": "root",
+      "author": "쿠로마",
+      "created_utc": "2026-12-09T12:22:25.000Z",
+      "time_evidence": "2026-12-09T21:22:25+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "高级球3到大师17胜10负（含睡眠青绵鸟两败）；转标准炎帝喷火龙，认为两张选择比一张模仿少女更稳",
+      "species": [
+        "Entei",
+        "Charizard",
+        "Swablu"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921199",
+      "parent_thread_id": "921199",
+      "kind": "root",
+      "author": "백스택초가스",
+      "created_utc": "2026-12-09T12:36:02.000Z",
+      "time_evidence": "2026-12-09T21:36:02+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+      "species": [
+        "Bombirdier",
+        "Mantyke",
+        "Flutter Mane",
+        "Chingling",
+        "Igglybuff"
+      ],
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+      "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-863",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:yEhyE1zF0",
+      "created_utc": "2026-12-09T10:02:22.590Z",
+      "time_evidence": "2026-12-09T19:02:22.59+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "多张支援卡表现普通，无物种",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/863",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-864",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:XAJ4jqFL0",
+      "created_utc": "2026-12-09T10:06:37.140Z",
+      "time_evidence": "2026-12-09T19:06:37.14+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "排位随机牌组胜率抱怨",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/864",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-865",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:XAJ4jqFL0",
+      "created_utc": "2026-12-09T10:08:19.400Z",
+      "time_evidence": "2026-12-09T19:08:19.40+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "出租车司机与模仿少女取舍，无物种",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/865",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-869",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:n7jObrvt0",
+      "created_utc": "2026-12-09T10:20:36.130Z",
+      "time_evidence": "2026-12-09T19:20:36.13+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "假设未来必需场地提升出租车司机价值，无物种",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/869",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-870",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:wgCu7NWj0",
+      "created_utc": "2026-12-09T10:30:43.650Z",
+      "time_evidence": "2026-12-09T19:30:43.65+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "泛论瑟蕾娜与小遥，后续883具体说明",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/870",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-876",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:4nzKtv+m0",
+      "created_utc": "2026-12-09T12:53:37.030Z",
+      "time_evidence": "2026-12-09T21:53:37.03+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "泛论抽牌卡未来价值",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/876",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-877",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:4nzKtv+m0",
+      "created_utc": "2026-12-09T12:56:02.450Z",
+      "time_evidence": "2026-12-09T21:56:02.45+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "卡鲁穆后期有用，缺具体构筑",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/877",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-879",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:NPHYbXeV0",
+      "created_utc": "2026-12-09T13:29:23.870Z",
+      "time_evidence": "2026-12-09T22:29:23.87+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "问哪些牌组让抽牌难用，未具体",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/879",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-880",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:LUk8d4Go0",
+      "created_utc": "2026-12-09T13:34:02.740Z",
+      "time_evidence": "2026-12-09T22:34:02.74+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "假想类似骑拉帝纳达克莱伊的四张以上基础Mega构筑可发挥卡鲁穆，未实测",
+      "species": [
+        "Giratina",
+        "Darkrai"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/880",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "preview": true,
+      "counts_for_topic_gate": false
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-883",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:wgCu7NWj0",
+      "created_utc": "2026-12-09T14:12:15.710Z",
+      "time_evidence": "2026-12-09T23:12:15.71+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "呱头蛙机制不宜抽穿牌库；模仿少女会洗回采蜜生成物，针对检索可能更适合",
+      "species": [
+        "Frogadier"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/883",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-887",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:t5LiyoOC0",
+      "created_utc": "2026-12-09T15:07:17.560Z",
+      "time_evidence": "2026-12-10T00:07:17.56+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "甲贺忍蛙用小遥降低卡手；模仿少女可讨论，博士研究不应剔除",
+      "species": [
+        "Greninja"
+      ],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/887",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文"
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796206690-893",
+      "parent_thread_id": "1796206690",
+      "kind": "reply",
+      "author": "ID:t5LiyoOC0",
+      "created_utc": "2026-12-09T15:58:54.690Z",
+      "time_evidence": "2026-12-10T00:58:54.69+09:00",
+      "verified_at": "2026-12-09T17:59:45.578Z",
+      "directly_opened": true,
+      "eligible": false,
+      "evidence": "场地覆盖风险，无物种",
+      "species": [],
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/893",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+      "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文",
+      "exclusion_reason": "未满足具体物种构筑证据门槛"
+    }
+  ],
+  "routes": [
+    "DCInside目录1–4",
+    "5ch ★64最新50楼",
+    "Reddit new",
+    "note检索"
+  ],
+  "audit": {
+    "limitations": [
+      "新增低于20–35目标；正式日报未达标",
+      "DC仅第1–4页，未完整覆盖优先时段；附件及评论未核",
+      "Reddit目录缓存4天；note检索未见合格新原文；YouTube RSS、Bluesky、PocketMads未完成",
+      "跨平台同源、目标页HTTP及日报实际导入未全面复核",
+      "首次组装时达到连接器单次调用上限，分批重组写入；本档保留上一轮观察引用及本轮新证据"
+    ],
+    "history_read_count": 16,
+    "previous_topics_run": "2026-12-09-100034-cloud",
+    "registry_species_count": 64,
+    "registry_path": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+    "directory_urls": [
+      "https://pokemontcgpocket.app/en/deck/pokemon",
+      "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+    ],
+    "reverified_before_write": [
+      "921199",
+      "921295",
+      "921270"
+    ]
+  },
+  "watchlist": [
+    {
+      "species": "Bombirdier",
+      "slug": "bombirdier",
+      "player_question": "先手一能量30伤害，是否值得占过渡位？",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/absol",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/bombirdier",
+      "new_source_ids": [
+        "921199"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "kind": "root",
+          "author": "백스택초가스",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921018",
+          "parent_thread_id": "921018",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921018",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921018&page=2",
+          "author": "아길레온",
+          "created_utc": "2026-12-09T08:14:25.000Z",
+          "time_evidence": "2026-12-09T17:14:25+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "三首恶龙／超级阿勃梭鲁牌组考虑去掉下石鸟，因为先手频繁抽到它；对照蜥蜴王牌组的木守宫起手问题。",
+          "species": [
+            "Hydreigon",
+            "Absol",
+            "Bombirdier",
+            "Treecko"
+          ],
+          "verification_method": "第一方目录原生标题点击并读署名、KST首发、正文；附件未核",
+          "mode": "retained_reference"
+        }
+      ]
+    },
+    {
+      "species": "Mantyke",
+      "slug": "mantyke",
+      "player_question": "供能与被下石鸟先手击倒风险",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/skarmory",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/mantyke",
+      "new_source_ids": [
+        "921199"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "kind": "root",
+          "author": "백스택초가스",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Flutter Mane",
+      "slug": "flutter-mane",
+      "player_question": "能否替代爱管侍、何时先上场？",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/indeedee",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/flutter-mane",
+      "new_source_ids": [
+        "921266",
+        "921199"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921266",
+          "parent_thread_id": "921266",
+          "kind": "root",
+          "author": "Jackie",
+          "created_utc": "2026-12-09T13:44:15.000Z",
+          "time_evidence": "2026-12-09T22:44:15+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "别人推荐爱管侍，作者改试振翼发认为可用；主轴简称待确认，未核附件",
+          "species": [
+            "Indeedee",
+            "Flutter Mane"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921266&page=2",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "kind": "root",
+          "author": "백스택초가스",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Shuckle",
+      "slug": "shuckle",
+      "player_question": "与蜂女王伤害计算与硬币稳定性",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/vespiquen",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/shuckle",
+      "new_source_ids": [
+        "921295"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921295",
+          "parent_thread_id": "921295",
+          "kind": "root",
+          "author": "ㅇㅇ (spoon92**)",
+          "created_utc": "2026-12-09T14:18:38.000Z",
+          "time_evidence": "2026-12-09T23:18:38+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "蜂女王搭壶壶对古剑豹实战，剩10HP获胜；作者强调壶壶120与特性分开计算，抱怨壶壶连续反面",
+          "species": [
+            "Shuckle",
+            "Vespiquen",
+            "Chien-Pao"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295&page=2",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Chingling",
+      "slug": "chingling",
+      "player_question": "道具封锁与面对30伤害、娜姿换位",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/tyranitar",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "new_source_ids": [
+        "921161",
+        "921199"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921161",
+          "parent_thread_id": "921161",
+          "kind": "root",
+          "author": "ㅇㅇ (vietnam40**)",
+          "created_utc": "2026-12-09T11:52:34.000Z",
+          "time_evidence": "2026-12-09T20:52:34+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "败局复盘：神奇糖果先于模仿少女，为省撤退费被娜姿换上铃铛响，延迟进化遭伙星干扰",
+          "species": [
+            "Chingling"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "kind": "root",
+          "author": "백스택초가스",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼，对手先放振翼发后投降；认为70HP、1能量30伤害能击倒铃铛响和宝宝丁",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Frogadier",
+      "slug": "frogadier",
+      "player_question": "保留牌库资源与检索、抽牌选择",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/greninja",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/frogadier",
+      "new_source_ids": [
+        "1796206690-883"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-883",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "author": "ID:wgCu7NWj0",
+          "created_utc": "2026-12-09T14:12:15.710Z",
+          "time_evidence": "2026-12-09T23:12:15.71+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "呱头蛙机制不宜抽穿牌库；模仿少女会洗回采蜜生成物，针对检索可能更适合",
+          "species": [
+            "Frogadier"
+          ],
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/883",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "verification_method": "第一方最新50楼逐楼读楼号、公开ID、JST首发、正文"
+        }
+      ]
+    },
+    {
+      "species": "Swablu",
+      "slug": "swablu",
+      "player_question": "睡眠轴卡手时是否转其他主轴？",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/altaria",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/swablu",
+      "new_source_ids": [
+        "921185"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921185",
+          "parent_thread_id": "921185",
+          "kind": "root",
+          "author": "쿠로마",
+          "created_utc": "2026-12-09T12:22:25.000Z",
+          "time_evidence": "2026-12-09T21:22:25+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "高级球3到大师17胜10负（含睡眠青绵鸟两败）；转标准炎帝喷火龙，认为两张选择比一张模仿少女更稳",
+          "species": [
+            "Entei",
+            "Charizard",
+            "Swablu"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921185&page=4",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Ogerpon",
+      "slug": "ogerpon",
+      "player_question": "睡眠对局优势与火系风险",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/vespiquen",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/ogerpon",
+      "new_source_ids": [
+        "921313"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921313",
+          "parent_thread_id": "921313",
+          "kind": "root",
+          "author": "ㅇㅇ (spoon92**)",
+          "created_utc": "2026-12-09T15:02:22.000Z",
+          "time_evidence": "2026-12-10T00:02:22+09:00",
+          "verified_at": "2026-12-09T17:59:45.578Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "厄诡椪牌组实战多次战胜睡眠轴，随后遇到火系；不推断匹配算法",
+          "species": [
+            "Ogerpon"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921313&page=1",
+          "verification_method": "第一方目录原生链接打开署名、KST首发及正文；附件未核"
+        }
+      ]
+    },
+    {
+      "species": "Riolu",
+      "slug": "riolu",
+      "player_question": "70HP或一能量版本选择",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/lucario",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/riolu",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921002",
+          "parent_thread_id": "921002",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921002",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921002&page=2",
+          "author": "ㅇㅇ (white91**)",
+          "created_utc": "2026-12-09T07:48:04.000Z",
+          "time_evidence": "2026-12-09T16:48:04+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "询问超级路卡利欧使用哪版利欧路：70HP版与一能量版之间的取舍。",
+          "species": [
+            "Riolu",
+            "Lucario"
+          ],
+          "verification_method": "第一方目录原生标题点击并读署名、KST首发、正文；附件未核",
+          "mode": "retained_reference"
+        }
+      ]
+    },
+    {
+      "species": "Piplup",
+      "slug": "piplup",
+      "player_question": "预览供能和卡位空间",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/piplup",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "920969",
+          "parent_thread_id": "920969",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920969",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920969&page=3",
+          "author": "한그",
+          "created_utc": "2026-12-09T06:54:53.000Z",
+          "time_evidence": "2026-12-09T15:54:53+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预想波加曼蓄能与水箭龟、青绿搭配；认为140伤害有吸引力，双重溅水版水箭龟可利用波加曼40点累积伤害完成击倒；非实测。",
+          "species": [
+            "Piplup",
+            "Blastoise"
+          ],
+          "verification_method": "第一方目录原生标题点击并读署名、KST首发、正文；附件未核",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921011",
+          "parent_thread_id": "921011",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921011",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921011&page=2",
+          "author": "아머까오",
+          "created_utc": "2026-12-09T08:05:39.000Z",
+          "time_evidence": "2026-12-09T17:05:39+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预想新洛奇亚：水君前排承伤打小额伤害、水箭龟自行补能；水君退场或倒下后利用能量转换道具及青绿击倒主力，水君水箭龟轴缺卡位，想加一张艾路雷朵，波加曼轴较宽松。未实测，未核图。",
+          "species": [
+            "Lugia",
+            "Suicune",
+            "Blastoise",
+            "Piplup",
+            "Gallade"
+          ],
+          "verification_method": "第一方目录原生标题点击并读署名、KST首发、正文；附件未核",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-830",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/830",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:BvomtJmw0",
+          "created_utc": "2026-12-09T04:11:55.340Z",
+          "time_evidence": "2026-12-09T13:11:55.34+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "缺米可利及超级巨牙鲨时，考虑波加曼＋超级宝石海星；担心两只超级进化的风险。",
+          "species": [
+            "Piplup",
+            "Starmie",
+            "Sharpedo"
+          ],
+          "verification_method": "第一方最新50楼逐楼读取楼号、ID、JST首发及正文",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-790",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/790",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:j8aPuRIR0",
+          "created_utc": "2026-12-08T15:50:14.250Z",
+          "time_evidence": "2026-12-09T00:50:14.25+09:00",
+          "verified_at": "2026-12-08T18:02:42.556Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览构筑：超级巨牙鲨被击倒即败，考虑波加曼搭暴鲤龙，或搭巨沼怪加快两回合展开；未实测。",
+          "species": [
+            "Sharpedo",
+            "Piplup",
+            "Gyarados",
+            "Swampert"
+          ],
+          "verification_method": "第一方最新50楼原生页面逐楼读公开ID、JST首发与正文",
+          "origin_run_id": "2026-12-09-015730-cloud-intake",
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-792",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/792",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:yKcfqESb0",
+          "created_utc": "2026-12-08T16:22:31.300Z",
+          "time_evidence": "2026-12-09T01:22:31.30+09:00",
+          "verified_at": "2026-12-08T18:02:42.556Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "现有弃能暴鲤龙与蜂女王路线面临加速后被赤日拉出即败的问题；认为预告的基础波加曼可提供低风险供能替代。",
+          "species": [
+            "Gyarados",
+            "Vespiquen",
+            "Piplup"
+          ],
+          "verification_method": "第一方最新50楼原生页面逐楼读公开ID、JST首发与正文",
+          "origin_run_id": "2026-12-09-015730-cloud-intake",
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        }
+      ]
+    },
+    {
+      "species": "Starmie",
+      "slug": "starmie",
+      "player_question": "预览双Mega风险及米可利搭配",
+      "registry_missing": true,
+      "directory_status": "已读线上两页及实时注册目录；目标页HTTP未独立确认",
+      "status": "观察项，非正式新增选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/sharpedo",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/starmie",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-830",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/830",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:BvomtJmw0",
+          "created_utc": "2026-12-09T04:11:55.340Z",
+          "time_evidence": "2026-12-09T13:11:55.34+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "缺米可利及超级巨牙鲨时，考虑波加曼＋超级宝石海星；担心两只超级进化的风险。",
+          "species": [
+            "Piplup",
+            "Starmie",
+            "Sharpedo"
+          ],
+          "verification_method": "第一方最新50楼逐楼读取楼号、ID、JST首发及正文",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-831",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/831",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:vRJ9Z3XH0",
+          "created_utc": "2026-12-09T04:43:11.400Z",
+          "time_evidence": "2026-12-09T13:43:11.40+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "询问超级宝石海星构筑是否不需要米可利。",
+          "species": [
+            "Starmie"
+          ],
+          "verification_method": "第一方最新50楼逐楼读取楼号、ID、JST首发及正文",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-833",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/833",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:PiIY7Vgn0",
+          "created_utc": "2026-12-09T04:47:35.010Z",
+          "time_evidence": "2026-12-09T13:47:35.01+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为两套一阶超级进化线需要米可利降低卡手风险，而单套可能不需要；结合相邻宝石海星讨论，未实测。",
+          "species": [
+            "Starmie"
+          ],
+          "verification_method": "第一方最新50楼逐楼读取楼号、ID、JST首发及正文",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796206690-834",
+          "parent_thread_id": "1796206690",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/834",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/l50",
+          "author": "ID:G05ntSYK0",
+          "created_utc": "2026-12-09T05:09:14.540Z",
+          "time_evidence": "2026-12-09T14:09:14.54+09:00",
+          "verified_at": "2026-12-09T10:09:15.904Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为路卡利欧因无法及时进化而败较常见，预测超级宝石海星可能以单张米可利为主。",
+          "species": [
+            "Lucario",
+            "Starmie"
+          ],
+          "verification_method": "第一方最新50楼逐楼读取楼号、ID、JST首发及正文",
+          "preview": true,
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "920677",
+          "parent_thread_id": "920677",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920677",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920677&page=1",
+          "author": "ㅇㅇ (bald04**)",
+          "created_utc": "2026-12-08T15:45:50.000Z",
+          "time_evidence": "2026-12-09T00:45:50+09:00",
+          "verified_at": "2026-12-08T18:02:42.556Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览超级宝石海星，认为凑齐三能困难，询问需要何种新包支援才可排位。",
+          "species": [
+            "Starmie"
+          ],
+          "verification_method": "第一方目录原生链接逐行读署名、KST首发与正文；未核图",
+          "origin_run_id": "2026-12-09-015730-cloud-intake",
+          "counts_for_topic_gate": false,
+          "mode": "retained_reference"
+        }
+      ]
+    }
+  ]
+}

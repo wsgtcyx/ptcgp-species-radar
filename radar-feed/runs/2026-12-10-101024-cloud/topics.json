@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-10-101024-cloud",
+  "window": {
+    "start": "2026-12-07T10:10:24+08:00",
+    "end": "2026-12-10T10:10:24+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-10T02:21:01.238Z",
+  "minimum": 5,
+  "candidates": [
+    {
+      "slug": "chingling",
+      "zh": "铃铛响",
+      "species": "Chingling",
+      "ja": "リーシャン",
+      "priority": 1,
+      "title": "先手道具封锁与被迫换位：铃铛响的搭配、风险与反制",
+      "player_question": "怎样干扰神奇糖果展开？何时会被娜姿换上场或被低能量攻击手击倒？",
+      "intent": "跨主轴的开局干扰和反制",
+      "decision": "用七夕青鸟甲贺忍蛙的双铃铛响基准为起点，补自爆磁怪密勒顿开局及被娜姿换位、下石鸟攻击反制案例。",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/49b381d1dc65ba25fbd5f71e69f70f1190a2c307/data/pokemon-decks",
+        "checked_at": "2026-12-10T02:21:01.238Z",
+        "method": "两种公开排序各2页64物种及固定提交64注册项均缺；目标URL未能读取，不作404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ],
+            "species_count": 64
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ],
+            "species_count": 64
+          }
+        ]
+      },
+      "page_gap": "已有七夕青鸟甲贺忍蛙牌组双铃铛响；新页解决跨主轴及反制。",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+          "note": "本轮核B1-109双铃铛响，195/214样本携带，11月9日至12月4日；非全环境使用率。"
+        }
+      ],
+      "history_status": "复核延续，新增本轮直读两个根",
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "author": "백스택초가스 (regulate37**)",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "0-24h",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "kind": "post",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921161",
+          "parent_thread_id": "921161",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+          "author": "ㅇㅇ (vietnam40**)",
+          "created_utc": "2026-12-09T11:52:34.000Z",
+          "time_evidence": "2026-12-09T20:52:34+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "0-24h",
+          "species": [
+            "Chingling"
+          ],
+          "kind": "post",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "920151",
+          "parent_thread_id": "920151",
+          "kind": "root",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920151",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920151&page=4",
+          "author": "아길레온",
+          "created_utc": "2026-12-08T05:43:26.000Z",
+          "time_evidence": "2026-12-08 14:43:26 KST",
+          "verified_at": "2026-12-08T10:07:13.427Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "对手自爆磁怪／密勒顿先手用铃铛响，琉琪亚找小磁怪，次回合希特隆找三合一磁怪、精灵球找密勒顿。",
+          "species": [
+            "Magnezone",
+            "Miraidon",
+            "Chingling",
+            "Magnemite",
+            "Magneton"
+          ],
+          "verification_method": "第一方专板原生链接逐行读正文、署名及KST首发；未核附件",
+          "mode": "retained",
+          "origin_run_id": "2026-12-08-180153-cloud-intake",
+          "window_slice": "24-48h",
+          "origin_report_git_blob": "cd94d07122f64385952745c08d74f823134543c4",
+          "origin_evidence_git_blob": "dd5ffbb33bd8c918e331ac3fb4d325823aedf46f",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "920051",
+          "parent_thread_id": "920051",
+          "kind": "post",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920051",
+          "author": "메가마자용",
+          "created_utc": "2026-12-08T01:56:50.000Z",
+          "time_evidence": "2026-12-08T10:56:50+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-08T02:12:28.583Z",
+          "directly_opened": true,
+          "eligible": true,
+          "species": [
+            "Chingling"
+          ],
+          "verification_method": "第一方专板原生标题链接逐页读取署名、KST首发时间及正文，未读附件不推断",
+          "review_state": "first_party_original_substantive",
+          "evidence": "用铃铛响对付依靠神奇糖果的牌组很有趣。",
+          "window_slice": "48-72h",
+          "first_seen_at": "2026-12-08T02:12:28.583Z",
+          "mode": "retained",
+          "origin_run_id": "2026-12-08-095800-cloud",
+          "origin_report_git_blob": "eb3fd164ddcd9453a55bbf790904e0621a06ed18",
+          "origin_evidence_git_blob": "3dc8d9142d71bb8a097b1f57f7526c1f0a8f605b",
+          "counts_for_topic_gate": true
+        }
+      ],
+      "limits": "旧证据留存不计直读，无完整新玩家牌表。"
+    }
+  ],
+  "evidence_records": [
+    {
+      "platform": "dcinside",
+      "source_id": "921199",
+      "parent_thread_id": "921199",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+      "author": "백스택초가스 (regulate37**)",
+      "created_utc": "2026-12-09T12:36:02.000Z",
+      "time_evidence": "2026-12-09T21:36:02+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "0-24h",
+      "species": [
+        "Bombirdier",
+        "Mantyke",
+        "Flutter Mane",
+        "Chingling",
+        "Igglybuff"
+      ],
+      "kind": "post",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921161",
+      "parent_thread_id": "921161",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+      "author": "ㅇㅇ (vietnam40**)",
+      "created_utc": "2026-12-09T11:52:34.000Z",
+      "time_evidence": "2026-12-09T20:52:34+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "0-24h",
+      "species": [
+        "Chingling"
+      ],
+      "kind": "post",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "920151",
+      "parent_thread_id": "920151",
+      "kind": "root",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920151",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920151&page=4",
+      "author": "아길레온",
+      "created_utc": "2026-12-08T05:43:26.000Z",
+      "time_evidence": "2026-12-08 14:43:26 KST",
+      "verified_at": "2026-12-08T10:07:13.427Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "对手自爆磁怪／密勒顿先手用铃铛响，琉琪亚找小磁怪，次回合希特隆找三合一磁怪、精灵球找密勒顿。",
+      "species": [
+        "Magnezone",
+        "Miraidon",
+        "Chingling",
+        "Magnemite",
+        "Magneton"
+      ],
+      "verification_method": "第一方专板原生链接逐行读正文、署名及KST首发；未核附件",
+      "mode": "retained",
+      "origin_run_id": "2026-12-08-180153-cloud-intake",
+      "window_slice": "24-48h",
+      "origin_report_git_blob": "cd94d07122f64385952745c08d74f823134543c4",
+      "origin_evidence_git_blob": "dd5ffbb33bd8c918e331ac3fb4d325823aedf46f",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "920051",
+      "parent_thread_id": "920051",
+      "kind": "post",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=920051",
+      "author": "메가마자용",
+      "created_utc": "2026-12-08T01:56:50.000Z",
+      "time_evidence": "2026-12-08T10:56:50+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-08T02:12:28.583Z",
+      "directly_opened": true,
+      "eligible": true,
+      "species": [
+        "Chingling"
+      ],
+      "verification_method": "第一方专板原生标题链接逐页读取署名、KST首发时间及正文，未读附件不推断",
+      "review_state": "first_party_original_substantive",
+      "evidence": "用铃铛响对付依靠神奇糖果的牌组很有趣。",
+      "window_slice": "48-72h",
+      "first_seen_at": "2026-12-08T02:12:28.583Z",
+      "mode": "retained",
+      "origin_run_id": "2026-12-08-095800-cloud",
+      "origin_report_git_blob": "eb3fd164ddcd9453a55bbf790904e0621a06ed18",
+      "origin_evidence_git_blob": "3dc8d9142d71bb8a097b1f57f7526c1f0a8f605b",
+      "counts_for_topic_gate": true
+    }
+  ]
+}

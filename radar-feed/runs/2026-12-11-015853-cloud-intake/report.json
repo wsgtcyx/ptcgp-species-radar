@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-11-015853-cloud-intake",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-10T18:03:17.945Z",
+  "window": {
+    "start": "2026-12-08T01:58:53+08:00",
+    "end": "2026-12-11T01:58:53+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "history_commit": "bfa26b9380fc38e195ddd4feacc4ada2f15b4e93",
+    "source_collection": "第一方目录原生点击及正文逐行读取",
+    "window_frozen_at": "2026-12-11T01:58:53+08:00",
+    "priority_since": "2026-12-10T15:59:38+08:00",
+    "verified_at_basis": "本批实际核读后的登记时间"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 6,
+    "eligible_sources": 6,
+    "actually_opened_unique_originals": 22,
+    "actually_opened_count_basis": "仅逐行核署名、首发及正文的独立根；不含6个缓存错配标题点击、目录和未核其他平台原文",
+    "reviewed_unique_urls": 22,
+    "verified_parent_thread_count": 6,
+    "verified_unique_authors": 6,
+    "latest_24h_confirmed": 6,
+    "per_platform_eligible": {
+      "dcinside": 6,
+      "5ch": 0,
+      "reddit": 0,
+      "note": 0,
+      "pocketmads": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "x": null
+    },
+    "slices": {
+      "0-24h": 6,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "new_id_count": 6,
+    "newly_discovered_eligible_count": 6,
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "固定HEAD下19批evidence.json的records/reviewed_rows/evidence_records中稳定ID及规范URL匹配；六条严格合格均无历史命中。未全面核跨平台同源。",
+    "quality_gate": "incomplete",
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 144,
+    "qualified_count": 0,
+    "candidate_count": 0,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 5,
+    "history_path": "radar-feed/runs/2026-12-11-015853-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-11-015853-cloud-intake/evidence.json"
+  },
+  "candidates": [],
+  "summary": {
+    "message": "本轮新增6条，6个独立根；仅增量，不是正式日报。"
+  },
+  "editorial_actions": [],
+  "watchlist": [
+    {
+      "species": "Porygon-Z",
+      "slug": "porygon-z",
+      "player_question": "Over Smash版本与其他多边兽Z版本选择",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/dragonair",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/porygon-z",
+      "new_source_ids": [
+        "921984"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921984",
+          "parent_thread_id": "921984",
+          "kind": "root",
+          "author": "Jackie",
+          "created_utc": "2026-12-10T16:15:06.000Z",
+          "time_evidence": "2026-12-11T01:15:06+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "询问多边兽Z不同版本如何选择，具体考虑本次Over Smash版本是否最适合构筑。",
+          "species": [
+            "Porygon-Z"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921984",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921984&page=1",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Venomoth",
+      "slug": "venomoth",
+      "player_question": "预览铺伤轴：比较四种搭档并核实际卡位",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/butterfree",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/venomoth",
+      "new_source_ids": [
+        "921833",
+        "921820"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921833",
+          "parent_thread_id": "921833",
+          "kind": "root",
+          "author": "비광쓰리고",
+          "created_utc": "2026-12-10T12:15:31.000Z",
+          "time_evidence": "2026-12-10T21:15:31+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览构筑想用摩鲁蛾搭配沙漠蜻蜓，关注全体20点伤害的铺伤思路；尚未实测。",
+          "species": [
+            "Venomoth",
+            "Flygon"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921833",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921833&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921820",
+          "parent_thread_id": "921820",
+          "kind": "root",
+          "author": "ㅇㅇ (slide55**)",
+          "created_utc": "2026-12-10T12:11:04.000Z",
+          "time_evidence": "2026-12-10T21:11:04+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "新摩鲁蛾搭档选择问题，正文逐一提出花岩怪、乌贼王、沙漠蜻蜓和光电伞蜥作为候选；预览构筑，未实测。",
+          "species": [
+            "Venomoth",
+            "Spiritomb",
+            "Malamar",
+            "Flygon",
+            "Heliolisk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Flygon",
+      "slug": "flygon",
+      "player_question": "预览全体20伤害与摩鲁蛾搭档",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/garchomp",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/flygon",
+      "new_source_ids": [
+        "921833",
+        "921820"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921833",
+          "parent_thread_id": "921833",
+          "kind": "root",
+          "author": "비광쓰리고",
+          "created_utc": "2026-12-10T12:15:31.000Z",
+          "time_evidence": "2026-12-10T21:15:31+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览构筑想用摩鲁蛾搭配沙漠蜻蜓，关注全体20点伤害的铺伤思路；尚未实测。",
+          "species": [
+            "Venomoth",
+            "Flygon"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921833",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921833&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921820",
+          "parent_thread_id": "921820",
+          "kind": "root",
+          "author": "ㅇㅇ (slide55**)",
+          "created_utc": "2026-12-10T12:11:04.000Z",
+          "time_evidence": "2026-12-10T21:11:04+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "新摩鲁蛾搭档选择问题，正文逐一提出花岩怪、乌贼王、沙漠蜻蜓和光电伞蜥作为候选；预览构筑，未实测。",
+          "species": [
+            "Venomoth",
+            "Spiritomb",
+            "Malamar",
+            "Flygon",
+            "Heliolisk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Spiritomb",
+      "slug": "spiritomb",
+      "player_question": "预览摩鲁蛾搭档之一，需要第二个独立根和实际构筑",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/gengar",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/spiritomb",
+      "new_source_ids": [
+        "921820"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921820",
+          "parent_thread_id": "921820",
+          "kind": "root",
+          "author": "ㅇㅇ (slide55**)",
+          "created_utc": "2026-12-10T12:11:04.000Z",
+          "time_evidence": "2026-12-10T21:11:04+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "新摩鲁蛾搭档选择问题，正文逐一提出花岩怪、乌贼王、沙漠蜻蜓和光电伞蜥作为候选；预览构筑，未实测。",
+          "species": [
+            "Venomoth",
+            "Spiritomb",
+            "Malamar",
+            "Flygon",
+            "Heliolisk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Malamar",
+      "slug": "malamar",
+      "player_question": "预览摩鲁蛾搭档之一，需要第二个独立根和实际构筑",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/hydreigon",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/malamar",
+      "new_source_ids": [
+        "921820"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921820",
+          "parent_thread_id": "921820",
+          "kind": "root",
+          "author": "ㅇㅇ (slide55**)",
+          "created_utc": "2026-12-10T12:11:04.000Z",
+          "time_evidence": "2026-12-10T21:11:04+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "新摩鲁蛾搭档选择问题，正文逐一提出花岩怪、乌贼王、沙漠蜻蜓和光电伞蜥作为候选；预览构筑，未实测。",
+          "species": [
+            "Venomoth",
+            "Spiritomb",
+            "Malamar",
+            "Flygon",
+            "Heliolisk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921820&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Victreebel",
+      "slug": "victreebel",
+      "player_question": "超级大食花与超级臭臭泥比较血量、毒伤；双虚吾伊德仅待核疑问",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/vespiquen",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/victreebel",
+      "new_source_ids": [
+        "921834"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921930",
+          "parent_thread_id": "921930",
+          "kind": "root",
+          "author": "포갤러（匿名）",
+          "created_utc": "2026-12-10T13:58:38.000Z",
+          "time_evidence": "2026-12-10T22:58:38+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": false,
+          "evidence": "认为超级大食花的二阶进化两能量需求比此前多为三能量以上的宣传卡可接受，但未提出具体构筑。",
+          "species": [
+            "Victreebel"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921930",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921930&page=2",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "exclusion_reason": "缺少严格构筑细节、仅图片、或卡名无法可靠辨识",
+          "preview": true,
+          "counts_for_topic_gate": false
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921819",
+          "parent_thread_id": "921819",
+          "kind": "root",
+          "author": "기계적",
+          "created_utc": "2026-12-10T12:10:51.000Z",
+          "time_evidence": "2026-12-10T21:10:51+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": false,
+          "evidence": "标题询问超级大食花与双虚吾伊德叠加是否达到50点中毒伤害，正文仅提钢铁围裙的感叹；未确认叠加机制，不入严格计数。",
+          "species": [
+            "Victreebel",
+            "Nihilego"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921819",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921819&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "exclusion_reason": "缺少严格构筑细节、仅图片、或卡名无法可靠辨识",
+          "preview": true,
+          "counts_for_topic_gate": false
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921834",
+          "parent_thread_id": "921834",
+          "kind": "root",
+          "author": "ㅇㅇ (jy0430s**)",
+          "created_utc": "2026-12-10T12:15:42.000Z",
+          "time_evidence": "2026-12-10T21:15:42+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览比较超级大食花与超级臭臭泥，认为前者除血量优势外未必更强；记录具体选择条件，不代表实测结论。",
+          "species": [
+            "Victreebel",
+            "Muk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921834",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921834&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Muk",
+      "slug": "muk",
+      "player_question": "与预览超级大食花比较：血量与输出取舍",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及64个注册物种未见；目标页HTTP未独立核",
+      "status": "待复核；非正式选题，预览不计选题门槛",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/clodsire",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/muk",
+      "new_source_ids": [
+        "921834"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921834",
+          "parent_thread_id": "921834",
+          "kind": "root",
+          "author": "ㅇㅇ (jy0430s**)",
+          "created_utc": "2026-12-10T12:15:42.000Z",
+          "time_evidence": "2026-12-10T21:15:42+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T18:03:17.945Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "预览比较超级大食花与超级臭臭泥，认为前者除血量优势外未必更强；记录具体选择条件，不代表实测结论。",
+          "species": [
+            "Victreebel",
+            "Muk"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921834",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921834&page=4",
+          "verification_method": "第一方原生目录标题点击后核署名、KST时间和正文；未核附件与评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "counts_for_topic_gate": false,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "species": "Tyrantrum",
+      "slug": "tyrantrum",
+      "player_question": "怪颚龙三能量与战槌龙共存时如何承伤、回收前排？",
+      "registry_missing": true,
+      "directory_status": "两页线上目录及实时注册目录未见独立项；目录缓存版本不一致、目标页HTTP未确认",
+      "status": "历史观察项；本轮未重读，不计新增，缺第二独立根或需确认覆盖",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/rampardos",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/tyrantrum",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921599",
+          "parent_thread_id": "921599",
+          "kind": "root",
+          "author": "웨하쓰",
+          "created_utc": "2026-12-10T07:13:05.000Z",
+          "time_evidence": "2026-12-10T16:13:05+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T10:02:57.882Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "构想用凸凸头盔及特性承伤，准备战槌龙和三能量怪颚龙，再用伊利马；准备投入排位，尚非已证实战绩。",
+          "species": [
+            "Rampardos",
+            "Tyrantrum"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921599",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921599&page=3",
+          "verification_method": "第一方专板原生目录点击并逐行核署名、原发KST及正文；附件未核",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T10:02:57.882Z",
+          "mode": "retained"
+        }
+      ]
+    },
+    {
+      "species": "Ursaluna",
+      "slug": "ursaluna",
+      "player_question": "毅力对攻击和特性伤害的差异是否值得作为前排？",
+      "registry_missing": true,
+      "directory_status": "两页线上目录及实时注册目录未见独立项；目录缓存版本不一致、目标页HTTP未确认",
+      "status": "历史观察项；本轮未重读，不计新增，缺第二独立根或需确认覆盖",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/sableye",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/ursaluna",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921610",
+          "parent_thread_id": "921610",
+          "kind": "root",
+          "author": "개닌개닌",
+          "created_utc": "2026-12-10T07:30:41.000Z",
+          "time_evidence": "2026-12-10T16:30:41+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T10:02:57.882Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "实战感受：月月熊的毅力在硬币正面时可抗住攻击，作者指出特性直接伤害是例外；未核图片与具体卡面。",
+          "species": [
+            "Ursaluna"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921610",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921610&page=2",
+          "verification_method": "第一方专板原生目录点击并逐行核署名、原发KST及正文；附件未核",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T10:02:57.882Z",
+          "mode": "retained"
+        }
+      ]
+    },
+    {
+      "species": "Charmeleon",
+      "slug": "charmeleon",
+      "player_question": "炎帝喷火龙何时必须保留火恐龙供能以达150伤害？",
+      "registry_missing": true,
+      "directory_status": "两页线上目录及实时注册目录未见独立项；目录缓存版本不一致、目标页HTTP未确认",
+      "status": "历史观察项；本轮未重读，不计新增，缺第二独立根或需确认覆盖",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/charmeleon",
+      "new_source_ids": [],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921457",
+          "parent_thread_id": "921457",
+          "kind": "root",
+          "author": "ㅇㅇ (cost11**)",
+          "created_utc": "2026-12-10T02:51:41.000Z",
+          "time_evidence": "2026-12-10T11:51:41+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T10:02:57.882Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "排位复盘：花舞鸟镜像双鸟、进化奇石及娜姿收尾；炎帝喷火龙常需火恐龙加基础能量达到150伤害；蒂安希对花舞鸟或炎帝喷火龙时先给小碎钻进化奇石拖回合，面对超级喷火龙Y优先娜姿击倒小火龙。作者称多套构筑用于冲分，附件未核，不推断完整牌表。",
+          "species": [
+            "Oricorio",
+            "Entei",
+            "Charizard",
+            "Charmeleon",
+            "Diancie",
+            "Carbink",
+            "Suicune",
+            "Charmander"
+          ],
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921457",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921457&page=5",
+          "verification_method": "第一方专板原生目录点击并逐行核署名、原发KST及正文；附件未核",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T10:02:57.882Z",
+          "mode": "retained"
+        }
+      ]
+    }
+  ],
+  "priority_species": [
+    "Porygon-Z",
+    "Venomoth",
+    "Flygon",
+    "Spiritomb",
+    "Malamar",
+    "Victreebel",
+    "Muk",
+    "Tyrantrum",
+    "Ursaluna",
+    "Charmeleon"
+  ],
+  "audit": {
+    "limitations": [
+      "单轮20–35条目标未达；DC目录第1–7页部分读到上次成功时段及其重叠附近，但未穷尽2小时重叠范围；6个缓存目录链接错配未计。",
+      "5ch目录与已知当前串最新50楼均读取失败；Reddit新帖目录缓存5天，搜索未获可确认时间窗且具体构筑的原帖；note/Bluesky/PocketMads未获合格新原文；YouTube视频搜索结果仅描述，RSS/实战未核。",
+      "图片和评论未读；跨平台同源未全面复核。3条预览构筑不作实际对局和正式选题依据。",
+      "两页公开物种目录与64项注册表已读，目标页HTTP状态未独立核；比较页为待核方向，历史观察不计新证据。",
+      "正式日报实际导入未测试。"
+    ],
+    "prior_daily": "2026-12-10-101024-cloud",
+    "prior_intake": "2026-12-10-175938-cloud-intake",
+    "registry_url": "https://api.github.com/repos/wsgtcyx/tcgp/contents/data/pokemon-decks",
+    "directory_urls": [
+      "https://pokemontcgpocket.app/en/deck/pokemon",
+      "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+    ],
+    "history_batches_checked": 19,
+    "prohibited_actions_used": false,
+    "source_rechecks": [
+      "921984",
+      "921961",
+      "921867"
+    ],
+    "registry_count": 64,
+    "preview_eligible_count": 3
+  }
+}

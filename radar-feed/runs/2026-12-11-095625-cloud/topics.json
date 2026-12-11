@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-11-095625-cloud",
+  "window": {
+    "start": "2026-12-08T09:56:25+08:00",
+    "end": "2026-12-11T09:56:25+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-11T02:08:10.211Z",
+  "minimum": 5,
+  "candidates": [
+    {
+      "slug": "chingling",
+      "zh": "铃铛响",
+      "species": "Chingling",
+      "ja": "リーシャン",
+      "priority": 1,
+      "title": "铃铛响开局干扰：幸运蛋还是莎莉娜的选择？",
+      "player_question": "睡眠和零碎伤害环境，铃铛响体系是否应该改双幸运蛋为单蛋加莎莉娜？",
+      "intent": "跨主轴道具封锁与卡位替换",
+      "decision": "以七夕青鸟甲贺忍蛙双铃铛响基准为起点核对双幸运蛋与单蛋加莎莉娜；补充跨主轴、道具封锁与低能量反制。",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/8c0f64d21fb7c10994dc9ca6b993ec8904bc62bd/data/pokemon-decks",
+        "checked_at": "2026-12-11T02:08:10.211Z",
+        "method": "公开目录两种排序各2页65入口，源码注册目录缺项；目标URL访问失败，不作为404",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "page_gap": "已有具体牌组与替代卡位，独立页对比不同主轴、道具封锁和替换决策。",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+          "note": "本轮读到212份样本及基准牌表；样本不代表全环境。"
+        }
+      ],
+      "history_status": "复核延续，新增实战替换反馈",
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-9",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+          "author": "ID:DWQd4LVy0",
+          "time_evidence": "2026-12-11T03:05:33.63+09:00",
+          "created_utc": "2026-12-10T18:05:33.630Z",
+          "kind": "reply",
+          "publication_time_precision": "centisecond",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙道具封锁影响其他牌组，作者认为炎帝喷火龙的道具使用推动反制需求。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方整串逐楼核编号、JST原发、作者及正文",
+          "verified_at": "2026-12-11T02:08:10.211Z",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T02:08:10.211Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-11-095625-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921867",
+          "parent_thread_id": "921867",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921867",
+          "author": "Starlight!",
+          "time_evidence": "2026-12-10T21:44:05+09:00",
+          "created_utc": "2026-12-10T12:44:05.000Z",
+          "kind": "post",
+          "publication_time_precision": "second",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "排位复盘：铃铛响体系双幸运蛋改为一张幸运蛋加一张莎莉娜的选择，因为睡眠与零碎伤害使蛋触发机会少；另述炎帝喷火龙和七夕青鸟甲贺忍蛙主轴。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Altaria",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方专板原生标题点击、署名KST原发与正文；未核附件",
+          "verified_at": "2026-12-11T02:08:10.211Z",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-11-095625-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "author": "백스택초가스 (regulate37**)",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "24-48h",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "kind": "post",
+          "mode": "retained",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+          "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921161",
+          "parent_thread_id": "921161",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+          "author": "ㅇㅇ (vietnam40**)",
+          "created_utc": "2026-12-09T11:52:34.000Z",
+          "time_evidence": "2026-12-09T20:52:34+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "24-48h",
+          "species": [
+            "Chingling"
+          ],
+          "kind": "post",
+          "mode": "retained",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+          "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+          "counts_for_topic_gate": true
+        }
+      ]
+    }
+  ],
+  "evidence_records": [
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-9",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+      "author": "ID:DWQd4LVy0",
+      "time_evidence": "2026-12-11T03:05:33.63+09:00",
+      "created_utc": "2026-12-10T18:05:33.630Z",
+      "kind": "reply",
+      "publication_time_precision": "centisecond",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙道具封锁影响其他牌组，作者认为炎帝喷火龙的道具使用推动反制需求。",
+      "exclusion_reason": null,
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "verification_method": "第一方整串逐楼核编号、JST原发、作者及正文",
+      "verified_at": "2026-12-11T02:08:10.211Z",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-11T02:08:10.211Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-11-095625-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921867",
+      "parent_thread_id": "921867",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921867",
+      "author": "Starlight!",
+      "time_evidence": "2026-12-10T21:44:05+09:00",
+      "created_utc": "2026-12-10T12:44:05.000Z",
+      "kind": "post",
+      "publication_time_precision": "second",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "排位复盘：铃铛响体系双幸运蛋改为一张幸运蛋加一张莎莉娜的选择，因为睡眠与零碎伤害使蛋触发机会少；另述炎帝喷火龙和七夕青鸟甲贺忍蛙主轴。",
+      "exclusion_reason": null,
+      "species": [
+        "Chingling",
+        "Altaria",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "verification_method": "第一方专板原生标题点击、署名KST原发与正文；未核附件",
+      "verified_at": "2026-12-11T02:08:10.211Z",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-10T18:03:17.945Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-11-095625-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921199",
+      "parent_thread_id": "921199",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+      "author": "백스택초가스 (regulate37**)",
+      "created_utc": "2026-12-09T12:36:02.000Z",
+      "time_evidence": "2026-12-09T21:36:02+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "24-48h",
+      "species": [
+        "Bombirdier",
+        "Mantyke",
+        "Flutter Mane",
+        "Chingling",
+        "Igglybuff"
+      ],
+      "kind": "post",
+      "mode": "retained",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+      "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921161",
+      "parent_thread_id": "921161",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+      "author": "ㅇㅇ (vietnam40**)",
+      "created_utc": "2026-12-09T11:52:34.000Z",
+      "time_evidence": "2026-12-09T20:52:34+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "24-48h",
+      "species": [
+        "Chingling"
+      ],
+      "kind": "post",
+      "mode": "retained",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+      "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+      "counts_for_topic_gate": true
+    }
+  ]
+}

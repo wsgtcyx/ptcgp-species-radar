@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-11",
+  "run_id": "2026-12-11-095625-cloud",
+  "generated_at": "2026-12-11T02:08:10.211Z",
+  "window": {
+    "start": "2026-12-08T09:56:25+08:00",
+    "end": "2026-12-11T09:56:25+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 14,
+    "eligible_sources": 14,
+    "actually_opened_unique_originals": 40,
+    "actually_opened_count_basis": "逐条登记下界，其他未登记楼层、目录、未核图不计",
+    "reviewed_unique_urls": 40,
+    "verified_parent_thread_count": 12,
+    "verified_unique_authors": 13,
+    "latest_24h_confirmed": 7,
+    "per_platform_eligible": {
+      "dcinside": 10,
+      "5ch": 4,
+      "reddit": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "pocketmads": 0,
+      "note": 0,
+      "x": null
+    },
+    "slices": {
+      "0-24h": 7,
+      "24-48h": 7,
+      "48-72h": 0
+    },
+    "newly_discovered_eligible_count": 6,
+    "prior_links_reverified_count": 8,
+    "first_discovery_scope": "仅本轮成功配对的历史档，不代表全历史首次",
+    "first_discovery_delay_median": null,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "source_diversity_insufficient": false,
+    "shortfall": 136,
+    "qualified_count": 1,
+    "candidate_count": 1,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 4,
+    "usable_count": 32,
+    "usable_checked_this_run": 14,
+    "usable_retained_count": 18,
+    "usable_root_count": 25,
+    "usable_counts": {
+      "usable": 32,
+      "checked_this_run": 14,
+      "retained": 18,
+      "roots": 25
+    },
+    "usable_goal_met": false,
+    "usable_shortfall": 118,
+    "history_path": "radar-feed/runs/2026-12-11-095625-cloud/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-11-095625-cloud/evidence.json",
+    "usable_path": "radar-feed/runs/2026-12-11-095625-cloud/usable.json",
+    "topics_path": "radar-feed/runs/2026-12-11-095625-cloud/topics.json",
+    "previous_qualified_run_id": "2026-12-06-124354-cloud"
+  },
+  "summary": {
+    "message": "直读14/150，独立根12/10；可用32/150（本轮14，留存18），缺页选题1/5。整体未达标。"
+  },
+  "source_coverage": [
+    {
+      "platform": "dcinside",
+      "eligible": 10,
+      "reviewed_unique_urls": 24,
+      "actually_opened_unique_originals": 24,
+      "note": "第1–10、12–15页部分目录；未至72小时边界，未读图"
+    },
+    {
+      "platform": "5ch",
+      "eligible": 4,
+      "reviewed_unique_urls": 16,
+      "actually_opened_unique_originals": 16,
+      "note": "★64整串相邻行窗口、★65全串；★64未全量登记"
+    },
+    {
+      "platform": "reddit",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "列表缓存或原发时间不足，未取当期合格原文"
+    },
+    {
+      "platform": "youtube",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "目录可读，未取得实质视频证据"
+    },
+    {
+      "platform": "bluesky",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "作者入口不可访问"
+    },
+    {
+      "platform": "pocketmads",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "feed最新可见12月4日，过窗"
+    },
+    {
+      "platform": "note",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "近期检索结果为实体卡或非Pocket"
+    },
+    {
+      "platform": "x",
+      "eligible": null,
+      "reviewed_unique_urls": null,
+      "actually_opened_unique_originals": null,
+      "note": "未查"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "chingling",
+      "zh": "铃铛响",
+      "species": "Chingling",
+      "ja": "リーシャン",
+      "priority": 1,
+      "title": "铃铛响开局干扰：幸运蛋还是莎莉娜的选择？",
+      "player_question": "睡眠和零碎伤害环境，铃铛响体系是否应该改双幸运蛋为单蛋加莎莉娜？",
+      "intent": "跨主轴道具封锁与卡位替换",
+      "decision": "以七夕青鸟甲贺忍蛙双铃铛响基准为起点核对双幸运蛋与单蛋加莎莉娜；补充跨主轴、道具封锁与低能量反制。",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/8c0f64d21fb7c10994dc9ca6b993ec8904bc62bd/data/pokemon-decks",
+        "checked_at": "2026-12-11T02:08:10.211Z",
+        "method": "公开目录两种排序各2页65入口，源码注册目录缺项；目标URL访问失败，不作为404",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "page_gap": "已有具体牌组与替代卡位，独立页对比不同主轴、道具封锁和替换决策。",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+          "note": "本轮读到212份样本及基准牌表；样本不代表全环境。"
+        }
+      ],
+      "history_status": "复核延续，新增实战替换反馈",
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-9",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+          "author": "ID:DWQd4LVy0",
+          "time_evidence": "2026-12-11T03:05:33.63+09:00",
+          "created_utc": "2026-12-10T18:05:33.630Z",
+          "kind": "reply",
+          "publication_time_precision": "centisecond",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙道具封锁影响其他牌组，作者认为炎帝喷火龙的道具使用推动反制需求。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方整串逐楼核编号、JST原发、作者及正文",
+          "verified_at": "2026-12-11T02:08:10.211Z",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T02:08:10.211Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-11-095625-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921867",
+          "parent_thread_id": "921867",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921867",
+          "author": "Starlight!",
+          "time_evidence": "2026-12-10T21:44:05+09:00",
+          "created_utc": "2026-12-10T12:44:05.000Z",
+          "kind": "post",
+          "publication_time_precision": "second",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "排位复盘：铃铛响体系双幸运蛋改为一张幸运蛋加一张莎莉娜的选择，因为睡眠与零碎伤害使蛋触发机会少；另述炎帝喷火龙和七夕青鸟甲贺忍蛙主轴。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Altaria",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方专板原生标题点击、署名KST原发与正文；未核附件",
+          "verified_at": "2026-12-11T02:08:10.211Z",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-11-095625-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921199",
+          "parent_thread_id": "921199",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+          "author": "백스택초가스 (regulate37**)",
+          "created_utc": "2026-12-09T12:36:02.000Z",
+          "time_evidence": "2026-12-09T21:36:02+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "24-48h",
+          "species": [
+            "Bombirdier",
+            "Mantyke",
+            "Flutter Mane",
+            "Chingling",
+            "Igglybuff"
+          ],
+          "kind": "post",
+          "mode": "retained",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+          "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "921161",
+          "parent_thread_id": "921161",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+          "author": "ㅇㅇ (vietnam40**)",
+          "created_utc": "2026-12-09T11:52:34.000Z",
+          "time_evidence": "2026-12-09T20:52:34+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-10T02:21:01.238Z",
+          "first_seen_at": null,
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+          "window_slice": "24-48h",
+          "species": [
+            "Chingling"
+          ],
+          "kind": "post",
+          "mode": "retained",
+          "origin_run_id": "2026-12-10-101024-cloud",
+          "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+          "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+          "counts_for_topic_gate": true
+        }
+      ]
+    }
+  ],
+  "editorial_actions": [
+    {
+      "species": "Chingling",
+      "title": "核对幸运蛋与莎莉娜的选择替代",
+      "target_url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+      "action": "已有基准构筑及替代卡位；补充睡眠和零碎伤害下的触发取舍，先核完整玩家牌表。",
+      "status": "待完整牌表核实",
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "921867",
+          "parent_thread_id": "921867",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921867",
+          "author": "Starlight!",
+          "time_evidence": "2026-12-10T21:44:05+09:00",
+          "created_utc": "2026-12-10T12:44:05.000Z",
+          "kind": "post",
+          "publication_time_precision": "second",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "排位复盘：铃铛响体系双幸运蛋改为一张幸运蛋加一张莎莉娜的选择，因为睡眠与零碎伤害使蛋触发机会少；另述炎帝喷火龙和七夕青鸟甲贺忍蛙主轴。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Altaria",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方专板原生标题点击、署名KST原发与正文；未核附件",
+          "verified_at": "2026-12-11T02:08:10.211Z",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-10T18:03:17.945Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "species": "Porygon-Z",
+      "zh": "多边兽Z",
+      "reason": "版本选择只有一位玩家，缺第二根及精确卡面",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921984"
+    },
+    {
+      "species": "Slowking",
+      "zh": "呆呆王",
+      "reason": "蝶结萌虻实战失败，缺第二独立根；已有蝶结萌虻页",
+      "url": "https://medaka.5ch.io/test/read.cgi/poke/1796206690/896"
+    },
+    {
+      "species": "Raikou",
+      "zh": "雷公",
+      "reason": "新韩文为假设，非实证",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921359"
+    },
+    {
+      "species": "Ogerpon",
+      "zh": "厄诡椪",
+      "reason": "同作者睡眠反制，缺第二人",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921289"
+    },
+    {
+      "species": "Shuckle",
+      "zh": "壶壶",
+      "reason": "同作者硬币和对局反馈，缺另一根",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921295"
+    },
+    {
+      "species": "Mantyke",
+      "zh": "小球飞鱼",
+      "reason": "盔甲鸟已有供能攻略；历史相关原帖本轮重开失败",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199"
+    },
+    {
+      "species": "Bombirdier",
+      "zh": "下石鸟",
+      "reason": "三首恶龙已有攻击和撤退介绍；原帖重开失败，缺新差异",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921018"
+    },
+    {
+      "species": "Ursaluna",
+      "zh": "月月熊",
+      "reason": "历史承伤反馈缺第二位玩家",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921610"
+    },
+    {
+      "species": "Tyrantrum",
+      "zh": "怪颚龙",
+      "reason": "仅历史构想，未核实战",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921599"
+    }
+  ],
+  "topic_evidence_records": [
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-9",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+      "author": "ID:DWQd4LVy0",
+      "time_evidence": "2026-12-11T03:05:33.63+09:00",
+      "created_utc": "2026-12-10T18:05:33.630Z",
+      "kind": "reply",
+      "publication_time_precision": "centisecond",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙道具封锁影响其他牌组，作者认为炎帝喷火龙的道具使用推动反制需求。",
+      "exclusion_reason": null,
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "verification_method": "第一方整串逐楼核编号、JST原发、作者及正文",
+      "verified_at": "2026-12-11T02:08:10.211Z",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-11T02:08:10.211Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-11-095625-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921867",
+      "parent_thread_id": "921867",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921867",
+      "author": "Starlight!",
+      "time_evidence": "2026-12-10T21:44:05+09:00",
+      "created_utc": "2026-12-10T12:44:05.000Z",
+      "kind": "post",
+      "publication_time_precision": "second",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "排位复盘：铃铛响体系双幸运蛋改为一张幸运蛋加一张莎莉娜的选择，因为睡眠与零碎伤害使蛋触发机会少；另述炎帝喷火龙和七夕青鸟甲贺忍蛙主轴。",
+      "exclusion_reason": null,
+      "species": [
+        "Chingling",
+        "Altaria",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "verification_method": "第一方专板原生标题点击、署名KST原发与正文；未核附件",
+      "verified_at": "2026-12-11T02:08:10.211Z",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-10T18:03:17.945Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-11-095625-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921199",
+      "parent_thread_id": "921199",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921199",
+      "author": "백스택초가스 (regulate37**)",
+      "created_utc": "2026-12-09T12:36:02.000Z",
+      "time_evidence": "2026-12-09T21:36:02+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "下石鸟先手击倒小球飞鱼；作者认为70HP、一能30伤害可以击倒铃铛响和宝宝丁。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "24-48h",
+      "species": [
+        "Bombirdier",
+        "Mantyke",
+        "Flutter Mane",
+        "Chingling",
+        "Igglybuff"
+      ],
+      "kind": "post",
+      "mode": "retained",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+      "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "921161",
+      "parent_thread_id": "921161",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=921161",
+      "author": "ㅇㅇ (vietnam40**)",
+      "created_utc": "2026-12-09T11:52:34.000Z",
+      "time_evidence": "2026-12-09T20:52:34+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-10T02:21:01.238Z",
+      "first_seen_at": null,
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "败局复盘：神奇糖果先于模仿少女、为省撤退费被娜姿换上铃铛响、延迟进化被伙星干扰。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录链接点击核署名KST原发及正文；未读附件",
+      "window_slice": "24-48h",
+      "species": [
+        "Chingling"
+      ],
+      "kind": "post",
+      "mode": "retained",
+      "origin_run_id": "2026-12-10-101024-cloud",
+      "origin_report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+      "origin_evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+      "counts_for_topic_gate": true
+    }
+  ],
+  "topics_generated_at": "2026-12-11T02:08:10.211Z",
+  "audit": {
+    "tool_release": "fa0ba1b9d5a05377cecffb651f517cd20fa90f75",
+    "history_head": "8acdaf1f2e1bb91d0a58f677384f1a681016f851",
+    "as_of": "2026-12-11T02:08:10.211Z",
+    "history_archive_audit": [
+      {
+        "run_id": "2026-12-09-100034-cloud",
+        "report_git_blob": "e4c7425dd710e96ca01223788efb448d19c79bf1",
+        "evidence_git_blob": "84e97f4a05cec624cdfabb6e03091006b051f074",
+        "original_reviewed": 32,
+        "declared_eligible": 11,
+        "stored_records": 32,
+        "stored_eligible": 11,
+        "intake": false,
+        "adapted_reviewed": null,
+        "net_retained": 5,
+        "invalid": 3,
+        "duplicate": 0,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-10-101024-cloud",
+        "report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+        "evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+        "original_reviewed": 38,
+        "declared_eligible": 21,
+        "stored_records": 38,
+        "stored_eligible": 21,
+        "intake": false,
+        "adapted_reviewed": null,
+        "net_retained": 10,
+        "invalid": 5,
+        "duplicate": 3,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-10-175938-cloud-intake",
+        "report_git_blob": "98defcb73cac5d2ce1252cc65d7a8fb47dcf8101",
+        "evidence_git_blob": "589722c1db413aa95efa7f3aabf060536af13485",
+        "original_reviewed": 15,
+        "declared_eligible": 4,
+        "stored_records": 4,
+        "stored_eligible": 4,
+        "intake": true,
+        "adapted_reviewed": 4,
+        "net_retained": 3,
+        "invalid": 0,
+        "duplicate": 0,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-11-015853-cloud-intake",
+        "report_git_blob": "9f072bdb139eb37758d0136858c8b69deb3a35a0",
+        "evidence_git_blob": "3403026ccec3651e1cc10ef1e29f4050a31960fe",
+        "original_reviewed": 22,
+        "declared_eligible": 6,
+        "stored_records": 6,
+        "stored_eligible": 6,
+        "intake": true,
+        "adapted_reviewed": 6,
+        "net_retained": 0,
+        "invalid": 3,
+        "duplicate": 0,
+        "accepted": true
+      }
+    ],
+    "unmerged_archive_ids": [
+      "2026-12-08-095800-cloud",
+      "2026-12-08-180153-cloud-intake",
+      "2026-12-09-015730-cloud-intake",
+      "2026-12-09-180321-cloud-intake",
+      "2026-12-10-015507-cloud-intake"
+    ],
+    "identity_conflicts": [
+      "dcinside:920605",
+      "dcinside:920590"
+    ],
+    "explicit_rejections": [
+      "dcinside:920713",
+      "5ch:1796206690-880",
+      "5ch:1796206690-900",
+      "dcinside:922036",
+      "5ch:1796206690-977",
+      "5ch:1796206690-979",
+      "5ch:1796206690-784",
+      "5ch:1796206690-787",
+      "5ch:1796206690-785"
+    ],
+    "duplicate_aliases": [
+      "dcinside:921313"
+    ],
+    "site_checks": {
+      "registry_sha": "8c0f64d21fb7c10994dc9ca6b993ec8904bc62bd",
+      "public_directory_pages": 4,
+      "public_species_per_sort": 65,
+      "sitemap_status": null,
+      "missing_target_http_status": null
+    },
+    "limitations": [
+      "Python直连两个域名DNS失败，改用原生网页读取。",
+      "云端网页回调无法挂接适配器；逐条审核未达计划。",
+      "首轮9档配对复算因编排工具调用上限中止，改为4档配对，另5档未计入；可用量为下界。",
+      "未执行原Python验证器，采用保守JS复算，仅日韩原生链接及严格时间校验。",
+      "没有完整覆盖韩国目录和日本整串。"
+    ]
+  }
+}

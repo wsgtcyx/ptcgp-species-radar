@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-11-180346-cloud-intake",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T10:08:29.315Z",
+  "window": {
+    "start": "2026-12-08T18:03:46+08:00",
+    "end": "2026-12-11T18:03:46+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "history_commit": "8c71990a1ff868e602c4783a2d11586621e4ded0",
+    "source_collection": "韩国目录原生标题点击与日本第一方最新50楼按行核读",
+    "window_frozen_at": "2026-12-11T18:03:46+08:00",
+    "priority_since": "2026-12-11T07:56:25+08:00",
+    "verified_at_basis": "本批实际核读后的登记时间"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 24,
+    "eligible_sources": 24,
+    "actually_opened_unique_originals": 37,
+    "actually_opened_count_basis": "逐行登记下界；未登记楼层、目录和图不计；5ch逐楼为独立原文但同串只计一个根",
+    "reviewed_unique_urls": 37,
+    "verified_parent_thread_count": 7,
+    "verified_unique_authors": 16,
+    "latest_24h_confirmed": 24,
+    "per_platform_eligible": {
+      "dcinside": 6,
+      "5ch": 18,
+      "reddit": 0,
+      "note": 0,
+      "pocketmads": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "x": null
+    },
+    "slices": {
+      "0-24h": 24,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "new_id_count": 24,
+    "newly_discovered_eligible_count": 24,
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "固定HEAD的21份历史evidence稳定ID检查分批执行；新增补查ID仅最近4份逐项匹配，均发表于最新正式日报窗口截止后。未全面复核历史规范URL与跨平台同源。",
+    "quality_gate": "incomplete",
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 126,
+    "qualified_count": 0,
+    "candidate_count": 0,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 5,
+    "history_path": "radar-feed/runs/2026-12-11-180346-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-11-180346-cloud-intake/evidence.json"
+  },
+  "candidates": [],
+  "summary": {
+    "message": "本轮新增24条，7个独立根；仅增量，不是正式日报。"
+  },
+  "editorial_actions": [],
+  "watchlist": [
+    {
+      "species": "Mantyke",
+      "slug": "mantyke",
+      "player_question": "小球飞鱼在超梦ex中与场地/能量移除卡的关系",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/mewtwo",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/mantyke",
+      "new_source_ids": [
+        "922221"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "922221",
+          "parent_thread_id": "922221",
+          "kind": "post",
+          "author": "twtw",
+          "time_evidence": "2026-12-11T17:13:11+09:00",
+          "created_utc": "2026-12-11T08:13:11.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922221",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922221&page=2",
+          "evidence": "作者分析超梦ex牌组采用小球飞鱼与海边场地、能量移除卡的关系，并指出皮丘加花舞鸟是另一个变体；只计作者的卡位分析，不计附图转载牌表为独立源。",
+          "exclusion_reason": null,
+          "species": [
+            "Mewtwo",
+            "Mantyke",
+            "Pichu",
+            "Oricorio"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Pichu",
+      "slug": "pichu",
+      "player_question": "皮丘与花舞鸟的超梦变体以及咚咚鼠牌组需求",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/dedenne",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/pichu",
+      "new_source_ids": [
+        "922221"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "922221",
+          "parent_thread_id": "922221",
+          "kind": "post",
+          "author": "twtw",
+          "time_evidence": "2026-12-11T17:13:11+09:00",
+          "created_utc": "2026-12-11T08:13:11.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922221",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922221&page=2",
+          "evidence": "作者分析超梦ex牌组采用小球飞鱼与海边场地、能量移除卡的关系，并指出皮丘加花舞鸟是另一个变体；只计作者的卡位分析，不计附图转载牌表为独立源。",
+          "exclusion_reason": null,
+          "species": [
+            "Mewtwo",
+            "Mantyke",
+            "Pichu",
+            "Oricorio"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Chingling",
+      "slug": "chingling",
+      "player_question": "封道具克制糖果进化轴；补充面对花舞鸟水晶灯火灵与胡帕的失败条件",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/greninja",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "new_source_ids": [
+        "1796904556-46",
+        "922173",
+        "922161"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-46",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:5QxfpOAg0",
+          "time_evidence": "2026-12-11T12:58:38.14+09:00",
+          "created_utc": "2026-12-11T03:58:38.140Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "提醒依赖神奇糖果的进化牌组面对铃铛响会明显不利。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922173",
+          "parent_thread_id": "922173",
+          "kind": "post",
+          "author": "프키먼",
+          "time_evidence": "2026-12-11T16:03:44+09:00",
+          "created_utc": "2026-12-11T07:03:44.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173&page=3",
+          "evidence": "铃铛响甲贺忍蛙实测遇到花舞鸟水晶灯火灵与胡帕，两连败；作为具体对局反馈。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Oricorio",
+            "Chandelure",
+            "Hoopa"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922161",
+          "parent_thread_id": "922161",
+          "kind": "post",
+          "author": "ㅇㅇ (pasta98**)",
+          "time_evidence": "2026-12-11T15:36:16+09:00",
+          "created_utc": "2026-12-11T06:36:16.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161&page=4",
+          "evidence": "基于七夕青鸟甲贺忍蛙改成超级甲贺忍蛙；先用赤日可利用撤退封锁，水能量使普通甲贺忍蛙也可攻击，缺点为没有睡眠及伤害上限较低。正文报告实测，未解读QR。",
+          "exclusion_reason": null,
+          "species": [
+            "Altaria",
+            "Greninja",
+            "Frogadier",
+            "Chingling"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Froakie",
+      "slug": "froakie",
+      "player_question": "呱呱泡蛙起手需撤退时对炎帝速攻的节奏损失",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/greninja",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/froakie",
+      "new_source_ids": [
+        "1796904556-43",
+        "1796904556-50",
+        "1796904556-77"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-43",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:TeqFWJb00",
+          "time_evidence": "2026-12-11T12:42:04.96+09:00",
+          "created_utc": "2026-12-11T03:42:04.960Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/43",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为先攻第二回合前需抽到水君或另一过渡宝可梦，否则面对炎帝会落后；呱呱泡蛙先出场会暴露甲贺忍蛙与赤日的威胁。",
+          "exclusion_reason": null,
+          "species": [
+            "Froakie",
+            "Greninja",
+            "Suicune",
+            "Entei"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-50",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:UZhGZ+Oe0",
+          "time_evidence": "2026-12-11T13:05:36.34+09:00",
+          "created_utc": "2026-12-11T04:05:36.340Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/50",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为炎帝通常先攻击，若呱呱泡蛙起手还要撤退则更慢，水属性优势并非压倒性。",
+          "exclusion_reason": null,
+          "species": [
+            "Froakie",
+            "Entei",
+            "Greninja"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-77",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:speCAGJxF",
+          "time_evidence": "2026-12-11T18:47:32.80+09:00",
+          "created_utc": "2026-12-11T09:47:32.800Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/77",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为炎帝喷火龙稳定性来自多条启动路径：没有火恐龙可用洞窟与贴片，没有炎帝也能用小火龙进化火恐龙击倒呱呱泡蛙。",
+          "exclusion_reason": null,
+          "species": [
+            "Entei",
+            "Charizard",
+            "Charmander",
+            "Charmeleon",
+            "Froakie"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Frogadier",
+      "slug": "frogadier",
+      "player_question": "呱头蛙所在超级甲贺忍蛙进化路线，比较普通甲贺忍蛙水能量利用",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/greninja",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/frogadier",
+      "new_source_ids": [
+        "922161"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "922161",
+          "parent_thread_id": "922161",
+          "kind": "post",
+          "author": "ㅇㅇ (pasta98**)",
+          "time_evidence": "2026-12-11T15:36:16+09:00",
+          "created_utc": "2026-12-11T06:36:16.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161&page=4",
+          "evidence": "基于七夕青鸟甲贺忍蛙改成超级甲贺忍蛙；先用赤日可利用撤退封锁，水能量使普通甲贺忍蛙也可攻击，缺点为没有睡眠及伤害上限较低。正文报告实测，未解读QR。",
+          "exclusion_reason": null,
+          "species": [
+            "Altaria",
+            "Greninja",
+            "Frogadier",
+            "Chingling"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Charmander",
+      "slug": "charmander",
+      "player_question": "小火龙进化卡手时洞窟与贴片的替代启动路线",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/charmander",
+      "new_source_ids": [
+        "1796904556-31",
+        "1796904556-34",
+        "1796904556-77"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-31",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:TeqFWJb00",
+          "time_evidence": "2026-12-11T11:41:55.92+09:00",
+          "created_utc": "2026-12-11T02:41:55.920Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/31",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "炎帝喷火龙构筑即使小火龙进化卡手，也可借能量贴片和洞窟启动，并保留超级喷火龙翻盘。",
+          "exclusion_reason": null,
+          "species": [
+            "Entei",
+            "Charmander",
+            "Charizard"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-34",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:8CQc9B4f0",
+          "time_evidence": "2026-12-11T11:46:53.50+09:00",
+          "created_utc": "2026-12-11T02:46:53.500Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/34",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "除了小火龙进化外，灵活贴能及撤退让炎帝喷火龙的起手事故影响较小。",
+          "exclusion_reason": null,
+          "species": [
+            "Charmander",
+            "Entei",
+            "Charizard"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-77",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:speCAGJxF",
+          "time_evidence": "2026-12-11T18:47:32.80+09:00",
+          "created_utc": "2026-12-11T09:47:32.800Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/77",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为炎帝喷火龙稳定性来自多条启动路径：没有火恐龙可用洞窟与贴片，没有炎帝也能用小火龙进化火恐龙击倒呱呱泡蛙。",
+          "exclusion_reason": null,
+          "species": [
+            "Entei",
+            "Charizard",
+            "Charmander",
+            "Charmeleon",
+            "Froakie"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Charmeleon",
+      "slug": "charmeleon",
+      "player_question": "火恐龙在炎帝缺席时的替代进攻与后继喷火龙启动",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/charmeleon",
+      "new_source_ids": [
+        "1796904556-66",
+        "1796904556-77"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-66",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:qtvcgu2q0",
+          "time_evidence": "2026-12-11T16:52:34.62+09:00",
+          "created_utc": "2026-12-11T07:52:34.620Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/66",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为快速击倒水君可断其后续，但炎帝被击倒后，超级喷火龙仍可能借贴片、火恐龙及满充迅速启动。",
+          "exclusion_reason": null,
+          "species": [
+            "Suicune",
+            "Entei",
+            "Charizard",
+            "Charmeleon"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-77",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:speCAGJxF",
+          "time_evidence": "2026-12-11T18:47:32.80+09:00",
+          "created_utc": "2026-12-11T09:47:32.800Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/77",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "认为炎帝喷火龙稳定性来自多条启动路径：没有火恐龙可用洞窟与贴片，没有炎帝也能用小火龙进化火恐龙击倒呱呱泡蛙。",
+          "exclusion_reason": null,
+          "species": [
+            "Entei",
+            "Charizard",
+            "Charmander",
+            "Charmeleon",
+            "Froakie"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Camerupt",
+      "slug": "camerupt",
+      "player_question": "超级喷火驼后排狙击条件及稳定性",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/camerupt",
+      "new_source_ids": [
+        "1796904556-55"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-55",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:QVwJl7iA0",
+          "time_evidence": "2026-12-11T13:33:30.86+09:00",
+          "created_utc": "2026-12-11T04:33:30.860Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/55",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "推荐超级喷火驼作为能在运气合适时狙击后排的选项。",
+          "exclusion_reason": null,
+          "species": [
+            "Camerupt"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Squirtle",
+      "slug": "squirtle",
+      "player_question": "杰尼龟水壶是否能抑制炎帝第二回合120伤害",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/squirtle",
+      "new_source_ids": [
+        "1796904556-38"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-38",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:TeqFWJb00",
+          "time_evidence": "2026-12-11T11:57:41.57+09:00",
+          "created_utc": "2026-12-11T02:57:41.570Z",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/38",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "考虑加入杰尼龟水壶，目标是阻止炎帝最快第二回合打出120伤害。",
+          "exclusion_reason": null,
+          "species": [
+            "Squirtle",
+            "Entei"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    },
+    {
+      "species": "Chandelure",
+      "slug": "chandelure",
+      "player_question": "花舞鸟水晶灯火灵对铃铛响甲贺忍蛙的具体对局优势",
+      "registry_missing": true,
+      "directory_status": "已读取两页线上目录的部分行及当前源码注册目录；目标页HTTP与目录全量缺项尚未独立确认",
+      "status": "待复核；非正式选题",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/oricorio",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chandelure",
+      "new_source_ids": [
+        "922173"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "922173",
+          "parent_thread_id": "922173",
+          "kind": "post",
+          "author": "프키먼",
+          "time_evidence": "2026-12-11T16:03:44+09:00",
+          "created_utc": "2026-12-11T07:03:44.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T10:08:29.315Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173&page=3",
+          "evidence": "铃铛响甲贺忍蛙实测遇到花舞鸟水晶灯火灵与胡帕，两连败；作为具体对局反馈。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Oricorio",
+            "Chandelure",
+            "Hoopa"
+          ],
+          "verification_method": "第一方原生目录链接点击并核正文、署名、KST时间；未核图片或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "counts_for_topic_gate": true
+        }
+      ]
+    }
+  ],
+  "priority_species": [
+    "Mantyke",
+    "Pichu",
+    "Chingling",
+    "Froakie",
+    "Frogadier",
+    "Charmander",
+    "Charmeleon",
+    "Camerupt",
+    "Squirtle",
+    "Chandelure"
+  ],
+  "audit": {
+    "limitations": [
+      "韩国目录覆盖不完整；原生分页较直达链接新，部分直接目录缓存滞后。",
+      "5ch同一串多位作者独立回复，不夸大讨论根；部分楼层重复作者但具体事实不同。",
+      "未核图片、评论及跨平台同源；Reddit和note搜索未获得当期合格原文；YouTube RSS、Bluesky及PocketMads未完成。",
+      "上期topics.json已读；当前注册目录已读，站内目录部分行已读，物种目标页HTTP与目录完整缺页未核。",
+      "5ch的52单楼链接读取失败，整串已核；77单楼打开成功。"
+    ],
+    "previous_topics": "radar-feed/runs/2026-12-11-095625-cloud/topics.json",
+    "registry": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+    "directories": [
+      "https://pokemontcgpocket.app/en/deck/pokemon",
+      "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+    ],
+    "history_evidence_files_reviewed": 21
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12-095554-cloud",
+  "window": {
+    "start": "2026-12-09T09:55:54+08:00",
+    "end": "2026-12-12T09:55:54+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-12T02:08:35.185Z",
+  "minimum": 5,
+  "candidates": [
+    {
+      "slug": "chingling",
+      "zh": "铃铛响",
+      "species": "Chingling",
+      "ja": "リーシャン",
+      "priority": 1,
+      "title": "铃铛响道具锁：糖果进化轴与胡帕对局如何取舍",
+      "player_question": "铃铛响甲贺忍蛙克制神奇糖果，但遇胡帕和花舞鸟水晶灯火灵时为何仍会失利？",
+      "intent": "道具封锁及对局选择",
+      "decision": "先制作B1-109卡面及双铃铛响基准牌表模块，再按不同主轴和对局组织封锁收益与失败条件；不把单人败局当总体胜率。",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/eec800121f3a2f651b197e5959110c98b91de816/data/pokemon-decks",
+        "checked_at": "2026-12-12T02:08:35.185Z",
+        "method": "两种完整目录及源码65个物种注册项均缺；目标URL读取失败不是404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+          "note": "本轮核读20张基准含双B1-109；208份样本中190份携带该卡，数据窗11月11日至12月5日，页面12月11日更新。"
+        }
+      ],
+      "page_gap": "现有单套牌表不同于跨主轴道具锁指南。",
+      "history_status": "复核延续；对胡帕和花舞鸟水晶灯火灵的对局限制",
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-9",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+          "author": "ID:DWQd4LVy0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-10T18:05:33.630Z",
+          "time_evidence": "2026-12-11T03:05:33.63+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙道具锁影响自己的牌组，认为炎帝喷火龙道具使用促成反制需求。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+          "window_slice": "24-48h",
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "first_seen_at": "2026-12-11T02:08:10.211Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-46",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+          "author": "ID:5QxfpOAg0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-11T03:58:38.140Z",
+          "time_evidence": "2026-12-11T12:58:38.14+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "依赖神奇糖果的进化牌组面对铃铛响很不利。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+          "window_slice": "0-24h",
+          "species": [
+            "Chingling"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922173",
+          "parent_thread_id": "922173",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+          "author": "프키먼 (price73**)",
+          "kind": "post",
+          "community": "pokemontcgpocket",
+          "created_utc": "2026-12-11T07:03:44.000Z",
+          "time_evidence": "2026-12-11T16:03:44+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙遇花舞鸟水晶灯火灵与胡帕，两连败。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "0-24h",
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Oricorio",
+            "Chandelure",
+            "Hoopa"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922161",
+          "parent_thread_id": "922161",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+          "author": "ㅇㅇ (pasta98**)",
+          "kind": "post",
+          "community": "pokemontcgpocket",
+          "created_utc": "2026-12-11T06:36:16.000Z",
+          "time_evidence": "2026-12-11T15:36:16+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "七夕青鸟甲贺忍蛙改超级甲贺忍蛙，早用赤日撤退锁、水能量使普通甲贺忍蛙可攻；失去睡眠且伤害上限较低，未核QR。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "0-24h",
+          "species": [
+            "Altaria",
+            "Greninja",
+            "Frogadier",
+            "Chingling"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        }
+      ]
+    }
+  ],
+  "evidence_records": [
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-9",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+      "author": "ID:DWQd4LVy0",
+      "kind": "reply",
+      "community": "poke ★65",
+      "created_utc": "2026-12-10T18:05:33.630Z",
+      "time_evidence": "2026-12-11T03:05:33.63+09:00",
+      "publication_time_precision": "centisecond",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙道具锁影响自己的牌组，认为炎帝喷火龙道具使用促成反制需求。",
+      "exclusion_reason": null,
+      "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+      "window_slice": "24-48h",
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "first_seen_at": "2026-12-11T02:08:10.211Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-46",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+      "author": "ID:5QxfpOAg0",
+      "kind": "reply",
+      "community": "poke ★65",
+      "created_utc": "2026-12-11T03:58:38.140Z",
+      "time_evidence": "2026-12-11T12:58:38.14+09:00",
+      "publication_time_precision": "centisecond",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "依赖神奇糖果的进化牌组面对铃铛响很不利。",
+      "exclusion_reason": null,
+      "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+      "window_slice": "0-24h",
+      "species": [
+        "Chingling"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "922173",
+      "parent_thread_id": "922173",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+      "author": "프키먼 (price73**)",
+      "kind": "post",
+      "community": "pokemontcgpocket",
+      "created_utc": "2026-12-11T07:03:44.000Z",
+      "time_evidence": "2026-12-11T16:03:44+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙遇花舞鸟水晶灯火灵与胡帕，两连败。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+      "window_slice": "0-24h",
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Oricorio",
+        "Chandelure",
+        "Hoopa"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "922161",
+      "parent_thread_id": "922161",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+      "author": "ㅇㅇ (pasta98**)",
+      "kind": "post",
+      "community": "pokemontcgpocket",
+      "created_utc": "2026-12-11T06:36:16.000Z",
+      "time_evidence": "2026-12-11T15:36:16+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "七夕青鸟甲贺忍蛙改超级甲贺忍蛙，早用赤日撤退锁、水能量使普通甲贺忍蛙可攻；失去睡眠且伤害上限较低，未核QR。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+      "window_slice": "0-24h",
+      "species": [
+        "Altaria",
+        "Greninja",
+        "Frogadier",
+        "Chingling"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    }
+  ]
+}

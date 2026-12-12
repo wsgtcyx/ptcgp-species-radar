@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-12",
+  "run_id": "2026-12-12-095554-cloud",
+  "generated_at": "2026-12-12T02:08:35.185Z",
+  "window": {
+    "start": "2026-12-09T09:55:54+08:00",
+    "end": "2026-12-12T09:55:54+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 32,
+    "eligible_sources": 32,
+    "actually_opened_unique_originals": 42,
+    "actually_opened_count_basis": "仅逐条登记原文下界",
+    "reviewed_unique_urls": 42,
+    "verified_parent_thread_count": 11,
+    "verified_unique_authors": 24,
+    "maximum_root_contribution": 22,
+    "latest_24h_confirmed": 28,
+    "per_platform_eligible": {
+      "dcinside": 10,
+      "5ch": 22,
+      "reddit": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "pocketmads": 0,
+      "note": 0,
+      "x": null
+    },
+    "slices": {
+      "0-24h": 28,
+      "24-48h": 4,
+      "48-72h": 0
+    },
+    "newly_discovered_eligible_count": 11,
+    "prior_links_reverified_count": 21,
+    "first_discovery_scope": "仅已配对的历史档案稳定ID；非全历史首次",
+    "first_discovery_delay_median": null,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "source_diversity_insufficient": false,
+    "shortfall": 118,
+    "qualified_count": 1,
+    "candidate_count": 1,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 4,
+    "usable_count": 80,
+    "usable_checked_this_run": 32,
+    "usable_retained_count": 48,
+    "usable_root_count": 47,
+    "usable_counts": {
+      "usable": 80,
+      "checked_this_run": 32,
+      "retained": 48,
+      "roots": 47
+    },
+    "usable_goal_met": false,
+    "usable_shortfall": 70,
+    "history_path": "radar-feed/runs/2026-12-12-095554-cloud/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-12-095554-cloud/evidence.json",
+    "usable_path": "radar-feed/runs/2026-12-12-095554-cloud/usable.json",
+    "topics_path": "radar-feed/runs/2026-12-12-095554-cloud/topics.json",
+    "previous_qualified_run_id": "2026-12-06-124354-cloud"
+  },
+  "summary": {
+    "message": "本轮直读32/150，独立根11/10；可用80/150（直读32，留存48）；缺页物种1/5。整体未达标。"
+  },
+  "source_coverage": [
+    {
+      "platform": "dcinside",
+      "eligible": 10,
+      "reviewed_unique_urls": 14,
+      "actually_opened_unique_originals": 14,
+      "note": "目录1、2、3、6、10、14、15、20、25、30页抽查；40、46页失败，未确认72h下界"
+    },
+    {
+      "platform": "5ch",
+      "eligible": 22,
+      "reviewed_unique_urls": 25,
+      "actually_opened_unique_originals": 25,
+      "note": "★65分段及★64抽查；未全量审核"
+    },
+    {
+      "platform": "reddit",
+      "eligible": 0,
+      "reviewed_unique_urls": 3,
+      "actually_opened_unique_originals": 3,
+      "note": "三条正文原发时间失证"
+    },
+    {
+      "platform": "youtube",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "目录发现，未核视频正文"
+    },
+    {
+      "platform": "bluesky",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "未取得当期原文"
+    },
+    {
+      "platform": "pocketmads",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "可见feed最新12月4日过窗"
+    },
+    {
+      "platform": "note",
+      "eligible": 0,
+      "reviewed_unique_urls": 0,
+      "actually_opened_unique_originals": 0,
+      "note": "无合格正文"
+    },
+    {
+      "platform": "x",
+      "eligible": null,
+      "reviewed_unique_urls": null,
+      "actually_opened_unique_originals": null,
+      "note": "未查"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "chingling",
+      "zh": "铃铛响",
+      "species": "Chingling",
+      "ja": "リーシャン",
+      "priority": 1,
+      "title": "铃铛响道具锁：糖果进化轴与胡帕对局如何取舍",
+      "player_question": "铃铛响甲贺忍蛙克制神奇糖果，但遇胡帕和花舞鸟水晶灯火灵时为何仍会失利？",
+      "intent": "道具封锁及对局选择",
+      "decision": "先制作B1-109卡面及双铃铛响基准牌表模块，再按不同主轴和对局组织封锁收益与失败条件；不把单人败局当总体胜率。",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/eec800121f3a2f651b197e5959110c98b91de816/data/pokemon-decks",
+        "checked_at": "2026-12-12T02:08:35.185Z",
+        "method": "两种完整目录及源码65个物种注册项均缺；目标URL读取失败不是404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 65,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/mega-altaria-ex-b1-greninja-a1",
+          "note": "本轮核读20张基准含双B1-109；208份样本中190份携带该卡，数据窗11月11日至12月5日，页面12月11日更新。"
+        }
+      ],
+      "page_gap": "现有单套牌表不同于跨主轴道具锁指南。",
+      "history_status": "复核延续；对胡帕和花舞鸟水晶灯火灵的对局限制",
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-9",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+          "author": "ID:DWQd4LVy0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-10T18:05:33.630Z",
+          "time_evidence": "2026-12-11T03:05:33.63+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙道具锁影响自己的牌组，认为炎帝喷火龙道具使用促成反制需求。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+          "window_slice": "24-48h",
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Entei",
+            "Charizard"
+          ],
+          "first_seen_at": "2026-12-11T02:08:10.211Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-46",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+          "author": "ID:5QxfpOAg0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-11T03:58:38.140Z",
+          "time_evidence": "2026-12-11T12:58:38.14+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "依赖神奇糖果的进化牌组面对铃铛响很不利。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+          "window_slice": "0-24h",
+          "species": [
+            "Chingling"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922173",
+          "parent_thread_id": "922173",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+          "author": "프키먼 (price73**)",
+          "kind": "post",
+          "community": "pokemontcgpocket",
+          "created_utc": "2026-12-11T07:03:44.000Z",
+          "time_evidence": "2026-12-11T16:03:44+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙遇花舞鸟水晶灯火灵与胡帕，两连败。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "0-24h",
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Oricorio",
+            "Chandelure",
+            "Hoopa"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922161",
+          "parent_thread_id": "922161",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+          "author": "ㅇㅇ (pasta98**)",
+          "kind": "post",
+          "community": "pokemontcgpocket",
+          "created_utc": "2026-12-11T06:36:16.000Z",
+          "time_evidence": "2026-12-11T15:36:16+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "七夕青鸟甲贺忍蛙改超级甲贺忍蛙，早用赤日撤退锁、水能量使普通甲贺忍蛙可攻；失去睡眠且伤害上限较低，未核QR。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "0-24h",
+          "species": [
+            "Altaria",
+            "Greninja",
+            "Frogadier",
+            "Chingling"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "mode": "this_run",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "counts_for_topic_gate": true
+        }
+      ]
+    }
+  ],
+  "editorial_actions": [
+    {
+      "species": "Suicune",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/suicune",
+      "status": "已覆盖",
+      "player_question": "水君搭戟脊龙古剑豹还是甲贺忍蛙？",
+      "existing_section": "Distinguish the Stage 2 partners before choosing a route",
+      "decision": "已有戟脊龙供能与甲贺忍蛙伤害路线；无需重复建页，个人实战局限可继续补证。",
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-110",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/110",
+          "author": "ID:qtvcgu2q0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-11T12:42:29.380Z",
+          "time_evidence": "2026-12-11T21:42:29.38+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "水君更偏好搭戟脊龙古剑豹，曾因甲贺忍蛙进化及供能过慢而输。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+          "window_slice": "0-24h",
+          "species": [
+            "Suicune",
+            "Baxcalibur",
+            "Chien-Pao",
+            "Greninja"
+          ],
+          "first_seen_at": "2026-12-11T18:02:52.935Z"
+        }
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "species": "Mantyke",
+      "slug": "mantyke",
+      "zh": "小球飞鱼",
+      "player_question": "超梦供能与低HP开局风险",
+      "status": "缺第二独立根证明相同编辑角度"
+    },
+    {
+      "species": "Pichu",
+      "slug": "pichu",
+      "zh": "皮丘",
+      "player_question": "超梦皮丘与花舞鸟替代路线",
+      "status": "缺足够独立实证"
+    },
+    {
+      "species": "Ogerpon",
+      "slug": "ogerpon",
+      "zh": "厄诡椪",
+      "player_question": "草系反制睡眠",
+      "status": "仍主要是同一公开作者"
+    },
+    {
+      "species": "Shuckle",
+      "slug": "shuckle",
+      "zh": "壶壶",
+      "player_question": "蜂女王搭档的硬币稳定性",
+      "status": "缺第二作者和根"
+    },
+    {
+      "species": "Froakie",
+      "slug": "froakie",
+      "zh": "呱呱泡蛙",
+      "player_question": "起手撤退与炎帝节奏",
+      "status": "日本单串为主，韩国支援卡问题不足以证明独立页区别"
+    },
+    {
+      "species": "Charmander",
+      "slug": "charmander",
+      "zh": "小火龙",
+      "player_question": "进化卡手备选启动",
+      "status": "喷火龙已有攻略，缺独立页差异实证"
+    },
+    {
+      "species": "Porygon-Z",
+      "slug": "porygon-z",
+      "zh": "多边兽Z",
+      "player_question": "卡牌版本选择",
+      "status": "缺第二独立根"
+    },
+    {
+      "species": "Slowking",
+      "slug": "slowking",
+      "zh": "呆呆王",
+      "player_question": "蝶结萌虻蜂蜜增伤",
+      "status": "缺第二根"
+    },
+    {
+      "species": "Bombirdier",
+      "slug": "bombirdier",
+      "zh": "下石鸟",
+      "player_question": "起手与辅助位取舍",
+      "status": "三首恶龙已有相关攻略"
+    }
+  ],
+  "topic_evidence_records": [
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-9",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/9",
+      "author": "ID:DWQd4LVy0",
+      "kind": "reply",
+      "community": "poke ★65",
+      "created_utc": "2026-12-10T18:05:33.630Z",
+      "time_evidence": "2026-12-11T03:05:33.63+09:00",
+      "publication_time_precision": "centisecond",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙道具锁影响自己的牌组，认为炎帝喷火龙道具使用促成反制需求。",
+      "exclusion_reason": null,
+      "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+      "window_slice": "24-48h",
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Entei",
+        "Charizard"
+      ],
+      "first_seen_at": "2026-12-11T02:08:10.211Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "5ch",
+      "source_id": "1796904556-46",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+      "author": "ID:5QxfpOAg0",
+      "kind": "reply",
+      "community": "poke ★65",
+      "created_utc": "2026-12-11T03:58:38.140Z",
+      "time_evidence": "2026-12-11T12:58:38.14+09:00",
+      "publication_time_precision": "centisecond",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "依赖神奇糖果的进化牌组面对铃铛响很不利。",
+      "exclusion_reason": null,
+      "verification_method": "第一方整串分段定位楼层并核对正文、ID、JST",
+      "window_slice": "0-24h",
+      "species": [
+        "Chingling"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "922173",
+      "parent_thread_id": "922173",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+      "author": "프키먼 (price73**)",
+      "kind": "post",
+      "community": "pokemontcgpocket",
+      "created_utc": "2026-12-11T07:03:44.000Z",
+      "time_evidence": "2026-12-11T16:03:44+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "铃铛响甲贺忍蛙遇花舞鸟水晶灯火灵与胡帕，两连败。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+      "window_slice": "0-24h",
+      "species": [
+        "Chingling",
+        "Greninja",
+        "Oricorio",
+        "Chandelure",
+        "Hoopa"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    },
+    {
+      "platform": "dcinside",
+      "source_id": "922161",
+      "parent_thread_id": "922161",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922161",
+      "author": "ㅇㅇ (pasta98**)",
+      "kind": "post",
+      "community": "pokemontcgpocket",
+      "created_utc": "2026-12-11T06:36:16.000Z",
+      "time_evidence": "2026-12-11T15:36:16+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-12T02:08:35.185Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "七夕青鸟甲贺忍蛙改超级甲贺忍蛙，早用赤日撤退锁、水能量使普通甲贺忍蛙可攻；失去睡眠且伤害上限较低，未核QR。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+      "window_slice": "0-24h",
+      "species": [
+        "Altaria",
+        "Greninja",
+        "Frogadier",
+        "Chingling"
+      ],
+      "first_seen_at": "2026-12-11T10:08:29.315Z",
+      "mode": "this_run",
+      "origin_run_id": "2026-12-12-095554-cloud",
+      "counts_for_topic_gate": true
+    }
+  ],
+  "topics_generated_at": "2026-12-12T02:08:35.185Z",
+  "audit": {
+    "tool_release": "fa0ba1b9d5a05377cecffb651f517cd20fa90f75",
+    "history_head": "6a8d7d5f7458706dd42a61bb80c4df2411203885",
+    "as_of": "2026-12-12T02:08:35.185Z",
+    "history_archive_audit": [
+      {
+        "run_id": "2026-12-12-015903-cloud-intake",
+        "report_git_blob": "834bc313ed115143283a378debb28a3ec740c399",
+        "evidence_git_blob": "70f93d93ed15b90e2045f6139a8e70b811493149",
+        "original_reviewed": 27,
+        "declared_eligible": 12,
+        "stored_records": 27,
+        "stored_eligible": 12,
+        "intake": true,
+        "adapted_reviewed": null,
+        "net_retained": 6,
+        "invalid": 2,
+        "duplicate": 4,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-11-180346-cloud-intake",
+        "report_git_blob": "b6c2c3e823f91eb68472ce8fcc8ea9d72dcda32a",
+        "evidence_git_blob": "a0bf2b80a7f1bf17cbebb803a854d65cfeadb6e1",
+        "original_reviewed": 37,
+        "declared_eligible": 24,
+        "stored_records": 37,
+        "stored_eligible": 24,
+        "intake": true,
+        "adapted_reviewed": null,
+        "net_retained": 11,
+        "invalid": 0,
+        "duplicate": 13,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-11-095625-cloud",
+        "report_git_blob": "9dda279299bd096caac9fd0361e411b8dfe5d018",
+        "evidence_git_blob": "31459d0cf0173f93a56dbc9e2dab4483edf15c40",
+        "original_reviewed": 40,
+        "declared_eligible": 14,
+        "stored_records": 40,
+        "stored_eligible": 14,
+        "intake": false,
+        "adapted_reviewed": null,
+        "net_retained": 11,
+        "invalid": 0,
+        "duplicate": 3,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-11-015853-cloud-intake",
+        "report_git_blob": "9f072bdb139eb37758d0136858c8b69deb3a35a0",
+        "evidence_git_blob": "3403026ccec3651e1cc10ef1e29f4050a31960fe",
+        "original_reviewed": 22,
+        "declared_eligible": 6,
+        "stored_records": 6,
+        "stored_eligible": 6,
+        "intake": true,
+        "adapted_reviewed": 6,
+        "net_retained": 0,
+        "invalid": 3,
+        "duplicate": 3,
+        "accepted": true
+      },
+      {
+        "run_id": "2026-12-10-175938-cloud-intake",
+        "report_git_blob": "98defcb73cac5d2ce1252cc65d7a8fb47dcf8101",
+        "evidence_git_blob": "589722c1db413aa95efa7f3aabf060536af13485",
+        "original_reviewed": 15,
+        "stored_records": 4,
+        "declared_eligible": 4,
+        "stored_eligible": 4,
+        "intake": true,
+        "adapted_reviewed": 4,
+        "accepted": true,
+        "invalid": 0,
+        "duplicate": 1,
+        "net_retained": 3,
+        "method": "同一固定HEAD此前逐档读取配对；仅转录已通过原窗与本窗时间及原生链接检查的行，未重读原文"
+      },
+      {
+        "run_id": "2026-12-10-101024-cloud",
+        "report_git_blob": "b86c994caebd298ef1270eb266ee448b5184bba4",
+        "evidence_git_blob": "35de818fce47c6cda01a5ed3ca3a31e8e09d966d",
+        "original_reviewed": 38,
+        "stored_records": 38,
+        "declared_eligible": 21,
+        "stored_eligible": 21,
+        "intake": false,
+        "adapted_reviewed": null,
+        "accepted": true,
+        "invalid": 10,
+        "duplicate": 4,
+        "net_retained": 7,
+        "method": "同一固定HEAD此前逐档读取配对；仅转录已通过原窗与本窗时间及原生链接检查的行，未重读原文"
+      },
+      {
+        "run_id": "2026-12-10-015507-cloud-intake",
+        "report_git_blob": "a7a38a9b440d7aa156e96c7991047206bc5d2b2e",
+        "evidence_git_blob": "e0e83bd8de5a4cc69e87d1c1148f2bff764e3de7",
+        "original_reviewed": 32,
+        "stored_records": 13,
+        "declared_eligible": 13,
+        "stored_eligible": 13,
+        "intake": true,
+        "adapted_reviewed": 13,
+        "accepted": true,
+        "invalid": 2,
+        "duplicate": 6,
+        "net_retained": 5,
+        "method": "同一固定HEAD此前逐档读取配对；仅转录已通过原窗与本窗时间及原生链接检查的行，未重读原文"
+      },
+      {
+        "run_id": "2026-12-09-180321-cloud-intake",
+        "report_git_blob": "72b7a8d07f4c294f4edb1522b10ec68a243cd478",
+        "evidence_git_blob": "425cfa0987fa2836794818eacefd10cfc6cc51d3",
+        "original_reviewed": 32,
+        "stored_records": 14,
+        "declared_eligible": 14,
+        "stored_eligible": 14,
+        "intake": true,
+        "adapted_reviewed": 14,
+        "accepted": true,
+        "invalid": 7,
+        "duplicate": 2,
+        "net_retained": 5,
+        "method": "同一固定HEAD此前逐档读取配对；仅转录已通过原窗与本窗时间及原生链接检查的行，未重读原文"
+      },
+      {
+        "run_id": "2026-12-09-100034-cloud",
+        "report_git_blob": "e4c7425dd710e96ca01223788efb448d19c79bf1",
+        "evidence_git_blob": "84e97f4a05cec624cdfabb6e03091006b051f074",
+        "original_reviewed": 32,
+        "stored_records": 32,
+        "declared_eligible": 11,
+        "stored_eligible": 11,
+        "intake": false,
+        "adapted_reviewed": null,
+        "accepted": true,
+        "invalid": 11,
+        "duplicate": 0,
+        "net_retained": 0,
+        "method": "同一固定HEAD此前逐档读取配对；仅转录已通过原窗与本窗时间及原生链接检查的行，未重读原文"
+      }
+    ],
+    "identity_time_conflicts": [],
+    "site_checks": {
+      "registry_sha": "eec800121f3a2f651b197e5959110c98b91de816",
+      "public_directory_pages": 4,
+      "public_species_per_sort": 65,
+      "sitemap_status": null,
+      "missing_target_http_status": null
+    },
+    "limitations": [
+      "Python直连两域DNS失败；未执行原采集器或Python校验器，采用原生网页工具及保守JS复核。",
+      "首轮九档合并达到编排调用上限；重试分段保留原始配对SHA，旧五档仅转录先前实际读取已核行；未完整比对跨平台同源及最早发现时间。",
+      "近期两个增量档含全部审核行，走完整档正常校验，而非仅合格行兼容；其余按适用的scope兼容。",
+      "日韩未全量审核，登记量低于计划；网页原文时间为首方显示，verified_at为实际核读后的登记时间。",
+      "公网初次读取失败。"
+    ]
+  }
+}

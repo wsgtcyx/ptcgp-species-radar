@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-14-020354-cloud-intake",
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-13T18:05:44.091Z",
+  "window": {
+    "start": "2026-12-11T02:03:54.228+08:00",
+    "end": "2026-12-14T02:03:54.228+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "history_commit": "8ca573b6cf238c7ecc2d921c4f870130db52da89",
+    "window_frozen_at": "2026-12-14T02:03:54.228+08:00",
+    "priority_since": "2026-12-13T15:56:44.739+08:00",
+    "source_collection": "DCInside及5ch第一方原文；Reddit目录和note搜索未取得合格原文",
+    "verified_at_basis": "本轮实际读取后登记时刻"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 7,
+    "eligible_sources": 7,
+    "actually_opened_unique_originals": 23,
+    "actually_opened_count_basis": "本轮逐行登记的直接原文下界，5ch逐楼计",
+    "reviewed_unique_urls": 23,
+    "verified_parent_thread_count": 1,
+    "verified_unique_authors": 7,
+    "maximum_root_contribution": 7,
+    "latest_24h_confirmed": 7,
+    "per_platform_eligible": {
+      "dcinside": 0,
+      "5ch": 7,
+      "pocketmads": 0,
+      "reddit": 0,
+      "note": 0,
+      "youtube": 0,
+      "bluesky": 0
+    },
+    "slices": {
+      "0-24h": 7,
+      "24-48h": 0,
+      "48-72h": 0
+    },
+    "new_id_count": 7,
+    "newly_discovered_eligible_count": 7,
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "最近增量档、正式日报证据和topics；非全历史核验；新楼号281以后",
+    "quality_gate": "incomplete",
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 143,
+    "qualified_count": 0,
+    "candidate_count": 0,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 5,
+    "history_path": "radar-feed/runs/2026-12-14-020354-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-14-020354-cloud-intake/evidence.json"
+  },
+  "candidates": [],
+  "watchlist": [
+    {
+      "species": "Ogerpon",
+      "slug": "ogerpon",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "认为加入厄诡椪可能导致起手只有厄诡椪，作者称这经常成为败因。；使用含厄诡椪构筑时，观察到部分对手忘记总计五个能量可造成120伤害。；认为厄诡椪适合魔幻假面喵这种低能量草系主攻，可兼任攻击手；除非异常状态环境重新盛行，否则较难投入。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/venusaur",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/ogerpon",
+      "new_source_ids": [
+        "1796904556-291",
+        "1796904556-295",
+        "1796904556-296"
+      ],
+      "prior_source_ids": [
+        "922582"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-291",
+          "parent_thread_id": "1796904556",
+          "author": "ID:ykANBDQt0",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/291",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-13T23:50:41.23+09:00",
+          "created_utc": "2026-12-13T14:50:41.230Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为加入厄诡椪可能导致起手只有厄诡椪，作者称这经常成为败因。",
+          "species": [
+            "Ogerpon"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-295",
+          "parent_thread_id": "1796904556",
+          "author": "ID:i+trbTqn0",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/295",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-14T01:34:02.75+09:00",
+          "created_utc": "2026-12-13T16:34:02.750Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "使用含厄诡椪构筑时，观察到部分对手忘记总计五个能量可造成120伤害。",
+          "species": [
+            "Ogerpon"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-296",
+          "parent_thread_id": "1796904556",
+          "author": "ID:WXWCmnP00",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/296",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-14T02:03:39.06+09:00",
+          "created_utc": "2026-12-13T17:03:39.060Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为厄诡椪适合魔幻假面喵这种低能量草系主攻，可兼任攻击手；除非异常状态环境重新盛行，否则较难投入。",
+          "species": [
+            "Ogerpon",
+            "Meowscarada"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922582",
+          "parent_thread_id": "922582",
+          "kind": "post",
+          "author": "ㅇㅇ (spoon92**)",
+          "time_evidence": "2026-12-12T00:59:07+09:00",
+          "created_utc": "2026-12-11T15:59:07.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-11T18:02:52.935Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922582",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922582&page=1",
+          "evidence": "作者观察拖回合睡眠牌组增多，提出用厄诡椪应对。",
+          "exclusion_reason": null,
+          "species": [
+            "Ogerpon"
+          ],
+          "verification_method": "第一方目录原生标题点击并核公开署名、KST原发与正文；未核附图或评论",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-11T18:02:52.935Z",
+          "counts_for_topic_gate": true,
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Meowscarada",
+      "slug": "meowscarada",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "认为厄诡椪适合魔幻假面喵这种低能量草系主攻，可兼任攻击手；除非异常状态环境重新盛行，否则较难投入。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/sceptile",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/meowscarada",
+      "new_source_ids": [
+        "1796904556-296"
+      ],
+      "prior_source_ids": [],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-296",
+          "parent_thread_id": "1796904556",
+          "author": "ID:WXWCmnP00",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/296",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-14T02:03:39.06+09:00",
+          "created_utc": "2026-12-13T17:03:39.060Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为厄诡椪适合魔幻假面喵这种低能量草系主攻，可兼任攻击手；除非异常状态环境重新盛行，否则较难投入。",
+          "species": [
+            "Ogerpon",
+            "Meowscarada"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        }
+      ]
+    },
+    {
+      "species": "Vaporeon",
+      "slug": "vaporeon",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "针对喷火龙多的环境、询问非ex构筑的玩家，建议戟脊龙搭配水伊布。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/baxcalibur",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/vaporeon",
+      "new_source_ids": [
+        "1796904556-281"
+      ],
+      "prior_source_ids": [],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-281",
+          "parent_thread_id": "1796904556",
+          "author": "ID:Tl/JVnElM",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/281",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-13T19:12:38.12+09:00",
+          "created_utc": "2026-12-13T10:12:38.120Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "针对喷火龙多的环境、询问非ex构筑的玩家，建议戟脊龙搭配水伊布。",
+          "species": [
+            "Baxcalibur",
+            "Vaporeon",
+            "Charizard"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        }
+      ]
+    },
+    {
+      "species": "Moltres",
+      "slug": "moltres",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "比较梦幻ex的130HP和火焰鸟ex的140HP，认为后者在当前环境更难被一击击倒。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/charizard",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/moltres",
+      "new_source_ids": [
+        "1796904556-290"
+      ],
+      "prior_source_ids": [],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-290",
+          "parent_thread_id": "1796904556",
+          "author": "ID:m/X45OOz0",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/290",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-13T23:34:44.65+09:00",
+          "created_utc": "2026-12-13T14:34:44.650Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "比较梦幻ex的130HP和火焰鸟ex的140HP，认为后者在当前环境更难被一击击倒。",
+          "species": [
+            "Mew",
+            "Moltres"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        }
+      ]
+    },
+    {
+      "species": "Chingling",
+      "slug": "chingling",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "上期已提出，补证观察，不计新增",
+      "player_question": "认为纯非ex对炎帝喷火龙难打，建议超级超梦X或铃铛响甲贺忍蛙路线。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/greninja",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/chingling",
+      "new_source_ids": [
+        "1796904556-283"
+      ],
+      "prior_source_ids": [
+        "1796904556-46",
+        "922173",
+        "922838"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-283",
+          "parent_thread_id": "1796904556",
+          "author": "ID:pj52GnbL0",
+          "kind": "reply",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/283",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "time_evidence": "2026-12-13T20:04:23.19+09:00",
+          "created_utc": "2026-12-13T11:04:23.190Z",
+          "verified_at": "2026-12-13T18:05:44.091Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "认为纯非ex对炎帝喷火龙难打，建议超级超梦X或铃铛响甲贺忍蛙路线。",
+          "species": [
+            "Entei",
+            "Charizard",
+            "Mewtwo",
+            "Chingling",
+            "Greninja"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST时间及正文；单楼回读未成功",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T18:05:44.091Z"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-46",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/46",
+          "author": "ID:5QxfpOAg0",
+          "kind": "reply",
+          "community": "poke ★65",
+          "created_utc": "2026-12-11T03:58:38.140Z",
+          "time_evidence": "2026-12-11T12:58:38.14+09:00",
+          "publication_time_precision": "centisecond",
+          "verified_at": "2026-12-13T02:07:31.240Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "依赖神奇糖果的进化构筑面对铃铛响不利。",
+          "exclusion_reason": null,
+          "verification_method": "第一方整串分段逐楼直读、署名与JST",
+          "species": [
+            "Chingling"
+          ],
+          "counts_for_topic_gate": true,
+          "window_slice": "24-48h",
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "origin_run_id": "2026-12-13-095658-cloud",
+          "mode": "retained_prior_not_reopened"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922173",
+          "parent_thread_id": "922173",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922173",
+          "author": "프키먼 (price73**)",
+          "kind": "post",
+          "community": "pokemontcgpocket",
+          "created_utc": "2026-12-11T07:03:44.000Z",
+          "time_evidence": "2026-12-11T16:03:44+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T02:08:35.185Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "铃铛响甲贺忍蛙遇花舞鸟水晶灯火灵与胡帕，两连败。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "24-48h",
+          "species": [
+            "Chingling",
+            "Greninja",
+            "Oricorio",
+            "Chandelure",
+            "Hoopa"
+          ],
+          "first_seen_at": "2026-12-11T10:08:29.315Z",
+          "origin_run_id": "2026-12-12-095554-cloud",
+          "mode": "retained_prior_not_reopened",
+          "counts_for_topic_gate": true
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "922838",
+          "parent_thread_id": "922838",
+          "kind": "post",
+          "author": "포케포케첫비상 (span53**)",
+          "time_evidence": "2026-12-12T18:10:16+09:00",
+          "created_utc": "2026-12-12T09:10:16.000Z",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-12T10:06:24.690Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922838",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=922838&page=1",
+          "evidence": "铃铛响甲贺忍蛙个人实测7胜3负、曾五连胜；用作者称为 아이 방 的卡位代替宝可梦通信，报告抽到其称为 행알 的卡更快，并可干扰对手场面。未核附图。",
+          "exclusion_reason": null,
+          "species": [
+            "Chingling",
+            "Greninja"
+          ],
+          "verification_method": "第一方目录原生链接点击核对正文、署名、KST；未核图",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-12T10:06:24.690Z",
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-12-180019-cloud-intake",
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Caterpie",
+      "slug": "caterpie",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "两张铁甲蛹卡手时如何修复起手，第二位作者及独立根待补。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/butterfree",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/caterpie",
+      "new_source_ids": [],
+      "prior_source_ids": [
+        "923378"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "923378",
+          "parent_thread_id": "923378",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923378",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923378&page=3",
+          "author": "ㅇㅇ (pjy015**)",
+          "kind": "post",
+          "time_evidence": "2026-12-13T17:14:26+09:00",
+          "created_utc": "2026-12-13T08:14:26.000Z",
+          "verified_at": "2026-12-13T10:00:46.646Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "绿毛虫起手但手里两张铁甲蛹，用模仿少女改善手牌，随后完成封锁。构筑问点是进化卡卡手时的抽牌修复。",
+          "species": [
+            "Caterpie",
+            "Metapod"
+          ],
+          "verification_method": "第一方目录原生链接正文、公开署名、KST时间；未核附图及评论",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T10:00:46.646Z",
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Metapod",
+      "slug": "metapod",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "中间进化件比例与模仿少女是否能解决卡手，同一根不算第二证据。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/butterfree",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/metapod",
+      "new_source_ids": [],
+      "prior_source_ids": [
+        "923378"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "923378",
+          "parent_thread_id": "923378",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923378",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923378&page=3",
+          "author": "ㅇㅇ (pjy015**)",
+          "kind": "post",
+          "time_evidence": "2026-12-13T17:14:26+09:00",
+          "created_utc": "2026-12-13T08:14:26.000Z",
+          "verified_at": "2026-12-13T10:00:46.646Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "绿毛虫起手但手里两张铁甲蛹，用模仿少女改善手牌，随后完成封锁。构筑问点是进化卡卡手时的抽牌修复。",
+          "species": [
+            "Caterpie",
+            "Metapod"
+          ],
+          "verification_method": "第一方目录原生链接正文、公开署名、KST时间；未核附图及评论",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T10:00:46.646Z",
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Happiny",
+      "slug": "happiny",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "小福蛋花舞鸟组合的琉琪亚卡位及对花舞鸟镜像的条件。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/oricorio",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/happiny",
+      "new_source_ids": [],
+      "prior_source_ids": [
+        "923410"
+      ],
+      "sources": [
+        {
+          "platform": "dcinside",
+          "source_id": "923410",
+          "parent_thread_id": "923410",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923410",
+          "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923410&page=3",
+          "author": "아머까오",
+          "kind": "post",
+          "time_evidence": "2026-12-13T17:40:23+09:00",
+          "created_utc": "2026-12-13T08:40:23.000Z",
+          "verified_at": "2026-12-13T10:00:46.646Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "作者复盘遇到小福蛋与花舞鸟组合击败花舞鸟，认为琉琪亚的表现不错；仅计作者对局观察，不计对手为独立作者。",
+          "species": [
+            "Happiny",
+            "Oricorio"
+          ],
+          "verification_method": "第一方目录原生链接正文、公开署名、KST时间；未核附图及评论",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-13T10:00:46.646Z",
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Carvanha",
+      "slug": "carvanha",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "先攻利牙鱼用米可利立即进化的承伤与压缩取舍；补独立根。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/sharpedo",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/carvanha",
+      "new_source_ids": [],
+      "prior_source_ids": [
+        "1796904556-205",
+        "1796904556-199",
+        "1796904556-210"
+      ],
+      "sources": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-205",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:7KtGnAhK01212",
+          "time_evidence": "2026-12-12T20:00:16.00+09:00",
+          "created_utc": "2026-12-12T11:00:16.000Z",
+          "verified_at": "2026-12-12T18:01:28.833Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/205",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "利牙鱼起手讨论中，作者根据对手手牌决定是否使用模仿少女；若对方为小球飞鱼供能路线可考虑博士，但更倾向米可利压缩后再用博士。",
+          "species": [
+            "Carvanha",
+            "Sharpedo",
+            "Mantyke"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-12T18:01:28.833Z",
+          "mode": "retained_prior_not_reopened"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-199",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:/yc48wxsH1212",
+          "time_evidence": "2026-12-12T19:19:08.20+09:00",
+          "created_utc": "2026-12-12T10:19:08.200Z",
+          "verified_at": "2026-12-12T18:01:28.833Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/199",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "询问先攻利牙鱼在战斗场且手有米可利时，是否应该立即进化巨牙鲨。",
+          "species": [
+            "Carvanha",
+            "Sharpedo"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-12T18:01:28.833Z",
+          "mode": "retained_prior_not_reopened"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-210",
+          "parent_thread_id": "1796904556",
+          "kind": "reply",
+          "author": "ID:8gdBlOMUr1212",
+          "time_evidence": "2026-12-12T20:38:41.50+09:00",
+          "created_utc": "2026-12-12T11:38:41.500Z",
+          "verified_at": "2026-12-12T18:01:28.833Z",
+          "directly_opened": true,
+          "eligible": true,
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/210",
+          "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/l50",
+          "evidence": "米可利早进化会让巨牙鲨下一回合直接承伤，作者询问是否代价过高。与199楼不同公开ID，但同一串，不能算第二独立根。",
+          "species": [
+            "Sharpedo",
+            "Carvanha"
+          ],
+          "verification_method": "第一方最新50楼逐行核楼号、公开ID、JST原发时间及正文",
+          "exclusion_reason": null,
+          "counts_for_topic_gate": true,
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-12T18:01:28.833Z",
+          "mode": "retained_prior_not_reopened"
+        }
+      ]
+    },
+    {
+      "species": "Squirtle",
+      "slug": "squirtle",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "六尾遇快攻时是否让杰尼龟先承伤；新牌表时间待证。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/squirtle",
+      "new_source_ids": [],
+      "prior_source_ids": [],
+      "sources": []
+    },
+    {
+      "species": "Vulpix",
+      "slug": "vulpix",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "阿罗拉六尾起手与后排进化路线，能否不用小球飞鱼；时间待证。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/vulpix",
+      "new_source_ids": [],
+      "prior_source_ids": [],
+      "sources": []
+    },
+    {
+      "species": "Tyrogue",
+      "slug": "tyrogue",
+      "registry_missing": true,
+      "directory_status": "本轮两页线上目录及65个注册物种均未列出；未独立核目标HTTP",
+      "status": "待复核，不计正式选题",
+      "player_question": "与基础快拳郎和飞腿郎关系；预览推测观察，不进入正式门槛。",
+      "comparison_url": "https://pokemontcgpocket.app/en/deck/pokemon/lucario",
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/tyrogue",
+      "new_source_ids": [],
+      "prior_source_ids": [],
+      "sources": []
+    }
+  ],
+  "summary": {
+    "message": "本轮新增7条、1根，不代表正式日报达标。"
+  },
+  "editorial_actions": [],
+  "audit": {
+    "limitations": [
+      "韩国最新目录原生点击缓存错配，改为目录已见ID的标准详情页并核对；中间时段未完整覆盖",
+      "5ch单楼链接回读失败；同一讨论串为1根",
+      "仅对照最近增量及日报，未完成全历史及跨平台同源去重",
+      "Reddit目录缓存旧、note结果不相关，Bluesky、YouTube RSS、PocketMads本轮未完成核读",
+      "未核图片、评论、目标HTTP；未测试日报导入"
+    ],
+    "prior_topics": [
+      "mantyke",
+      "chingling"
+    ],
+    "registry_source": "https://github.com/wsgtcyx/tcgp/tree/HEAD/data/pokemon-decks",
+    "directory_urls": [
+      "https://pokemontcgpocket.app/en/deck/pokemon",
+      "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+    ],
+    "reviewed_direct_original_count": 23
+  }
+}

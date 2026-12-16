@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-16-100157-cloud",
+  "report_date": "2026-12-16",
+  "generated_at": "2026-12-16T02:08:32.188Z",
+  "window": {
+    "start": "2026-12-13T02:01:57Z",
+    "end": "2026-12-16T02:01:57Z",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 14,
+    "eligible_sources": 14,
+    "actually_opened_unique_originals": 37,
+    "actually_opened_count_basis": "仅登记的原文下界；其余浏览未逐条计数",
+    "reviewed_unique_urls": 37,
+    "verified_parent_thread_count": 2,
+    "verified_unique_authors": 14,
+    "maximum_root_contribution": 13,
+    "latest_24h_confirmed": 1,
+    "slices": {
+      "0-24h": 1,
+      "24-48h": 2,
+      "48-72h": 11,
+      "unresolved": 0
+    },
+    "per_platform_eligible": {
+      "5ch": 13,
+      "dcinside": 1,
+      "pocketmads": 0,
+      "reddit": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "note": 0,
+      "x": null
+    },
+    "newly_discovered_eligible_count": 0,
+    "prior_links_reverified_count": 14,
+    "first_discovery_scope": "八份近期历史配对档",
+    "first_discovery_delay_median": null,
+    "coverage_met": false,
+    "quality_gate": "failed",
+    "source_diversity_insufficient": true,
+    "shortfall": 136,
+    "qualified_count": 1,
+    "candidate_count": 1,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "candidate_shortfall": 4,
+    "usable_count": 49,
+    "usable_checked_this_run": 14,
+    "usable_retained_count": 35,
+    "usable_root_count": 30,
+    "usable_counts": {
+      "usable": 49,
+      "checked_this_run": 14,
+      "retained": 35,
+      "roots": 30
+    },
+    "usable_goal_met": false,
+    "usable_shortfall": 101,
+    "history_path": "radar-feed/runs/2026-12-16-100157-cloud/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-16-100157-cloud/evidence.json",
+    "usable_path": "radar-feed/runs/2026-12-16-100157-cloud/usable.json",
+    "topics_path": "radar-feed/runs/2026-12-16-100157-cloud/topics.json",
+    "previous_qualified_run_id": "2026-12-06-124354-cloud"
+  },
+  "summary": {
+    "message": "本轮直读合格14、可用49、独立根2、选题1，整体未达标。"
+  },
+  "source_coverage": [
+    {
+      "platform": "5ch",
+      "opened": 20,
+      "eligible": 13,
+      "note": "当前★65分段直读，登记下界，未全量逐楼审核"
+    },
+    {
+      "platform": "dcinside",
+      "opened": 15,
+      "eligible": 1,
+      "note": "第1–18页部分目录和真实链接点击，20/30/40/46页读取失败，未达72小时边界；大量新包与收藏讨论。"
+    },
+    {
+      "platform": "pocketmads",
+      "opened": 2,
+      "eligible": 0,
+      "note": "日期上下界跨窗"
+    },
+    {
+      "platform": "reddit",
+      "opened": 0,
+      "eligible": 0,
+      "note": "目录缓存较旧，无可靠本窗构筑"
+    },
+    {
+      "platform": "youtube",
+      "opened": 0,
+      "eligible": 0,
+      "note": "目录检索未取得原视频可核实正文"
+    },
+    {
+      "platform": "bluesky",
+      "opened": 0,
+      "eligible": 0,
+      "note": "检索无合格原文"
+    },
+    {
+      "platform": "note",
+      "opened": 0,
+      "eligible": 0,
+      "note": "检索无合格原文"
+    },
+    {
+      "platform": "x",
+      "opened": null,
+      "eligible": null,
+      "note": "未查"
+    }
+  ],
+  "candidates": [
+    {
+      "slug": "shuckle",
+      "zh": "壶壶",
+      "species": "Shuckle",
+      "ja": "ツボツボ",
+      "title": "壶壶ex：投币伤害、减伤与蜂女王构筑风险",
+      "player_question": "壶壶ex与蜂女王搭配时，如何面对攻击波动与无视减伤的对手？",
+      "intent": "构筑选择与对局风险",
+      "decision": "先整理A4-021的120HP、减伤20、三次投币每次正面20伤害，再对照两名玩家的风险反馈，比较蜂女王搭配、无视减伤对局及伤害波动。原帖卡面和图中牌表未核，不推定完整牌表、胜率或连续投币发生于同一攻击。",
+      "history_status": "复核延续",
+      "priority": 1,
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/shuckle",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/vespiquen",
+          "note": "本轮读到87/93份赛事牌表属于蜂女王壶壶ex路线；独立页应从壶壶的防御和随机伤害出发，不复制蜂女王攻略。"
+        },
+        {
+          "url": "https://pokemontcgpocket.app/en/card/A4-021",
+          "note": "本轮核实卡面：120HP、减伤20、三枚硬币每正面20伤害。"
+        }
+      ],
+      "page_gap": "缺少按壶壶物种汇总的构筑决策与对局限制",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+        "checked_at": "2026-12-16T02:08:32.188Z",
+        "method": "两种排序各两页共67个入口均缺，源码67个物种目录也缺；目标URL读取失败，非404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "platform": "dcinside",
+          "community": "pokemontcgpocket",
+          "kind": "post",
+          "source_id": "924004",
+          "parent_thread_id": "924004",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924004",
+          "author": "아길레온 (audience65**)",
+          "created_utc": "2026-12-14T08:02:35.000Z",
+          "time_evidence": "2026-12-14T17:02:35+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-15T02:05:52.198Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "实战对手壶壶连续六次正面击倒单首龙下石鸟，自己的壶壶未能击倒铃铛响。",
+          "exclusion_reason": null,
+          "verification_method": "原生目录标题点击，第一方作者、KST、正文；图未核",
+          "window_slice": "0-24h",
+          "species": [
+            "Shuckle",
+            "Deino",
+            "Bombirdier",
+            "Chingling"
+          ],
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-15-100022-cloud",
+          "mode": "retained",
+          "first_seen_at": "2026-12-14T10:00:02.124Z"
+        },
+        {
+          "platform": "dcinside",
+          "community": "pokemontcgpocket",
+          "kind": "post",
+          "source_id": "923809",
+          "parent_thread_id": "923809",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923809",
+          "author": "내일의나는오늘의나보다낫기를 (president**)",
+          "created_utc": "2026-12-13T23:45:36.000Z",
+          "time_evidence": "2026-12-14T08:45:36+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-14T02:06:34.471Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "首场蜂女王壶壶遇无视效果的壶壶对局并取胜，具体对局复盘。",
+          "exclusion_reason": null,
+          "verification_method": "第一方原帖正文、公开署名及KST；图片未核",
+          "window_slice": "0-24h",
+          "species": [
+            "Vespiquen",
+            "Shuckle"
+          ],
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-14-095758-cloud",
+          "mode": "retained",
+          "first_seen_at": "2026-12-14T02:06:34.471Z"
+        }
+      ]
+    }
+  ],
+  "editorial_actions": [],
+  "watchlist": [
+    {
+      "species": "Ogerpon",
+      "zh": "厄诡椪",
+      "reason": "日本实战为同一根；PocketMads 12/13保守时间区间跨窗，第二独立根待补",
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/291",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/295",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/296",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/310"
+      ]
+    },
+    {
+      "species": "Mantyke",
+      "zh": "小球飞鱼",
+      "reason": "旧PocketMads原发区间跨窗；韩国实战仍留存，缺第二独立根",
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924262"
+      ]
+    },
+    {
+      "species": "Chingling",
+      "zh": "铃铛响",
+      "reason": "12/12实战过窗，日本建议非实测；韩国排位仍有证据，需第二独立实战根",
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923968"
+      ]
+    },
+    {
+      "species": "Ninetales",
+      "zh": "九尾",
+      "reason": "原始牌表日期区间跨窗，需新作者"
+    }
+  ],
+  "topic_evidence_records": [
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "924004",
+      "parent_thread_id": "924004",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924004",
+      "author": "아길레온 (audience65**)",
+      "created_utc": "2026-12-14T08:02:35.000Z",
+      "time_evidence": "2026-12-14T17:02:35+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-15T02:05:52.198Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "实战对手壶壶连续六次正面击倒单首龙下石鸟，自己的壶壶未能击倒铃铛响。",
+      "exclusion_reason": null,
+      "verification_method": "原生目录标题点击，第一方作者、KST、正文；图未核",
+      "window_slice": "0-24h",
+      "species": [
+        "Shuckle",
+        "Deino",
+        "Bombirdier",
+        "Chingling"
+      ],
+      "counts_for_topic_gate": true,
+      "origin_run_id": "2026-12-15-100022-cloud",
+      "mode": "retained",
+      "first_seen_at": "2026-12-14T10:00:02.124Z"
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "923809",
+      "parent_thread_id": "923809",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=923809",
+      "author": "내일의나는오늘의나보다낫기를 (president**)",
+      "created_utc": "2026-12-13T23:45:36.000Z",
+      "time_evidence": "2026-12-14T08:45:36+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-14T02:06:34.471Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "首场蜂女王壶壶遇无视效果的壶壶对局并取胜，具体对局复盘。",
+      "exclusion_reason": null,
+      "verification_method": "第一方原帖正文、公开署名及KST；图片未核",
+      "window_slice": "0-24h",
+      "species": [
+        "Vespiquen",
+        "Shuckle"
+      ],
+      "counts_for_topic_gate": true,
+      "origin_run_id": "2026-12-14-095758-cloud",
+      "mode": "retained",
+      "first_seen_at": "2026-12-14T02:06:34.471Z"
+    }
+  ],
+  "topics_generated_at": "2026-12-16T02:08:32.188Z",
+  "limitations": [
+    "Python DNS 5ch EAI_AGAIN，DCInside探测超时；无适配器网页回调，未执行固定版Python验证器，采用JS保守复算。",
+    "未完成计划180–220条候选原文审核；韩站未抵72小时边界，日本未全量逐楼登记。",
+    "历史按原始双档复核，未全面校验跨平台转载或全部别名；新增按八档比较非全历史。",
+    "壶壶原文本轮重新访问失败，按当前窗内已核历史原文留存，未计直读。目标URL读取失败不是404。"
+  ]
+}

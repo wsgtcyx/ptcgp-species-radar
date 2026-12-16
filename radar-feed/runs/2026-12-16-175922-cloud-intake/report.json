@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-16-175922-cloud-intake",
+  "report_date": "2026-12-16",
+  "generated_at": "2026-12-16T10:02:10.310Z",
+  "window": {
+    "start": "2026-12-13T17:59:22+08:00",
+    "end": "2026-12-16T17:59:22+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "base_commit": "0c4d70b80c262405f2a2c40f260dc8f70eca22e8",
+    "prior_daily": "2026-12-16-100157-cloud"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 20,
+    "eligible_sources": 20,
+    "actually_opened_unique_originals": 28,
+    "actually_opened_count_basis": "逐条登记的新ID原文下界，非全量浏览",
+    "reviewed_unique_urls": 28,
+    "verified_parent_thread_count": 12,
+    "verified_unique_authors": 18,
+    "maximum_root_contribution": 9,
+    "quality_gate": "failed",
+    "coverage_met": false,
+    "source_diversity_insufficient": false,
+    "shortfall": 130,
+    "per_platform_eligible": {
+      "dcinside": 11,
+      "5ch": 9,
+      "pocketmads": 0,
+      "reddit": 0,
+      "note": 0,
+      "bluesky": 0,
+      "youtube": null,
+      "x": null
+    },
+    "newly_discovered_eligible_count": 20,
+    "new_id_count": 28,
+    "latest_24h_confirmed": 20,
+    "slices": {
+      "0-24h": 20,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "最新正式日报、4个增量档及49条可用池；非全历史",
+    "candidate_count": 0,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "history_path": "radar-feed/runs/2026-12-16-175922-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-16-175922-cloud-intake/evidence.json"
+  },
+  "candidates": [],
+  "watchlist": [
+    {
+      "species": "Jirachi",
+      "zh": "基拉祈",
+      "reason": "逼换、单核及撤回反制",
+      "player_question": "逼换、单核及撤回反制",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/mew",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926348",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926305",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/512",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/536",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/574",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/621",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/624"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Ditto",
+      "zh": "百变怪",
+      "reason": "配基拉祈且对手不撤退的条件",
+      "player_question": "配基拉祈且对手不撤退的条件",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/mew",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926348"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Eelektross",
+      "zh": "麻麻鳗鱼王",
+      "reason": "二阶进化成本及电系大针蜂搭配",
+      "player_question": "二阶进化成本及电系大针蜂搭配",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/magnezone",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925412",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925404"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Beedrill",
+      "zh": "大针蜂",
+      "reason": "电系版本搭配麻麻鳗鱼王",
+      "player_question": "电系版本搭配麻麻鳗鱼王",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/pikachu",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925412"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Piplup",
+      "zh": "波加曼",
+      "reason": "稳定性及火狐狸一击",
+      "player_question": "稳定性及火狐狸一击",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/sharpedo",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925456",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926318",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/579"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Fennekin",
+      "zh": "火狐狸",
+      "reason": "限定战起手承伤",
+      "player_question": "限定战起手承伤",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/579"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Staryu",
+      "zh": "海星星",
+      "reason": "50HP版本选择",
+      "player_question": "50HP版本选择",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926280"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Starmie",
+      "zh": "宝石海星",
+      "reason": "三能量启动与一阶段收益",
+      "player_question": "三能量启动与一阶段收益",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926318",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926287",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926280",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/605",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/607"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Delphox",
+      "zh": "妖火红狐",
+      "reason": "实战差异化与中间进化卡位",
+      "player_question": "实战差异化与中间进化卡位",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Braixen",
+      "zh": "长尾火狐",
+      "reason": "普通及超级妖火红狐进化路径",
+      "player_question": "普通及超级妖火红狐进化路径",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Mantyke",
+      "zh": "小球飞鱼",
+      "reason": "海边场地与供能位",
+      "player_question": "海边场地与供能位",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/mewtwo",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926281",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926275"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Ariados",
+      "zh": "阿利多斯",
+      "reason": "基拉祈限制撤退辅助",
+      "player_question": "基拉祈限制撤退辅助",
+      "gap_status": "本轮线上两页及日报固定源码注册表未列出；目标URL未测，非404",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/c64a070b4eed17bba27137a1ac1c3a5ff0ac7dd2/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/mew",
+          "note": "后续可比较的现有物种页，不代表已经证明匹配"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/536"
+      ],
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    }
+  ],
+  "source_coverage": [
+    {
+      "platform": "dcinside",
+      "eligible": 11,
+      "opened": 17,
+      "note": "原生目录与原帖底部链接批读"
+    },
+    {
+      "platform": "5ch",
+      "eligible": 9,
+      "opened": 11,
+      "note": "原生全串分段读取，单根"
+    },
+    {
+      "platform": "pocketmads",
+      "eligible": 0,
+      "opened": 0,
+      "note": "检索未得本窗可用原文"
+    },
+    {
+      "platform": "reddit",
+      "eligible": 0,
+      "opened": 0,
+      "note": "检索未得本窗可用原文"
+    },
+    {
+      "platform": "note",
+      "eligible": 0,
+      "opened": 0,
+      "note": "检索未得本窗可用原文"
+    },
+    {
+      "platform": "bluesky",
+      "eligible": 0,
+      "opened": 0,
+      "note": "检索未得本窗可用原文"
+    },
+    {
+      "platform": "youtube",
+      "eligible": null,
+      "opened": null,
+      "note": "未执行"
+    },
+    {
+      "platform": "x",
+      "eligible": null,
+      "opened": null,
+      "note": "未执行"
+    }
+  ],
+  "limitations": [
+    "DC目录缓存不同步，早间及下午抽样未覆盖整个时段；5ch分段读取仅登记相关楼，非全部楼；单楼规范URL独立访问失败。",
+    "历史去重范围为最新日报、4个增量档和可用池，未全历史及跨平台同源全面核验。",
+    "Reddit、note、Bluesky、PocketMads检索无本窗合格结果，YouTube RSS未执行；未核附图和评论。",
+    "站内目录缓存排序变化，注册表为本期日报固定提交；未检查目标URL实际HTTP状态，观察对象均不计正式选题。",
+    "理论及具体询问不计正式选题门槛；日报导入未执行。"
+  ],
+  "summary": {
+    "message": "增量严格合格20条、12根；不代表正式日报达标。"
+  },
+  "editorial_actions": [],
+  "topic_evidence_records": [
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "926287",
+      "parent_thread_id": "926287",
+      "author": "ㅇㅇ (sidewalk76**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926287",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926287&page=2",
+      "time_evidence": "2026-12-16T17:36:29+09:00",
+      "evidence": "超级宝石海星对炎帝喷火龙：作者认为即使炎帝带进化奇石或披风也可一击击倒，普通喷火龙亦可；前提是活到三能量。",
+      "species": [
+        "Starmie",
+        "Entei",
+        "Charizard"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "verification_method": "原生标题点击第一方原帖，署名、KST、正文；未核图片及评论",
+      "created_utc": "2026-12-16T08:36:29.000Z",
+      "verified_at": "2026-12-16T10:02:10.310Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "preview_or_theory": false,
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T10:02:10.310Z",
+      "origin_run_id": "2026-12-16-175922-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "926279",
+      "parent_thread_id": "926279",
+      "author": "ㅇㅇ (someone82**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279&page=2",
+      "time_evidence": "2026-12-16T17:30:44+09:00",
+      "evidence": "在随机匹配专家级实战可赢，但超级妖火红狐难与超级火焰鸡区分；作者认为长尾火狐是关键区别，需进一步开发该中间进化位。完整牌表未核图。",
+      "species": [
+        "Delphox",
+        "Braixen",
+        "Blaziken"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "verification_method": "原生标题点击第一方原帖，署名、KST、正文；未核图片及评论",
+      "created_utc": "2026-12-16T08:30:44.000Z",
+      "verified_at": "2026-12-16T10:02:10.310Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "preview_or_theory": false,
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T10:02:10.310Z",
+      "origin_run_id": "2026-12-16-175922-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "ポケモン＠5ch掲示板",
+      "kind": "reply",
+      "source_id": "1796904556-605",
+      "parent_thread_id": "1796904556",
+      "author": "ID:m82YuL390",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/605",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-16T13:38:16.94+09:00",
+      "evidence": "认为超级宝石海星一阶段比超级水箭龟二阶段快，自己未见水箭龟的额外后排狙击发挥作用。",
+      "species": [
+        "Starmie",
+        "Blastoise"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "verification_method": "第一方★65完整串分段直读楼号、公开ID、JST与正文；单楼链接未独立核实",
+      "created_utc": "2026-12-16T04:38:16.940Z",
+      "verified_at": "2026-12-16T10:02:10.310Z",
+      "directly_opened": true,
+      "publication_time_precision": "fractional_second",
+      "preview_or_theory": false,
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T10:02:10.310Z",
+      "origin_run_id": "2026-12-16-175922-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "ポケモン＠5ch掲示板",
+      "kind": "reply",
+      "source_id": "1796904556-607",
+      "parent_thread_id": "1796904556",
+      "author": "ID:Xowv5wHh0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/607",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-16T13:51:33.75+09:00",
+      "evidence": "本人常用新普通水箭龟搭配超级水箭龟，实际偶尔打出后排狙击，但从未被对手打出；因此不认为与超级宝石海星存在单纯强弱关系。",
+      "species": [
+        "Blastoise",
+        "Starmie"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "verification_method": "第一方★65完整串分段直读楼号、公开ID、JST与正文；单楼链接未独立核实",
+      "created_utc": "2026-12-16T04:51:33.750Z",
+      "verified_at": "2026-12-16T10:02:10.310Z",
+      "directly_opened": true,
+      "publication_time_precision": "fractional_second",
+      "preview_or_theory": false,
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T10:02:10.310Z",
+      "origin_run_id": "2026-12-16-175922-cloud-intake",
+      "previously_recorded": false
+    }
+  ]
+}

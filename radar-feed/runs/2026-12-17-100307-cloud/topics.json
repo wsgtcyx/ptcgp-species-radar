@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-17-100307-cloud",
+  "window": {
+    "start": "2026-12-14T02:03:07Z",
+    "end": "2026-12-17T02:03:07Z",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "generated_at": "2026-12-17T02:11:52Z",
+  "minimum": 5,
+  "candidates": [
+    {
+      "slug": "lugia",
+      "zh": "洛奇亚",
+      "species": "Lugia",
+      "ja": "ルギア",
+      "title": "洛奇亚ex：单份核心还是冰砌鹅过渡？",
+      "player_question": "只有一张洛奇亚ex和一张波加曼ex能否构筑？冰砌鹅、水君是否需要？",
+      "intent": "具体构筑选择",
+      "decision": "先比较新手实际租借牌组与单洛奇亚单波加曼的自由对战体验；对照官方租借20张清单，明确不是排位胜率，并比较旧A4凤王路线。C2-079卡面独立页读取失败，发布前补核攻击条件。",
+      "history_status": "本期补入",
+      "priority": 1,
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/lugia",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/tools/deck-finder/legend-of-the-silver-ocean-solo-2026-12",
+          "note": "现有官方租借牌组含双洛奇亚、双波加曼、一冰砌鹅；独立页解释减配和跨版本选择。"
+        },
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/ho-oh-ex-lugia-ex-a4",
+          "note": "现有旧A4凤王洛奇亚归档，非C2构筑。"
+        }
+      ],
+      "page_gap": "缺少按基础物种汇总的跨构筑决策",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/ff879a48f13fb8912d460eed7631fe72f93a80db/data/pokemon-decks",
+        "checked_at": "2026-12-17T02:11:52Z",
+        "method": "两种排序各两页，67个入口及当前67个源码目录均缺；目标URL工具不可访问，不当404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "platform": "5ch",
+          "community": "ポケモン＠5ch掲示板",
+          "kind": "reply",
+          "source_id": "1796904556-700",
+          "parent_thread_id": "1796904556",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/700",
+          "author": "ID:tPVWHUE70",
+          "created_utc": "2026-12-16T12:04:35.560Z",
+          "time_evidence": "2026-12-16T21:04:35.56+09:00",
+          "publication_time_precision": "fractional_second",
+          "verified_at": "2026-12-17T02:11:52Z",
+          "directly_opened": true,
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "evidence": "实际尝试只放一张洛奇亚和一张波加曼，认为意外可用；后续同作者701称自由对战获胜，未独立计数。",
+          "exclusion_reason": null,
+          "verification_method": "第一方串内逐楼直读",
+          "species": [
+            "Lugia",
+            "Piplup"
+          ],
+          "origin_run_id": "2026-12-17-100307-cloud",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-16T18:05:40.777Z",
+          "previously_recorded": true,
+          "mode": "this_run"
+        },
+        {
+          "platform": "dcinside",
+          "community": "pokemontcgpocket",
+          "kind": "post",
+          "source_id": "926785",
+          "parent_thread_id": "926785",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926785",
+          "author": "포갤러（匿名）",
+          "created_utc": "2026-12-16T16:00:30.000Z",
+          "time_evidence": "2026-12-17T01:00:30+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-17T02:11:52Z",
+          "directly_opened": true,
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "evidence": "新手实际使用租借牌组，观察冰砌鹅让运转较顺，询问能否只带洛奇亚ex和波加曼ex，或与水君ex组合。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录标题点击、作者、KST和正文；图未核",
+          "species": [
+            "Lugia",
+            "Eiscue",
+            "Piplup",
+            "Suicune"
+          ],
+          "origin_run_id": "2026-12-17-100307-cloud",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-16T18:05:40.777Z",
+          "previously_recorded": true,
+          "mode": "this_run"
+        }
+      ]
+    },
+    {
+      "slug": "mantyke",
+      "zh": "小球飞鱼",
+      "species": "Mantyke",
+      "ja": "タマンタ",
+      "title": "小球飞鱼：超梦供能与海边场地卡位",
+      "player_question": "小球飞鱼能否帮助超梦快速达到三能量，何时需要场地？",
+      "intent": "具体构筑选择",
+      "decision": "整理两位玩家的实战观察，比较场地供能与起手卡位，注明一位提出的新宝石海星路线尚未实测；不推定完整牌表。",
+      "history_status": "本期补入",
+      "priority": 2,
+      "target_url": "https://pokemontcgpocket.app/en/deck/pokemon/mantyke",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/skarmory",
+          "note": "现有盔甲鸟页面23/25份赛事样本为小球飞鱼搭配（本轮读到的页面缓存，窗口11/15–12/11）。独立页聚焦超梦等其他供能目标。"
+        }
+      ],
+      "page_gap": "缺少按基础物种汇总的跨构筑决策",
+      "gap_check": {
+        "status": "missing",
+        "http_status": null,
+        "registry_missing": true,
+        "registry_url": "https://github.com/wsgtcyx/tcgp/tree/ff879a48f13fb8912d460eed7631fe72f93a80db/data/pokemon-decks",
+        "checked_at": "2026-12-17T02:11:52Z",
+        "method": "两种排序各两页，67个入口及当前67个源码目录均缺；目标URL工具不可访问，不当404。",
+        "directory_checks": [
+          {
+            "sort": "popular",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2"
+            ]
+          },
+          {
+            "sort": "name",
+            "missing": true,
+            "total_pages": 2,
+            "species_count": 67,
+            "pages": [
+              "https://pokemontcgpocket.app/en/deck/pokemon?sort=name",
+              "https://pokemontcgpocket.app/en/deck/pokemon?page=2&sort=name"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "platform": "dcinside",
+          "community": "pokemontcgpocket",
+          "kind": "post",
+          "source_id": "926486",
+          "parent_thread_id": "926486",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926486",
+          "author": "아머까오 (sixth17**)",
+          "created_utc": "2026-12-16T11:48:23.000Z",
+          "time_evidence": "2026-12-16T20:48:23+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-17T02:11:52Z",
+          "directly_opened": true,
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "evidence": "结合小球飞鱼超梦的三能量展开经验，提出波加曼和超级宝石海星路线可用海边场地减轻自伤，起手不佳时考虑水上滑板；新组合未实测。",
+          "exclusion_reason": null,
+          "verification_method": "第一方目录标题点击、作者、KST和正文；图未核",
+          "species": [
+            "Mantyke",
+            "Mewtwo",
+            "Piplup",
+            "Starmie"
+          ],
+          "origin_run_id": "2026-12-17-100307-cloud",
+          "window_slice": "0-24h",
+          "first_seen_at": "2026-12-17T02:11:52Z",
+          "previously_recorded": false,
+          "mode": "this_run"
+        },
+        {
+          "platform": "dcinside",
+          "community": "pokemontcgpocket",
+          "kind": "post",
+          "source_id": "924262",
+          "parent_thread_id": "924262",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924262",
+          "author": "Mysitc (fate**)",
+          "created_utc": "2026-12-14T13:23:22.000Z",
+          "time_evidence": "2026-12-14T22:23:22+09:00",
+          "publication_time_precision": "second",
+          "verified_at": "2026-12-15T02:05:52.198Z",
+          "directly_opened": true,
+          "eligible": true,
+          "evidence": "此前反感火恐龙补丁二回合60伤害；观察小球飞鱼超梦借场地二回合三能量160伤害，并提到可尔妮。",
+          "exclusion_reason": null,
+          "verification_method": "原生目录标题点击，第一方作者、KST、正文；图未核",
+          "window_slice": "0-24h",
+          "species": [
+            "Mantyke",
+            "Mewtwo",
+            "Charmeleon"
+          ],
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-15-100022-cloud",
+          "mode": "retained",
+          "first_seen_at": "2026-12-15T02:05:52.198Z"
+        }
+      ]
+    }
+  ],
+  "evidence_records": [
+    {
+      "platform": "5ch",
+      "community": "ポケモン＠5ch掲示板",
+      "kind": "reply",
+      "source_id": "1796904556-700",
+      "parent_thread_id": "1796904556",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/700",
+      "author": "ID:tPVWHUE70",
+      "created_utc": "2026-12-16T12:04:35.560Z",
+      "time_evidence": "2026-12-16T21:04:35.56+09:00",
+      "publication_time_precision": "fractional_second",
+      "verified_at": "2026-12-17T02:11:52Z",
+      "directly_opened": true,
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "evidence": "实际尝试只放一张洛奇亚和一张波加曼，认为意外可用；后续同作者701称自由对战获胜，未独立计数。",
+      "exclusion_reason": null,
+      "verification_method": "第一方串内逐楼直读",
+      "species": [
+        "Lugia",
+        "Piplup"
+      ],
+      "origin_run_id": "2026-12-17-100307-cloud",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T18:05:40.777Z",
+      "previously_recorded": true,
+      "mode": "this_run"
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "926785",
+      "parent_thread_id": "926785",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926785",
+      "author": "포갤러（匿名）",
+      "created_utc": "2026-12-16T16:00:30.000Z",
+      "time_evidence": "2026-12-17T01:00:30+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-17T02:11:52Z",
+      "directly_opened": true,
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "evidence": "新手实际使用租借牌组，观察冰砌鹅让运转较顺，询问能否只带洛奇亚ex和波加曼ex，或与水君ex组合。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录标题点击、作者、KST和正文；图未核",
+      "species": [
+        "Lugia",
+        "Eiscue",
+        "Piplup",
+        "Suicune"
+      ],
+      "origin_run_id": "2026-12-17-100307-cloud",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-16T18:05:40.777Z",
+      "previously_recorded": true,
+      "mode": "this_run"
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "926486",
+      "parent_thread_id": "926486",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926486",
+      "author": "아머까오 (sixth17**)",
+      "created_utc": "2026-12-16T11:48:23.000Z",
+      "time_evidence": "2026-12-16T20:48:23+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-17T02:11:52Z",
+      "directly_opened": true,
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "evidence": "结合小球飞鱼超梦的三能量展开经验，提出波加曼和超级宝石海星路线可用海边场地减轻自伤，起手不佳时考虑水上滑板；新组合未实测。",
+      "exclusion_reason": null,
+      "verification_method": "第一方目录标题点击、作者、KST和正文；图未核",
+      "species": [
+        "Mantyke",
+        "Mewtwo",
+        "Piplup",
+        "Starmie"
+      ],
+      "origin_run_id": "2026-12-17-100307-cloud",
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T02:11:52Z",
+      "previously_recorded": false,
+      "mode": "this_run"
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "924262",
+      "parent_thread_id": "924262",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924262",
+      "author": "Mysitc (fate**)",
+      "created_utc": "2026-12-14T13:23:22.000Z",
+      "time_evidence": "2026-12-14T22:23:22+09:00",
+      "publication_time_precision": "second",
+      "verified_at": "2026-12-15T02:05:52.198Z",
+      "directly_opened": true,
+      "eligible": true,
+      "evidence": "此前反感火恐龙补丁二回合60伤害；观察小球飞鱼超梦借场地二回合三能量160伤害，并提到可尔妮。",
+      "exclusion_reason": null,
+      "verification_method": "原生目录标题点击，第一方作者、KST、正文；图未核",
+      "window_slice": "0-24h",
+      "species": [
+        "Mantyke",
+        "Mewtwo",
+        "Charmeleon"
+      ],
+      "counts_for_topic_gate": true,
+      "origin_run_id": "2026-12-15-100022-cloud",
+      "mode": "retained",
+      "first_seen_at": "2026-12-15T02:05:52.198Z"
+    }
+  ]
+}

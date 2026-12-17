@@ -1,0 +1,1258 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-17-180308-cloud-intake",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17T10:11:39.302Z",
+  "window": {
+    "start": "2026-12-14T18:03:08+08:00",
+    "end": "2026-12-17T18:03:08+08:00",
+    "hours": 72,
+    "timezone": "Asia/Shanghai"
+  },
+  "scope": "定时增量取证",
+  "provenance": {
+    "scheduler_dispatched": true,
+    "prior_daily": "2026-12-17-100307-cloud",
+    "prior_intake": "2026-12-17-020202-cloud-intake",
+    "base_sha": "e31edbbba4a90bde7164a3f5f6552b2ce6755a6c",
+    "priority_start": "2026-12-17T00:03:07Z"
+  },
+  "reporting": {
+    "source_goal": 150,
+    "coverage_goal": 150,
+    "source_diversity_goal": 10,
+    "strict_eligible_count": 12,
+    "eligible_sources": 12,
+    "actually_opened_unique_originals": 34,
+    "actually_opened_count_basis": "逐条登记的14个DC正文与20个5ch楼；不含未登记浏览",
+    "reviewed_unique_urls": 34,
+    "verified_parent_thread_count": 5,
+    "verified_unique_authors": 10,
+    "maximum_root_contribution": 8,
+    "quality_gate": "failed",
+    "coverage_met": false,
+    "source_diversity_insufficient": true,
+    "shortfall": 138,
+    "per_platform_eligible": {
+      "dcinside": 4,
+      "5ch": 8,
+      "reddit": 0,
+      "youtube": 0,
+      "bluesky": 0,
+      "note": 0,
+      "pocketmads": 0,
+      "x": null
+    },
+    "newly_discovered_eligible_count": 12,
+    "new_id_count": 34,
+    "latest_24h_confirmed": 12,
+    "slices": {
+      "0-24h": 12,
+      "24-48h": 0,
+      "48-72h": 0,
+      "unresolved": 0
+    },
+    "prior_links_reverified_count": 0,
+    "first_discovery_scope": "12月13日起14份历史档及最新日报usable；非全历史",
+    "candidate_count": 0,
+    "qualified_count": 0,
+    "candidate_goal": 5,
+    "candidate_goal_met": false,
+    "history_path": "radar-feed/runs/2026-12-17-180308-cloud-intake/report.json",
+    "evidence_path": "radar-feed/runs/2026-12-17-180308-cloud-intake/evidence.json"
+  },
+  "candidates": [],
+  "watchlist": [
+    {
+      "species": "Eelektross",
+      "zh": "麻麻鳗鱼王",
+      "reason": "双二阶进化能否稳定达到200伤害；原版与超级版如何取舍？",
+      "player_question": "双二阶进化能否稳定达到200伤害；原版与超级版如何取舍？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/pawmot",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/772",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/789",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925412",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925404"
+      ],
+      "source_details": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-772",
+          "parent_thread_id": "1796904556",
+          "author": "ID:QAbDVy6ZH",
+          "created_utc": "2026-12-17T03:12:10.580Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/772",
+          "evidence": "持有两张麻麻鳗鱼王ex，考虑以超级版作诱饵，使用原版50加对手每个能量20的攻击方案，尚属构想。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-773",
+          "parent_thread_id": "1796904556",
+          "author": "ID:PKoJm2Co0",
+          "created_utc": "2026-12-17T03:28:13.730Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+          "evidence": "提出雷公配供能道具及能量转移的启动路线；认为再加入布拨进化线会导致两个二阶进化线并行、过度依赖抽牌。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-789",
+          "parent_thread_id": "1796904556",
+          "author": "ID:xHizf69a0",
+          "created_utc": "2026-12-17T05:09:49.310Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/789",
+          "evidence": "作者实用布拨与麻麻鳗鱼王双进化线，勉强达到200伤害但无法击倒对手超级进化，指出双线启动与伤害门槛问题。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "925412",
+          "parent_thread_id": "925412",
+          "author": "ㅇㅇ (drive30**)",
+          "created_utc": "2026-12-16T01:25:45.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925412",
+          "evidence": "询问麻麻鳗鱼王搭配电系大针蜂，相比皮卡丘看起来更好。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-16-175922-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "925404",
+          "parent_thread_id": "925404",
+          "author": "파괴수지원좀 (manifest25**)",
+          "created_utc": "2026-12-16T01:22:56.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925404",
+          "evidence": "询问二阶段超级进化麻麻鳗鱼王的强度是否足以补偿进化成本。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-16-175922-cloud-intake"
+        }
+      ],
+      "excluded_observations": [
+        {
+          "platform": "dcinside",
+          "source_id": "927232",
+          "parent_thread_id": "927232",
+          "author": "tcg (unclear16**)",
+          "created_utc": "2026-12-17T08:14:47.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927232",
+          "evidence": "麻麻鳗鱼王人气及外观讨论。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "new_source_count": 3,
+      "new_author_count": 3,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Pawmi",
+      "zh": "布拨",
+      "reason": "与麻麻鳗鱼王双进化线是否过重，捷拉奥拉能否简化？",
+      "player_question": "与麻麻鳗鱼王双进化线是否过重，捷拉奥拉能否简化？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/pawmot",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/776",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/789"
+      ],
+      "source_details": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-773",
+          "parent_thread_id": "1796904556",
+          "author": "ID:PKoJm2Co0",
+          "created_utc": "2026-12-17T03:28:13.730Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+          "evidence": "提出雷公配供能道具及能量转移的启动路线；认为再加入布拨进化线会导致两个二阶进化线并行、过度依赖抽牌。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-776",
+          "parent_thread_id": "1796904556",
+          "author": "ID:290xWPgYa",
+          "created_utc": "2026-12-17T03:54:38.630Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/776",
+          "evidence": "讨论卡娜莉在密勒顿体系的优势，倾向捷拉奥拉而非布拨路线；未提供完整牌表。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-789",
+          "parent_thread_id": "1796904556",
+          "author": "ID:xHizf69a0",
+          "created_utc": "2026-12-17T05:09:49.310Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/789",
+          "evidence": "作者实用布拨与麻麻鳗鱼王双进化线，勉强达到200伤害但无法击倒对手超级进化，指出双线启动与伤害门槛问题。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 3,
+      "new_author_count": 3,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Raikou",
+      "zh": "雷公",
+      "reason": "雷公供能加能量转移能否替代双进化线？",
+      "player_question": "雷公供能加能量转移能否替代双进化线？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/miraidon",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773"
+      ],
+      "source_details": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-773",
+          "parent_thread_id": "1796904556",
+          "author": "ID:PKoJm2Co0",
+          "created_utc": "2026-12-17T03:28:13.730Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+          "evidence": "提出雷公配供能道具及能量转移的启动路线；认为再加入布拨进化线会导致两个二阶进化线并行、过度依赖抽牌。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 1,
+      "new_author_count": 1,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Zeraora",
+      "zh": "捷拉奥拉",
+      "reason": "密勒顿卡娜莉体系中，捷拉奥拉与布拨如何取舍？",
+      "player_question": "密勒顿卡娜莉体系中，捷拉奥拉与布拨如何取舍？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/miraidon",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/776",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926722",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/689"
+      ],
+      "source_details": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-776",
+          "parent_thread_id": "1796904556",
+          "author": "ID:290xWPgYa",
+          "created_utc": "2026-12-17T03:54:38.630Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/776",
+          "evidence": "讨论卡娜莉在密勒顿体系的优势，倾向捷拉奥拉而非布拨路线；未提供完整牌表。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "author": "개닌개닌 (kbw**)",
+          "created_utc": "2026-12-16T15:12:51.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926722",
+          "parent_thread_id": "926722",
+          "evidence": "作者投入两张卡娜莉，精灵球搜小磁怪或密勒顿，先用卡娜莉以便三合一磁怪进化积能；捷拉奥拉一张、花舞鸟一张分别应对宝宝或承担过渡。",
+          "counts_for_topic_gate": true
+        },
+        {
+          "author": "ID:aiOw7LkSM",
+          "created_utc": "2026-12-16T10:40:58.130Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/689",
+          "parent_thread_id": "1796904556",
+          "evidence": "起手精灵球加卡娜莉可检索三张，捷拉奥拉展开有助于密勒顿。",
+          "counts_for_topic_gate": false
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 1,
+      "new_author_count": 1,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Piplup",
+      "zh": "波加曼",
+      "reason": "前排供能及袋兽搭配如何防娜姿；与既有水系路线相比是否稳定？",
+      "player_question": "前排供能及袋兽搭配如何防娜姿；与既有水系路线相比是否稳定？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/suicune",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927181",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/780",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925456",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924178",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924983"
+      ],
+      "source_details": [
+        {
+          "platform": "dcinside",
+          "source_id": "927181",
+          "parent_thread_id": "927181",
+          "author": "트루테일 (play72**)",
+          "created_utc": "2026-12-17T07:22:27.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927181",
+          "evidence": "作者分享自动专家级随机匹配的皮卡丘与咚咚鼠路线，观察对手频繁使用波加曼ex且该对局有利；未核图片完整牌表。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "927208",
+          "parent_thread_id": "927208",
+          "author": "ㅇㅇ (sidewalk76**)",
+          "created_utc": "2026-12-17T07:50:19.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208",
+          "evidence": "指出波加曼加袋兽的组合可能受娜姿强制换位反制；未确认已经实测。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-780",
+          "parent_thread_id": "1796904556",
+          "author": "ID:9FUMiW1g0",
+          "created_utc": "2026-12-17T04:07:32.620Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/780",
+          "evidence": "提出比雕与洛奇亚在后排、波加曼前排供能的C系列构筑，使用青绿完成收尾，避免依赖弃能后的回收。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "author": "ㅇㅇ (blind25**)",
+          "created_utc": "2026-12-16T01:40:14.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=925456",
+          "parent_thread_id": "925456",
+          "evidence": "认为波加曼稳定性优于超级巨牙鲨，询问后者是否过时。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "ㅇㅇ (copy81**)",
+          "created_utc": "2026-12-14T11:23:45.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924178",
+          "parent_thread_id": "924178",
+          "evidence": "讨论波加曼出现后，后攻配两张进化奇石及两张作者简称为冰的卡位难以反制；冰卡确切名称未核，属预览推演。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "gamble (pause51**)",
+          "created_utc": "2026-12-15T12:31:39.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924983",
+          "parent_thread_id": "924983",
+          "evidence": "预览推演：担忧波加曼120HP、40伤害不足，对比超级巨牙鲨加速及70伤害早期击倒路线，随后由古剑豹收尾；未经实测。",
+          "counts_for_topic_gate": false
+        }
+      ],
+      "excluded_observations": [
+        {
+          "platform": "dcinside",
+          "source_id": "927284",
+          "parent_thread_id": "927284",
+          "author": "ㅇㅇ (daytime82**)",
+          "created_utc": "2026-12-17T09:33:00.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927284",
+          "evidence": "讨论旧水系水君甲贺忍蛙走弱，期待波加曼和洛奇亚的新实验；尚无具体卡位或实测。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "927246",
+          "parent_thread_id": "927246",
+          "author": "ㅇㅇ (gunshot7**)",
+          "created_utc": "2026-12-17T08:34:52.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927246",
+          "evidence": "仅评价波加曼较超级巨牙鲨强，没有具体构筑选择。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "927157",
+          "parent_thread_id": "927157",
+          "author": "딱보니까능 (rent94**)",
+          "created_utc": "2026-12-17T06:56:20.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927157",
+          "evidence": "收藏和泛强度评价，无明确构筑。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "new_source_count": 3,
+      "new_author_count": 3,
+      "new_root_count": 3,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Kangaskhan",
+      "zh": "袋兽",
+      "reason": "搭配波加曼是否易被娜姿破坏启动？",
+      "player_question": "搭配波加曼是否易被娜姿破坏启动？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/lopunny",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/753"
+      ],
+      "source_details": [
+        {
+          "platform": "dcinside",
+          "source_id": "927208",
+          "parent_thread_id": "927208",
+          "author": "ㅇㅇ (sidewalk76**)",
+          "created_utc": "2026-12-17T07:50:19.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208",
+          "evidence": "指出波加曼加袋兽的组合可能受娜姿强制换位反制；未确认已经实测。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-753",
+          "parent_thread_id": "1796904556",
+          "author": "ID:vO/842DC0",
+          "created_utc": "2026-12-16T23:30:17.230Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/753",
+          "evidence": "提出伊利马也可用于超级袋兽，未报告实测。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-100307-cloud"
+        }
+      ],
+      "excluded_observations": [
+        {
+          "platform": "dcinside",
+          "source_id": "927220",
+          "parent_thread_id": "927220",
+          "author": "오리튜브 (spinning52**)",
+          "created_utc": "2026-12-17T08:02:38.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927220",
+          "evidence": "泛问超级袋兽强度，没有具体牌位。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "new_source_count": 1,
+      "new_author_count": 1,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Perrserker",
+      "zh": "喵头目",
+      "reason": "能量移除攻击如何迫使对手更换单人挑战构筑？需要第二个独立实测。",
+      "player_question": "能量移除攻击如何迫使对手更换单人挑战构筑？需要第二个独立实测。",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/skarmory",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927294"
+      ],
+      "source_details": [
+        {
+          "platform": "dcinside",
+          "source_id": "927294",
+          "parent_thread_id": "927294",
+          "author": "어느고등어 (launch85**)",
+          "created_utc": "2026-12-17T09:45:53.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927294",
+          "evidence": "作者通关单人专家12张限制任务，因喵头目的能量移除攻击难处理而采用作者简称为일레리자的喷火龙方案；图片未核，不推定完整牌表。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 1,
+      "new_author_count": 1,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Delphox",
+      "zh": "妖火红狐",
+      "reason": "补丁供能是否足以支撑超级妖火红狐的启动？",
+      "player_question": "补丁供能是否足以支撑超级妖火红狐的启动？",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/781",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924192"
+      ],
+      "source_details": [
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-781",
+          "parent_thread_id": "1796904556",
+          "author": "ID:zG3grG9M0",
+          "created_utc": "2026-12-17T04:07:39.030Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/781",
+          "evidence": "另谈超级妖火红狐适配供能补丁的构筑选择；与同作者洛奇亚讨论为不同卡位问题。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "author": "ID:aiOw7LkSM",
+          "created_utc": "2026-12-16T09:00:25.250Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666",
+          "parent_thread_id": "1796904556",
+          "evidence": "认为妖火红狐需发挥长尾火狐的能力以区别于火焰鸡构筑。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "ㅇㅇ (someone82**)",
+          "created_utc": "2026-12-16T08:30:44.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+          "parent_thread_id": "926279",
+          "evidence": "在随机匹配专家级实战可赢，但超级妖火红狐难与超级火焰鸡区分；作者认为长尾火狐是关键区别，需进一步开发该中间进化位。完整牌表未核图。",
+          "counts_for_topic_gate": true
+        },
+        {
+          "author": "ㅇㅇ (sidewalk76**)",
+          "created_utc": "2026-12-14T11:41:14.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=924192",
+          "parent_thread_id": "924192",
+          "evidence": "预览构筑推演：超级宝石海星可能受进化奇石限制，自伤或可用海边场地补偿；超级妖火红狐与火焰鸡比较，若混乱生效上限较高。未实测。",
+          "counts_for_topic_gate": false
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 1,
+      "new_author_count": 1,
+      "new_root_count": 1,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Braixen",
+      "zh": "长尾火狐",
+      "reason": "中间进化是否值得保留，补证与妖火红狐路线的差异。",
+      "player_question": "中间进化是否值得保留，补证与妖火红狐路线的差异。",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926450",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279"
+      ],
+      "source_details": [
+        {
+          "author": "아머까오 (sixth17**)",
+          "created_utc": "2026-12-16T11:21:04.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926450",
+          "parent_thread_id": "926450",
+          "evidence": "长尾火狐拉后排并打40，双神奇糖果路线会失去这一作用；考虑熔蚁兽起手、长尾火狐过渡、后排甲贺忍蛙及超级妖火红狐。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "ID:aiOw7LkSM",
+          "created_utc": "2026-12-16T09:00:25.250Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/666",
+          "parent_thread_id": "1796904556",
+          "evidence": "认为妖火红狐需发挥长尾火狐的能力以区别于火焰鸡构筑。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "ㅇㅇ (someone82**)",
+          "created_utc": "2026-12-16T08:30:44.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926279",
+          "parent_thread_id": "926279",
+          "evidence": "在随机匹配专家级实战可赢，但超级妖火红狐难与超级火焰鸡区分；作者认为长尾火狐是关键区别，需进一步开发该中间进化位。完整牌表未核图。",
+          "counts_for_topic_gate": true
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 0,
+      "new_author_count": 0,
+      "new_root_count": 0,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Eiscue",
+      "zh": "冰砌鹅",
+      "reason": "作为洛奇亚或水系过渡位的适用条件，需要独立原文补证。",
+      "player_question": "作为洛奇亚或水系过渡位的适用条件，需要独立原文补证。",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/suicune",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926785",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926442"
+      ],
+      "source_details": [
+        {
+          "author": "포갤러（匿名）",
+          "created_utc": "2026-12-16T16:00:30.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926785",
+          "parent_thread_id": "926785",
+          "evidence": "租借牌组中的冰砌鹅改善运转，询问只用洛奇亚ex与波加曼ex是否可行，或改用水君ex。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "우츠보트 (unclear65**)",
+          "created_utc": "2026-12-16T11:15:43.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926442",
+          "parent_thread_id": "926442",
+          "evidence": "专家难度对局中观察到冰砌鹅配进化奇石耐久较高，认为洛奇亚强；未核排位。",
+          "counts_for_topic_gate": true
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 0,
+      "new_author_count": 0,
+      "new_root_count": 0,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Heatmor",
+      "zh": "熔蚁兽",
+      "reason": "作为火系起手过渡位的适用条件，补第二作者。",
+      "player_question": "作为火系起手过渡位的适用条件，补第二作者。",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blaziken",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926436",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926450",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926809"
+      ],
+      "source_details": [
+        {
+          "author": "ㅇㅇ (someone82**)",
+          "created_utc": "2026-12-16T11:11:47.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926436",
+          "parent_thread_id": "926436",
+          "evidence": "超级妖火红狐替代路线：鸭嘴宝宝非必需，需第五张基础宝可梦；熔蚁兽和长尾火狐压制后排，配火焰补丁及支援者。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "아머까오 (sixth17**)",
+          "created_utc": "2026-12-16T11:21:04.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926450",
+          "parent_thread_id": "926450",
+          "evidence": "长尾火狐拉后排并打40，双神奇糖果路线会失去这一作用；考虑熔蚁兽起手、长尾火狐过渡、后排甲贺忍蛙及超级妖火红狐。",
+          "counts_for_topic_gate": false
+        },
+        {
+          "author": "E컵마스 (ripe30**)",
+          "created_utc": "2026-12-16T17:01:12.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926809",
+          "parent_thread_id": "926809",
+          "evidence": "新手构筑指南：壶壶承伤等待蜂女王，叶披风可换大披风或冰淇淋；熔蚁兽或飘浮泡泡为超级火焰鸡争取准备时间；树才怪或飞腿郎可替代超级路卡利欧的列阵兵。",
+          "counts_for_topic_gate": false
+        }
+      ],
+      "excluded_observations": [],
+      "new_source_count": 0,
+      "new_author_count": 0,
+      "new_root_count": 0,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    },
+    {
+      "species": "Starmie",
+      "zh": "宝石海星",
+      "reason": "超级版配套卡位与其他水系主攻相比如何；本轮仅弱观察。",
+      "player_question": "超级版配套卡位与其他水系主攻相比如何；本轮仅弱观察。",
+      "gap_status": "本轮线上目录两页及源码注册表未列出；目标URL未独立核验HTTP",
+      "registry_url": "https://github.com/wsgtcyx/tcgp/tree/main/data/pokemon-decks",
+      "existing_related_pages": [
+        {
+          "url": "https://pokemontcgpocket.app/en/deck/pokemon/blastoise",
+          "note": "现有比较方向，非已证实完整构筑"
+        }
+      ],
+      "sources": [
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926287",
+        "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926280",
+        "https://medaka.5ch.io/test/read.cgi/poke/1796904556/607"
+      ],
+      "source_details": [
+        {
+          "platform": "dcinside",
+          "source_id": "926287",
+          "parent_thread_id": "926287",
+          "author": "ㅇㅇ (sidewalk76**)",
+          "created_utc": "2026-12-16T08:36:29.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926287",
+          "evidence": "超级宝石海星对炎帝喷火龙：作者认为即使炎帝带进化奇石或披风也可一击击倒，普通喷火龙亦可；前提是活到三能量。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-16-175922-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "926280",
+          "parent_thread_id": "926280",
+          "author": "ini (lung29**)",
+          "created_utc": "2026-12-16T08:31:17.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=926280",
+          "evidence": "询问海星星卡位选哪一版，是否不用50HP版本。",
+          "eligible": true,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-16-175922-cloud-intake"
+        },
+        {
+          "platform": "5ch",
+          "source_id": "1796904556-607",
+          "parent_thread_id": "1796904556",
+          "author": "ID:Xowv5wHh0",
+          "created_utc": "2026-12-16T04:51:33.750Z",
+          "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/607",
+          "evidence": "本人常用新普通水箭龟搭配超级水箭龟，实际偶尔打出后排狙击，但从未被对手打出；因此不认为与超级宝石海星存在单纯强弱关系。",
+          "eligible": true,
+          "counts_for_topic_gate": true,
+          "origin_run_id": "2026-12-16-175922-cloud-intake"
+        }
+      ],
+      "excluded_observations": [
+        {
+          "platform": "dcinside",
+          "source_id": "927219",
+          "parent_thread_id": "927219",
+          "author": "ㅇㅇ (sidewalk76**)",
+          "created_utc": "2026-12-17T08:01:17.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927219",
+          "evidence": "只问为什么他人的牌表没有超级宝石海星，无原创构筑。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        },
+        {
+          "platform": "dcinside",
+          "source_id": "927157",
+          "parent_thread_id": "927157",
+          "author": "딱보니까능 (rent94**)",
+          "created_utc": "2026-12-17T06:56:20.000Z",
+          "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927157",
+          "evidence": "收藏和泛强度评价，无明确构筑。",
+          "eligible": false,
+          "counts_for_topic_gate": false,
+          "origin_run_id": "2026-12-17-180308-cloud-intake"
+        }
+      ],
+      "new_source_count": 0,
+      "new_author_count": 0,
+      "new_root_count": 0,
+      "status": "watch_only",
+      "counts_for_candidate_goal": false
+    }
+  ],
+  "source_coverage": [
+    {
+      "platform": "dcinside",
+      "opened": 14,
+      "eligible": 4,
+      "note": "原生目录和第一方正文"
+    },
+    {
+      "platform": "5ch",
+      "opened": 20,
+      "eligible": 8,
+      "note": "全串逐楼，单根"
+    },
+    {
+      "platform": "reddit",
+      "opened": 0,
+      "eligible": 0,
+      "note": "未获合格可登记新增，详见limitations"
+    },
+    {
+      "platform": "youtube",
+      "opened": 0,
+      "eligible": 0,
+      "note": "未获合格可登记新增，详见limitations"
+    },
+    {
+      "platform": "bluesky",
+      "opened": 0,
+      "eligible": 0,
+      "note": "未获合格可登记新增，详见limitations"
+    },
+    {
+      "platform": "note",
+      "opened": 0,
+      "eligible": 0,
+      "note": "未获合格可登记新增，详见limitations"
+    },
+    {
+      "platform": "pocketmads",
+      "opened": 0,
+      "eligible": 0,
+      "note": "未获合格可登记新增，详见limitations"
+    },
+    {
+      "platform": "x",
+      "opened": null,
+      "eligible": null,
+      "note": "未查"
+    }
+  ],
+  "limitations": [
+    "单轮严格新增未达到20–35条，独立根不足10；不代表150条日报达标。",
+    "DCInside原生目录部分缓存错序，标题点击返回错误ID或失败；逐个核对目标ID正文。已查下午及较早目录，未完整覆盖08:03–18:03重叠时段。",
+    "5ch最新50楼入口失败，改读原生全串；登记的20楼是逐条审阅下界，单楼链接未独立验证；同串只计一个根，同作者不同构筑决定分别记。",
+    "Reddit直读一条构筑帖但可见日期与相对时间缺少可靠绝对时间锚，公开JSON入口失败，未计；note/Bluesky/PocketMads未找到合格原文。YouTube搜索仅取得当天直播描述，未核实实战及RSS；未计。",
+    "图片附件、全部评论、跨平台同源和全历史档案未全面核验；已核12月13日起14份历史证据档及最新日报可用池，最终去重另与最新日报、上次报告比对。",
+    "物种关注对象经在线两页目录和源码注册表对照，目标页HTTP状态未逐一检查；人工筛选角度可能属于同一进化线，需日报再验收；上期正式候选Lugia与Mantyke未列入新增关注清单。",
+    "verified_at为本轮原文逐行核读完成后的统一登记时刻，并非逐页访问秒级日志；未测试正式日报导入。"
+  ],
+  "summary": "增量严格合格12条，5根，仅供正式日报；未达150。",
+  "editorial_actions": [],
+  "topic_evidence_records": [
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "927288",
+      "parent_thread_id": "927288",
+      "author": "tcg (unclear16**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927288",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927288&page=1",
+      "time_evidence": "2026-12-17T18:39:20+09:00",
+      "created_utc": "2026-12-17T09:39:20.000Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "evidence": "作者称洛奇亚与水箭龟搭配似乎可用，正文称赞青绿；未核完整牌表或对战记录。",
+      "species": [
+        "Lugia",
+        "Blastoise"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "原生目录定位后逐页打开原帖，核对署名、KST及文字正文；未核图片",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "927181",
+      "parent_thread_id": "927181",
+      "author": "트루테일 (play72**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927181",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927181&page=3",
+      "time_evidence": "2026-12-17T16:22:27+09:00",
+      "created_utc": "2026-12-17T07:22:27.000Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "evidence": "作者分享自动专家级随机匹配的皮卡丘与咚咚鼠路线，观察对手频繁使用波加曼ex且该对局有利；未核图片完整牌表。",
+      "species": [
+        "Pikachu",
+        "Dedenne",
+        "Piplup"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "preview_or_theory": false,
+      "verification_method": "原生目录定位后逐页打开原帖，核对署名、KST及文字正文；未核图片",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "927294",
+      "parent_thread_id": "927294",
+      "author": "어느고등어 (launch85**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927294",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927294&page=1",
+      "time_evidence": "2026-12-17T18:45:53+09:00",
+      "created_utc": "2026-12-17T09:45:53.000Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "evidence": "作者通关单人专家12张限制任务，因喵头目的能量移除攻击难处理而采用作者简称为일레리자的喷火龙方案；图片未核，不推定完整牌表。",
+      "species": [
+        "Perrserker",
+        "Charizard"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "preview_or_theory": false,
+      "verification_method": "原生目录定位后逐页打开原帖，核对署名、KST及文字正文；未核图片",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "dcinside",
+      "community": "pokemontcgpocket",
+      "kind": "post",
+      "source_id": "927208",
+      "parent_thread_id": "927208",
+      "author": "ㅇㅇ (sidewalk76**)",
+      "canonical_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208",
+      "opened_url": "https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=927208&page=3",
+      "time_evidence": "2026-12-17T16:50:19+09:00",
+      "created_utc": "2026-12-17T07:50:19.000Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "second",
+      "evidence": "指出波加曼加袋兽的组合可能受娜姿强制换位反制；未确认已经实测。",
+      "species": [
+        "Piplup",
+        "Kangaskhan"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "原生目录定位后逐页打开原帖，核对署名、KST及文字正文；未核图片",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-772",
+      "parent_thread_id": "1796904556",
+      "author": "ID:QAbDVy6ZH",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/772",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T12:12:10.58+09:00",
+      "created_utc": "2026-12-17T03:12:10.580Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "持有两张麻麻鳗鱼王ex，考虑以超级版作诱饵，使用原版50加对手每个能量20的攻击方案，尚属构想。",
+      "species": [
+        "Eelektross"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-773",
+      "parent_thread_id": "1796904556",
+      "author": "ID:PKoJm2Co0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/773",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T12:28:13.73+09:00",
+      "created_utc": "2026-12-17T03:28:13.730Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "提出雷公配供能道具及能量转移的启动路线；认为再加入布拨进化线会导致两个二阶进化线并行、过度依赖抽牌。",
+      "species": [
+        "Eelektross",
+        "Raikou",
+        "Pawmi"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-776",
+      "parent_thread_id": "1796904556",
+      "author": "ID:290xWPgYa",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/776",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T12:54:38.63+09:00",
+      "created_utc": "2026-12-17T03:54:38.630Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "讨论卡娜莉在密勒顿体系的优势，倾向捷拉奥拉而非布拨路线；未提供完整牌表。",
+      "species": [
+        "Miraidon",
+        "Zeraora",
+        "Pawmi"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-778",
+      "parent_thread_id": "1796904556",
+      "author": "ID:zG3grG9M0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/778",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T12:59:52.09+09:00",
+      "created_utc": "2026-12-17T03:59:52.090Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "讨论洛奇亚四能量弃能攻击的威胁，配赤日拉出受伤超级进化目标；认为对非超级进化和快攻较弱。",
+      "species": [
+        "Lugia"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-780",
+      "parent_thread_id": "1796904556",
+      "author": "ID:9FUMiW1g0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/780",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T13:07:32.62+09:00",
+      "created_utc": "2026-12-17T04:07:32.620Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "提出比雕与洛奇亚在后排、波加曼前排供能的C系列构筑，使用青绿完成收尾，避免依赖弃能后的回收。",
+      "species": [
+        "Pidgeot",
+        "Lugia",
+        "Piplup"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-781",
+      "parent_thread_id": "1796904556",
+      "author": "ID:zG3grG9M0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/781",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T13:07:39.03+09:00",
+      "created_utc": "2026-12-17T04:07:39.030Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "另谈超级妖火红狐适配供能补丁的构筑选择；与同作者洛奇亚讨论为不同卡位问题。",
+      "species": [
+        "Delphox"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-782",
+      "parent_thread_id": "1796904556",
+      "author": "ID:PKoJm2Co0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/782",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T13:08:44.98+09:00",
+      "created_utc": "2026-12-17T04:08:44.980Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "认为洛奇亚单独起手困难，需要叶子或伊利马等换位手段；双ex有风险，对普通目标难以一击击倒，作者尚未抽到该卡。",
+      "species": [
+        "Lugia"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": false,
+      "preview_or_theory": true,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    },
+    {
+      "platform": "5ch",
+      "community": "poke",
+      "kind": "reply",
+      "source_id": "1796904556-789",
+      "parent_thread_id": "1796904556",
+      "author": "ID:xHizf69a0",
+      "canonical_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/789",
+      "opened_url": "https://medaka.5ch.io/test/read.cgi/poke/1796904556/",
+      "time_evidence": "2026-12-17T14:09:49.31+09:00",
+      "created_utc": "2026-12-17T05:09:49.310Z",
+      "verified_at": "2026-12-17T10:11:39.302Z",
+      "directly_opened": true,
+      "publication_time_precision": "centisecond",
+      "evidence": "作者实用布拨与麻麻鳗鱼王双进化线，勉强达到200伤害但无法击倒对手超级进化，指出双线启动与伤害门槛问题。",
+      "species": [
+        "Pawmi",
+        "Eelektross"
+      ],
+      "eligible": true,
+      "counts_for_topic_gate": true,
+      "preview_or_theory": false,
+      "verification_method": "第一方完整串逐行读取，核对楼号、公开ID、JST及正文；单楼URL未单独打开",
+      "exclusion_reason": null,
+      "window_slice": "0-24h",
+      "first_seen_at": "2026-12-17T10:11:39.302Z",
+      "origin_run_id": "2026-12-17-180308-cloud-intake",
+      "previously_recorded": false
+    }
+  ]
+}
